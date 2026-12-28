@@ -52,30 +52,54 @@ async function criarCena(src, folder) {
   });
 }
 
-async function importarPacote() {
-  const r = await fetch("modules/fim_dos_tempos-t20/data/aventura-01.json");
+async function importarPacote(arquivo) {
+  const r = await fetch(`modules/fim_dos_tempos-t20/data/${arquivo}.json`);
   if (!r.ok) throw new Error("Dados do módulo não encontrados.");
   const d = await r.json();
   const destino = async (type) => pasta(type, d.titulo, await pasta(type, TITULO));
   const novo = (colecao, chave) => !jaExiste(colecao, chave);
   const marca = (doc, chave) => ({ ...doc, flags: { "fim_dos_tempos-t20": { origem: chave } } });
   for (const a of d.atores) {
-    const k = `a01:ator:${a.name}`;
+    const k = `${d.chave}:ator:${a.name}`;
     if (novo(game.actors, k)) await Actor.create(marca({ ...a, folder: await destino("Actor") }, k));
   }
   for (const i of d.itens) {
-    const k = `a01:item:${i.name}`;
+    const k = `${d.chave}:item:${i.name}`;
     if (novo(game.items, k)) await Item.create(marca({ ...i, folder: await destino("Item") }, k));
   }
   for (const [name, src] of d.handouts) {
-    const k = `a01:handout:${name}`;
+    const k = `${d.chave}:handout:${name}`;
     if (novo(game.journal, k)) await JournalEntry.create(marca({ name, folder: await destino("JournalEntry"), pages: [{ name, type: "image", src }] }, k));
   }
+  for (const [name, content] of d.diarios ?? []) {
+    const k = `${d.chave}:diario:${name}`;
+    if (novo(game.journal, k)) await JournalEntry.create(marca({ name, folder: await destino("JournalEntry"), pages: [{ name, type: "text", text: { content, format: 1 } }] }, k));
+  }
+}
+
+async function atualizarBase() {
+  if (!game.user.isGM) return;
+  const herois = game.actors.filter((a) => a.type === "character" && a.hasPlayerOwner);
+  if (!herois.length) return ui.notifications.warn("Nenhum personagem de jogador encontrado.");
+  const max = Math.floor(herois.reduce((t, a) => t + (a.system.attributes.pm.max ?? 0), 0) / herois.length);
+  const chave = "rg:base";
+  const base = game.actors.find((a) => a.getFlag("fim_dos_tempos-t20", "origem") === chave);
+  if (base) {
+    await base.update({ "system.attributes.pm.max": max, "system.attributes.pm.value": Math.min(base.system.attributes.pm.value, max) });
+  } else {
+    await Actor.create({
+      name: "Base do Grupo", type: "npc", ownership: { default: 3 },
+      folder: await pasta("Actor", "00 - Regras para Grupos", await pasta("Actor", TITULO)),
+      system: { attributes: { pm: { value: max, max } } },
+      flags: { "fim_dos_tempos-t20": { origem: chave } }
+    });
+  }
+  ui.notifications.info(`Base do Grupo: ${max} PM (média de ${herois.length} personagens).`);
 }
 
 async function importar() {
   if (!game.user.isGM) return;
-  await importarPacote();
+  for (const arquivo of ["regras-de-grupo", "aventura-01"]) await importarPacote(arquivo);
   await criarPastas();
   const n = { cenas: 0, fichas: 0, handouts: 0 };
   for (const [dir, nome] of PARTES) {
@@ -107,7 +131,7 @@ async function importar() {
   ui.notifications.info(`${TITULO}: ${n.cenas} cenas, ${n.fichas} fichas e ${n.handouts} handouts criados. Imagens em Data/${RAIZ}/.`);
 }
 
-Hooks.once("ready", () => { game.modules.get("fim_dos_tempos-t20").api = { importar }; });
+Hooks.once("ready", () => { game.modules.get("fim_dos_tempos-t20").api = { importar, atualizarBase }; });
 
 Hooks.on("renderSceneDirectory", (app, html) => {
   if (!game.user.isGM || html.querySelector(".fdt-importar")) return;
@@ -116,5 +140,9 @@ Hooks.on("renderSceneDirectory", (app, html) => {
   b.className = "fdt-importar";
   b.innerHTML = `<i class="fa-solid fa-file-import"></i> Importar ${TITULO}`;
   b.addEventListener("click", () => importar().catch((e) => { console.error(e); ui.notifications.error(e.message); }));
-  html.querySelector(".directory-header")?.append(b);
+  const c = document.createElement("button");
+  c.type = "button";
+  c.innerHTML = `<i class="fa-solid fa-house"></i> Atualizar Base do Grupo`;
+  c.addEventListener("click", () => atualizarBase().catch((e) => { console.error(e); ui.notifications.error(e.message); }));
+  html.querySelector(".directory-header")?.append(b, c);
 });

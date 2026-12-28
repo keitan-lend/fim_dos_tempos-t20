@@ -1,0 +1,65 @@
+{
+ "chave": "rg",
+ "titulo": "00 - Regras para Grupos",
+ "atores": [],
+ "itens": [
+  {
+   "name": "Nome do Grupo",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "description": {
+     "value": "<p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+    }
+   },
+   "effects": []
+  },
+  {
+   "name": "Líder do Grupo",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "description": {
+     "value": "<p>O grupo precisa de um líder. Recebe +1 em Iniciativa por membro, dividido como quiser entre os personagens. Ajuste o valor do efeito para a parte que coube a você.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+    }
+   },
+   "effects": [
+    {
+     "name": "Líder: Iniciativa do grupo",
+     "img": "icons/svg/upgrade.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.inic.bonus",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "name": "Base do Grupo",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "description": {
+     "value": "<p>O grupo precisa de uma base. Dentro dela, todos podem usar, além dos próprios PM, a reserva da base: a média dos PM dos membros. A reserva recupera 1 PM por dia.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+    }
+   },
+   "effects": []
+  }
+ ],
+ "handouts": [],
+ "diarios": [
+  [
+   "Regras para Grupos",
+   "<h2>Nome</h2><p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><h2>Líder</h2><p>O grupo precisa de um líder. Recebe +1 em Iniciativa por membro, dividido como quiser entre os personagens. Ajuste o valor do efeito para a parte que coube a você.</p><h2>Base</h2><p>O grupo precisa de uma base. Dentro dela, todos podem usar, além dos próprios PM, a reserva da base: a média dos PM dos membros. A reserva recupera 1 PM por dia.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+  ]
+ ]
+}
