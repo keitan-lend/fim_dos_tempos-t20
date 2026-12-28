@@ -1,0 +1,700 @@
+{
+ "titulo": "01 - Aventura 1",
+ "atores": [
+  {
+   "name": "Orc Canibal",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/orc-canibal.webp",
+   "prototypeToken": {
+    "name": "Orc Canibal",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/orc-canibal.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Clava",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": ""
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+4",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 3
+     },
+     "des": {
+      "base": 0
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -2
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": -3
+     }
+    },
+    "attributes": {
+     "nd": "1/4",
+     "pv": {
+      "value": 6,
+      "max": 6
+     },
+     "defesa": {
+      "base": 11
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "raca": "Orc",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 0
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 2
+     }
+    }
+   }
+  },
+  {
+   "name": "Orc Canibal (Khalmyr, líder)",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/orc-canibal.webp",
+   "prototypeToken": {
+    "name": "Orc Canibal (Khalmyr, líder)",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/orc-canibal.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Clava",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": ""
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+4",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Adaga de metal arco-íris",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p>Metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável (ou sorteado). Regras completas, inclusive contra habitantes das Colinas: Fim dos Tempos, Aventura 1.</p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "1",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d4+5",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 3
+     },
+     "des": {
+      "base": 0
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -2
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": -3
+     }
+    },
+    "attributes": {
+     "nd": "1/4",
+     "pv": {
+      "value": 6,
+      "max": 6
+     },
+     "defesa": {
+      "base": 11
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "raca": "Orc",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 0
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 2
+     }
+    }
+   }
+  },
+  {
+   "name": "Aharadak",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/aharadak.webp",
+   "prototypeToken": {
+    "name": "Aharadak",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/aharadak.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Clava",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": ""
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+5",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Braços lefeu",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": ""
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d4+5",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 4
+     },
+     "des": {
+      "base": 1
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "1",
+     "pv": {
+      "value": 39,
+      "max": 39
+     },
+     "defesa": {
+      "base": 17
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "raca": "Orc",
+     "resistencias": "imunidade a cansaço e medo"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 2
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 2
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "inti": {
+      "atributo": "car",
+      "treinado": true,
+      "outros": 5
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 3
+     }
+    }
+   }
+  }
+ ],
+ "itens": [
+  {
+   "name": "Nadine (Parceiro)",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque.</p><p>Fim dos Tempos, Aventura 1; Tormenta20, Capítulo 6.</p>"
+    }
+   }
+  },
+  {
+   "name": "Doran (Parceiro)",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro assassino iniciante. Concede Ataque Furtivo +1d6 (cumulativo).</p><p>Fim dos Tempos, Aventura 1; Tormenta20, Capítulo 6.</p>"
+    }
+   }
+  },
+  {
+   "name": "Adaga de metal arco-íris",
+   "type": "arma",
+   "system": {
+    "equipado": 1,
+    "criticoM": 19,
+    "criticoX": 2,
+    "description": {
+     "value": "<p>Metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável (ou sorteado). Regras completas, inclusive contra habitantes das Colinas: Fim dos Tempos, Aventura 1.</p>"
+    },
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d4",
+        "perfuracao",
+        "weapon"
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Espada curta de metal arco-íris",
+   "type": "arma",
+   "system": {
+    "equipado": 1,
+    "criticoM": 19,
+    "criticoX": 2,
+    "description": {
+     "value": "<p>Metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável (ou sorteado). Regras completas, inclusive contra habitantes das Colinas: Fim dos Tempos, Aventura 1.</p>"
+    },
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ]
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d6",
+        "perfuracao",
+        "weapon"
+       ],
+       [
+        "",
+        "",
+        ""
+       ]
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "handouts": [
+  [
+   "Belinda Arting",
+   "modules/fim_dos_tempos-t20/assets/aventura-01/handouts/belinda.webp"
+  ],
+  [
+   "A emboscada",
+   "modules/fim_dos_tempos-t20/assets/aventura-01/handouts/emboscada.webp"
+  ]
+ ]
+}
