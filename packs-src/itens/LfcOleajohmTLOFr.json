@@ -7,10 +7,53 @@
    "value": "<p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
   }
  },
- "effects": [],
+ "effects": [
+  {
+   "name": "Auxílio do grupo",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "roll",
+      "value": 1,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "skill",
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "VFtm6TF8t9yIaJs2",
+   "_key": "!items.effects!LfcOleajohmTLOFr.VFtm6TF8t9yIaJs2"
+  }
+ ],
  "_id": "LfcOleajohmTLOFr",
  "img": "icons/svg/item-bag.svg",
- "folder": null,
+ "folder": "GVJTU2OQw4Z2oeMq",
  "_key": "!items!LfcOleajohmTLOFr",
  "_stats": {
   "systemId": "tormenta20",

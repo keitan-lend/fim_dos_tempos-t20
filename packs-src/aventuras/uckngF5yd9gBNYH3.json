@@ -23,6 +23,14 @@
    "color": "#6b0606"
   },
   {
+   "_id": "gpIlDgef4t7tE9Fi",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "2kAlxHZBD20xr9Od",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
    "_id": "CqVTuJvtUmGo1Aqe",
    "name": "Fim dos Tempos",
    "type": "Item",
@@ -39,6 +47,22 @@
    "color": "#6b0606"
   },
   {
+   "_id": "ni3vfhWOjqgBgFHh",
+   "name": "Parceiros",
+   "type": "Item",
+   "folder": "70NWPLitsMAVFyVp",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "jQFD7pZ8s5WPTnsU",
+   "name": "Armas",
+   "type": "Item",
+   "folder": "70NWPLitsMAVFyVp",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
    "_id": "P67iW1WCTt2FQV4r",
    "name": "Fim dos Tempos",
    "type": "JournalEntry",
@@ -51,6 +75,14 @@
    "name": "01 - Aventura 1",
    "type": "JournalEntry",
    "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "Yv96sskU23Z19Z0I",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "5z4DxfbfD04Gspxb",
    "sorting": "a",
    "color": "#6b0606"
   }
@@ -214,7 +246,7 @@
     }
    },
    "_id": "hv82PRJFNiNhXOgq",
-   "folder": "2kAlxHZBD20xr9Od"
+   "folder": "gpIlDgef4t7tE9Fi"
   },
   {
    "effects": [],
@@ -344,7 +376,88 @@
      },
      "_id": "iisgr8tfRYEbxiJ3",
      "img": "icons/svg/item-bag.svg",
-     "effects": []
+     "effects": [
+      {
+       "name": "Metal arco-íris: elemento",
+       "type": "base",
+       "img": "icons/svg/aura.svg",
+       "transfer": false,
+       "disabled": true,
+       "description": "",
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        },
+        "upgrade": {
+         "type": null,
+         "itemType": []
+        }
+       },
+       "flags": {},
+       "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "coreVersion": "14"
+       },
+       "_id": "adqy34CVnMN8MMxi"
+      },
+      {
+       "name": "Metal arco-íris: contra as Colinas",
+       "type": "base",
+       "img": "icons/svg/aura.svg",
+       "transfer": false,
+       "disabled": true,
+       "description": "",
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        },
+        "upgrade": {
+         "type": null,
+         "itemType": []
+        }
+       },
+       "flags": {},
+       "_stats": {
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.7",
+        "coreVersion": "14"
+       },
+       "_id": "uvObhxrTkyiZI5dI"
+      }
+     ]
     }
    ],
    "system": {
@@ -430,7 +543,7 @@
     }
    },
    "_id": "qSXENEo4Seq2cHQE",
-   "folder": "2kAlxHZBD20xr9Od"
+   "folder": "gpIlDgef4t7tE9Fi"
   },
   {
    "effects": [],
@@ -651,7 +764,7 @@
     }
    },
    "_id": "B2aU0qJ4G2JtNG2b",
-   "folder": "2kAlxHZBD20xr9Od"
+   "folder": "gpIlDgef4t7tE9Fi"
   }
  ],
  "items": [
@@ -667,8 +780,49 @@
    },
    "_id": "dwNDFazvIqiRIAnI",
    "img": "icons/svg/item-bag.svg",
-   "effects": [],
-   "folder": "70NWPLitsMAVFyVp"
+   "effects": [
+    {
+     "name": "Nadine: +2 em ataque",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "ataque",
+        "value": 2,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "3tV6rYANlQJAiosO"
+    }
+   ],
+   "folder": "ni3vfhWOjqgBgFHh"
   },
   {
    "name": "Doran (Parceiro)",
@@ -682,8 +836,49 @@
    },
    "_id": "FKnR9ulVO78z9PPJ",
    "img": "icons/svg/item-bag.svg",
-   "effects": [],
-   "folder": "70NWPLitsMAVFyVp"
+   "effects": [
+    {
+     "name": "Doran: Ataque Furtivo",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "w0lu2TcFwERtHhBR"
+    }
+   ],
+   "folder": "ni3vfhWOjqgBgFHh"
   },
   {
    "name": "Adaga de metal arco-íris",
@@ -739,8 +934,89 @@
    },
    "_id": "rbdt0E7KRIQ5s0ZX",
    "img": "icons/svg/item-bag.svg",
-   "effects": [],
-   "folder": "70NWPLitsMAVFyVp"
+   "effects": [
+    {
+     "name": "Metal arco-íris: elemento",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "eCnWlWdSGVTDhkeK"
+    },
+    {
+     "name": "Metal arco-íris: contra as Colinas",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "wkD7nZbTNZkjP2vf"
+    }
+   ],
+   "folder": "jQFD7pZ8s5WPTnsU"
   },
   {
    "name": "Espada curta de metal arco-íris",
@@ -796,15 +1072,96 @@
    },
    "_id": "xucfMUeXnmBAqud5",
    "img": "icons/svg/item-bag.svg",
-   "effects": [],
-   "folder": "70NWPLitsMAVFyVp"
+   "effects": [
+    {
+     "name": "Metal arco-íris: elemento",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "FrnpFh4mN09zT2sv"
+    },
+    {
+     "name": "Metal arco-íris: contra as Colinas",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "sgXhvYMsJe3iwEPl"
+    }
+   ],
+   "folder": "jQFD7pZ8s5WPTnsU"
   }
  ],
  "journal": [
   {
    "_id": "tt06KQpPCOvwjOjl",
    "name": "Belinda Arting",
-   "folder": "5z4DxfbfD04Gspxb",
+   "folder": "Yv96sskU23Z19Z0I",
    "flags": {},
    "_stats": {
     "systemId": "tormenta20",
@@ -823,7 +1180,7 @@
   {
    "_id": "KqeW1R45ScDlBbO0",
    "name": "A emboscada",
-   "folder": "5z4DxfbfD04Gspxb",
+   "folder": "Yv96sskU23Z19Z0I",
    "flags": {},
    "_stats": {
     "systemId": "tormenta20",

@@ -23,6 +23,14 @@
    "color": "#6b0606"
   },
   {
+   "_id": "FIdZLT7IWNwR3WXF",
+   "name": "Poderes de grupo",
+   "type": "Item",
+   "folder": "XTUpyQMRcJLC3F8O",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
    "_id": "P67iW1WCTt2FQV4r",
    "name": "Fim dos Tempos",
    "type": "JournalEntry",
@@ -35,6 +43,14 @@
    "name": "00 - Regras para Grupos",
    "type": "JournalEntry",
    "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "kWAiPInutfxmj8xb",
+   "name": "Regras",
+   "type": "JournalEntry",
+   "folder": "etGTrqCuewJ8qVKl",
    "sorting": "a",
    "color": "#6b0606"
   },
@@ -55,6 +71,14 @@
    "color": "#6b0606"
   },
   {
+   "_id": "EmtoaczrV2NgeEjD",
+   "name": "Fichas da base",
+   "type": "Actor",
+   "folder": "lo18fAKZdDo0ajwm",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
    "_id": "2TYNc255XYSF5cyw",
    "name": "Fim dos Tempos",
    "type": "Macro",
@@ -67,6 +91,14 @@
    "name": "00 - Regras para Grupos",
    "type": "Macro",
    "folder": "2TYNc255XYSF5cyw",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "lUbKOj4aVPHSwS8w",
+   "name": "Macros do grupo",
+   "type": "Macro",
+   "folder": "h8mfbw5PyVOr1Uzx",
    "sorting": "a",
    "color": "#6b0606"
   }
@@ -84,7 +116,7 @@
    "name": "Base do Grupo",
    "type": "npc",
    "img": "icons/svg/house.svg",
-   "folder": "lo18fAKZdDo0ajwm",
+   "folder": "EmtoaczrV2NgeEjD",
    "ownership": {
     "default": 3
    },
@@ -109,10 +141,52 @@
      "value": "<p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
     }
    },
-   "effects": [],
+   "effects": [
+    {
+     "name": "Auxílio do grupo",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "roll",
+        "value": 1,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "skill",
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "VFtm6TF8t9yIaJs2"
+    }
+   ],
    "_id": "LfcOleajohmTLOFr",
    "img": "icons/svg/item-bag.svg",
-   "folder": "XTUpyQMRcJLC3F8O"
+   "folder": "FIdZLT7IWNwR3WXF"
   },
   {
    "name": "Líder do Grupo",
@@ -145,7 +219,7 @@
    ],
    "_id": "kqdyQ6DHpybhFm9r",
    "img": "icons/svg/item-bag.svg",
-   "folder": "XTUpyQMRcJLC3F8O"
+   "folder": "FIdZLT7IWNwR3WXF"
   },
   {
    "name": "Base do Grupo",
@@ -159,14 +233,14 @@
    "effects": [],
    "_id": "APp6m1tArisqPS0l",
    "img": "icons/svg/item-bag.svg",
-   "folder": "XTUpyQMRcJLC3F8O"
+   "folder": "FIdZLT7IWNwR3WXF"
   }
  ],
  "journal": [
   {
    "_id": "iAcFkRe8Aaz9hOA3",
    "name": "Regras para Grupos",
-   "folder": "etGTrqCuewJ8qVKl",
+   "folder": "kWAiPInutfxmj8xb",
    "flags": {},
    "_stats": {
     "systemId": "tormenta20",
@@ -193,7 +267,7 @@
    "type": "script",
    "img": "icons/svg/house.svg",
    "command": "const herois = game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner);\nconst base = game.actors.getName(\"Base do Grupo\");\nif (!herois.length || !base) return ui.notifications.warn(\"É preciso ter a ficha Base do Grupo e personagens de jogadores.\");\nconst max = Math.floor(herois.reduce((t, a) => t + (a.system.attributes.pm.max ?? 0), 0) / herois.length);\nawait base.update({\"system.attributes.pm.max\": max, \"system.attributes.pm.value\": max});\nui.notifications.info(`Base do Grupo: ${max} PM.`);",
-   "folder": "h8mfbw5PyVOr1Uzx",
+   "folder": "lUbKOj4aVPHSwS8w",
    "flags": {},
    "_stats": {
     "systemId": "tormenta20",

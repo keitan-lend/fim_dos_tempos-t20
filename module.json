@@ -2,7 +2,7 @@
   "id": "fim_dos_tempos-t20",
   "title": "Fim dos Tempos (T20)",
   "description": "Projeto de fã. Material de apoio; não inclui a narrativa.",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "authors": [
     {
       "name": "keitan-lend"
@@ -25,7 +25,7 @@
   },
   "url": "https://github.com/keitan-lend/fim_dos_tempos-t20",
   "manifest": "https://github.com/keitan-lend/fim_dos_tempos-t20/releases/latest/download/module.json",
-  "download": "https://github.com/keitan-lend/fim_dos_tempos-t20/releases/download/v0.4.0/module.zip",
+  "download": "https://github.com/keitan-lend/fim_dos_tempos-t20/releases/download/v0.5.0/module.zip",
   "packs": [
     {
       "name": "aventuras",
@@ -48,6 +48,17 @@
         "PLAYER": "OBSERVER",
         "ASSISTANT": "OWNER"
       }
+    },
+    {
+      "name": "efeitos",
+      "label": "Fim dos Tempos: Materiais",
+      "type": "ActiveEffect",
+      "path": "packs/efeitos",
+      "system": "tormenta20",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
     }
   ],
   "packFolders": [
@@ -56,9 +67,22 @@
       "sorting": "m",
       "color": "#6b0606",
       "packs": [
-        "aventuras",
-        "itens"
+        "aventuras"
+      ],
+      "folders": [
+        {
+          "name": "Extras",
+          "sorting": "m",
+          "color": "#6b0606",
+          "packs": [
+            "itens",
+            "efeitos"
+          ]
+        }
       ]
     }
+  ],
+  "esmodules": [
+    "scripts/importar.mjs"
   ]
 }

@@ -10,8 +10,50 @@
  },
  "_id": "dwNDFazvIqiRIAnI",
  "img": "icons/svg/item-bag.svg",
- "effects": [],
- "folder": null,
+ "effects": [
+  {
+   "name": "Nadine: +2 em ataque",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "ataque",
+      "value": 2,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "3tV6rYANlQJAiosO",
+   "_key": "!items.effects!dwNDFazvIqiRIAnI.3tV6rYANlQJAiosO"
+  }
+ ],
+ "folder": "ZtLwAytai8r71tIQ",
  "_key": "!items!dwNDFazvIqiRIAnI",
  "_stats": {
   "systemId": "tormenta20",

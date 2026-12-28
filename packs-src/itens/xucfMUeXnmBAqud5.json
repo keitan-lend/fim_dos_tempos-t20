@@ -52,8 +52,91 @@
  },
  "_id": "xucfMUeXnmBAqud5",
  "img": "icons/svg/item-bag.svg",
- "effects": [],
- "folder": null,
+ "effects": [
+  {
+   "name": "Metal arco-íris: elemento",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "FrnpFh4mN09zT2sv",
+   "_key": "!items.effects!xucfMUeXnmBAqud5.FrnpFh4mN09zT2sv"
+  },
+  {
+   "name": "Metal arco-íris: contra as Colinas",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "6",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "sgXhvYMsJe3iwEPl",
+   "_key": "!items.effects!xucfMUeXnmBAqud5.sgXhvYMsJe3iwEPl"
+  }
+ ],
+ "folder": "IvV5b1TcywZLaq8w",
  "_key": "!items!xucfMUeXnmBAqud5",
  "_stats": {
   "systemId": "tormenta20",

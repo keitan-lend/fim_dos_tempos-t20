@@ -10,8 +10,50 @@
  },
  "_id": "FKnR9ulVO78z9PPJ",
  "img": "icons/svg/item-bag.svg",
- "effects": [],
- "folder": null,
+ "effects": [
+  {
+   "name": "Doran: Ataque Furtivo",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d6",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "w0lu2TcFwERtHhBR",
+   "_key": "!items.effects!FKnR9ulVO78z9PPJ.w0lu2TcFwERtHhBR"
+  }
+ ],
+ "folder": "ZtLwAytai8r71tIQ",
  "_key": "!items!FKnR9ulVO78z9PPJ",
  "_stats": {
   "systemId": "tormenta20",
