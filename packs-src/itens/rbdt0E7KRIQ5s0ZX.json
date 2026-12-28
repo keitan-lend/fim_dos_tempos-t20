@@ -1,0 +1,63 @@
+{
+ "name": "Adaga de metal arco-íris",
+ "type": "arma",
+ "system": {
+  "equipado": 1,
+  "criticoM": 19,
+  "criticoX": 2,
+  "description": {
+   "value": "<p>Metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável (ou sorteado). Regras completas, inclusive contra habitantes das Colinas: Fim dos Tempos, Aventura 1.</p>"
+  },
+  "rolls": [
+   {
+    "name": "Ataque",
+    "key": "ataque0",
+    "type": "ataque",
+    "parts": [
+     [
+      "1d20",
+      "",
+      ""
+     ],
+     [
+      "luta",
+      "",
+      ""
+     ],
+     [
+      "0",
+      "",
+      ""
+     ]
+    ]
+   },
+   {
+    "name": "Dano",
+    "key": "dano1",
+    "type": "dano",
+    "parts": [
+     [
+      "1d4",
+      "perfuracao",
+      "weapon"
+     ],
+     [
+      "",
+      "",
+      ""
+     ]
+    ]
+   }
+  ]
+ },
+ "_id": "rbdt0E7KRIQ5s0ZX",
+ "img": "icons/svg/item-bag.svg",
+ "effects": [],
+ "folder": null,
+ "_key": "!items!rbdt0E7KRIQ5s0ZX",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

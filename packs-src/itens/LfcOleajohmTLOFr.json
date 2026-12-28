@@ -1,0 +1,20 @@
+{
+ "name": "Nome do Grupo",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "description": {
+   "value": "<p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+  }
+ },
+ "effects": [],
+ "_id": "LfcOleajohmTLOFr",
+ "img": "icons/svg/item-bag.svg",
+ "folder": null,
+ "_key": "!items!LfcOleajohmTLOFr",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

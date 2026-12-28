@@ -1,4 +1,5 @@
-*.pdf
+node_modules/
+packs/
 originais/
-fim-dos-tempos-local/
+*.pdf
 *.zip

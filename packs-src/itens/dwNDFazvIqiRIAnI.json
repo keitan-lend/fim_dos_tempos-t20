@@ -1,0 +1,21 @@
+{
+ "name": "Nadine (Parceiro)",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque.</p><p>Fim dos Tempos, Aventura 1; Tormenta20, Capítulo 6.</p>"
+  }
+ },
+ "_id": "dwNDFazvIqiRIAnI",
+ "img": "icons/svg/item-bag.svg",
+ "effects": [],
+ "folder": null,
+ "_key": "!items!dwNDFazvIqiRIAnI",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

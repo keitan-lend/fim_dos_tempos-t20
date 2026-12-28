@@ -1,0 +1,40 @@
+{
+ "name": "Líder do Grupo",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "description": {
+   "value": "<p>O grupo precisa de um líder. Recebe +1 em Iniciativa por membro, dividido como quiser entre os personagens. Ajuste o valor do efeito para a parte que coube a você.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+  }
+ },
+ "effects": [
+  {
+   "name": "Líder: Iniciativa do grupo",
+   "img": "icons/svg/upgrade.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.inic.bonus",
+      "value": "1",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "ICNiatYTeJDq4bub",
+   "_key": "!items.effects!kqdyQ6DHpybhFm9r.ICNiatYTeJDq4bub"
+  }
+ ],
+ "_id": "kqdyQ6DHpybhFm9r",
+ "img": "icons/svg/item-bag.svg",
+ "folder": null,
+ "_key": "!items!kqdyQ6DHpybhFm9r",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

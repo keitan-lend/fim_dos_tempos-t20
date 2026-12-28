@@ -1,0 +1,20 @@
+{
+ "name": "Base do Grupo",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "description": {
+   "value": "<p>O grupo precisa de uma base. Dentro dela, todos podem usar, além dos próprios PM, a reserva da base: a média dos PM dos membros. A reserva recupera 1 PM por dia.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+  }
+ },
+ "effects": [],
+ "_id": "APp6m1tArisqPS0l",
+ "img": "icons/svg/item-bag.svg",
+ "folder": null,
+ "_key": "!items!APp6m1tArisqPS0l",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

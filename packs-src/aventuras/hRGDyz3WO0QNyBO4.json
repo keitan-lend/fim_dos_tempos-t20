@@ -1,0 +1,217 @@
+{
+ "_id": "hRGDyz3WO0QNyBO4",
+ "_key": "!adventures!hRGDyz3WO0QNyBO4",
+ "name": "Fim dos Tempos 00 - Regras para Grupos",
+ "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
+ "caption": "Fim dos Tempos - 00 - Regras para Grupos",
+ "description": "<p>Regras de grupo: nome, líder e base, com a ficha da Base do Grupo e uma macro que calcula os PM.</p>",
+ "folders": [
+  {
+   "_id": "CqVTuJvtUmGo1Aqe",
+   "name": "Fim dos Tempos",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "XTUpyQMRcJLC3F8O",
+   "name": "00 - Regras para Grupos",
+   "type": "Item",
+   "folder": "CqVTuJvtUmGo1Aqe",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "etGTrqCuewJ8qVKl",
+   "name": "00 - Regras para Grupos",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "lo18fAKZdDo0ajwm",
+   "name": "00 - Regras para Grupos",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "2TYNc255XYSF5cyw",
+   "name": "Fim dos Tempos",
+   "type": "Macro",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "h8mfbw5PyVOr1Uzx",
+   "name": "00 - Regras para Grupos",
+   "type": "Macro",
+   "folder": "2TYNc255XYSF5cyw",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "e1ItfHjG7NBO8FuY",
+   "name": "Base do Grupo",
+   "type": "npc",
+   "img": "icons/svg/house.svg",
+   "folder": "lo18fAKZdDo0ajwm",
+   "ownership": {
+    "default": 3
+   },
+   "items": [],
+   "system": {
+    "attributes": {
+     "pm": {
+      "value": 0,
+      "max": 0
+     }
+    }
+   }
+  }
+ ],
+ "items": [
+  {
+   "name": "Nome do Grupo",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "description": {
+     "value": "<p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+    }
+   },
+   "effects": [],
+   "_id": "LfcOleajohmTLOFr",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "XTUpyQMRcJLC3F8O"
+  },
+  {
+   "name": "Líder do Grupo",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "description": {
+     "value": "<p>O grupo precisa de um líder. Recebe +1 em Iniciativa por membro, dividido como quiser entre os personagens. Ajuste o valor do efeito para a parte que coube a você.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+    }
+   },
+   "effects": [
+    {
+     "name": "Líder: Iniciativa do grupo",
+     "img": "icons/svg/upgrade.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.inic.bonus",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "ICNiatYTeJDq4bub"
+    }
+   ],
+   "_id": "kqdyQ6DHpybhFm9r",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "XTUpyQMRcJLC3F8O"
+  },
+  {
+   "name": "Base do Grupo",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "description": {
+     "value": "<p>O grupo precisa de uma base. Dentro dela, todos podem usar, além dos próprios PM, a reserva da base: a média dos PM dos membros. A reserva recupera 1 PM por dia.</p><p><em>Fim dos Tempos, p. 61.</em></p>"
+    }
+   },
+   "effects": [],
+   "_id": "APp6m1tArisqPS0l",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "XTUpyQMRcJLC3F8O"
+  }
+ ],
+ "journal": [
+  {
+   "_id": "iAcFkRe8Aaz9hOA3",
+   "name": "Regras para Grupos",
+   "folder": "etGTrqCuewJ8qVKl",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "text",
+     "text": {
+      "content": "<h2>Nome</h2><p>O grupo precisa de um nome. Ao usar a ação auxílio em outro membro, o bônus concedido aumenta em +1.</p><h2>Líder</h2><p>O grupo precisa de um líder. Recebe +1 em Iniciativa por membro, dividido como quiser entre os personagens. Ajuste o valor do efeito para a parte que coube a você.</p><h2>Base</h2><p>O grupo precisa de uma base. Dentro dela, todos podem usar, além dos próprios PM, a reserva da base: a média dos PM dos membros. A reserva recupera 1 PM por dia.</p><p><em>Fim dos Tempos, p. 61.</em></p>",
+      "format": 1
+     },
+     "_id": "2ntXlR1OI5IsjrJd",
+     "name": "Regras para Grupos"
+    }
+   ]
+  }
+ ],
+ "macros": [
+  {
+   "_id": "oG7ZgEnZI85CJAhF",
+   "name": "Atualizar Base do Grupo",
+   "type": "script",
+   "img": "icons/svg/house.svg",
+   "command": "const herois = game.actors.filter(a => a.type === \"character\" && a.hasPlayerOwner);\nconst base = game.actors.getName(\"Base do Grupo\");\nif (!herois.length || !base) return ui.notifications.warn(\"É preciso ter a ficha Base do Grupo e personagens de jogadores.\");\nconst max = Math.floor(herois.reduce((t, a) => t + (a.system.attributes.pm.max ?? 0), 0) / herois.length);\nawait base.update({\"system.attributes.pm.max\": max, \"system.attributes.pm.value\": max});\nui.notifications.info(`Base do Grupo: ${max} PM.`);",
+   "folder": "h8mfbw5PyVOr1Uzx",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   }
+  }
+ ],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 0,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

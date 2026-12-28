@@ -1,0 +1,3 @@
+{ "name": "fim_dos_tempos-t20", "private": true, "type": "module",
+  "scripts": { "pack": "node scripts/compile.mjs" },
+  "devDependencies": { "@foundryvtt/foundryvtt-cli": "^3" } }

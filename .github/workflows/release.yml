@@ -1,15 +1,14 @@
 name: release
-on:
-  push:
-    tags: ["v*"]
-permissions:
-  contents: write
+on: { push: { tags: ["v*"] } }
+permissions: { contents: write }
 jobs:
-  release:
+  build:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: zip -r module.zip module.json scripts data assets README.md
-      - env:
-          GH_TOKEN: ${{ github.token }}
-        run: gh release create "$GITHUB_REF_NAME" module.json module.zip --generate-notes
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm install && npm run pack
+      - run: zip -r module.zip module.json packs assets README.md
+      - uses: softprops/action-gh-release@v2
+        with: { files: "module.json, module.zip" }

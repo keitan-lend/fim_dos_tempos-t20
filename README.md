@@ -15,11 +15,11 @@ Em **Add-on Modules > Install Module**, cole:
 `https://github.com/keitan-lend/fim_dos_tempos-t20/releases/latest/download/module.json`
 
 ## Uso
-Ative o módulo e clique em **Importar Fim dos Tempos** na aba Cenas. Arquivos já importados são ignorados.
+Ative o módulo, abra o compêndio **Fim dos Tempos: Aventuras**, escolha a parte e clique em **Importar**. Os poderes, parceiros e itens também ficam no compêndio próprio.
 
-## Conteúdo (0.3.0)
-Regras para Grupos: poderes Nome, Líder e Base do Grupo e um diário resumo. Arraste os poderes para cada personagem. No do Líder, ajuste o valor do efeito. O botão **Atualizar Base do Grupo** cria ou recalcula a reserva de PM (média dos personagens dos jogadores, arredondada para baixo); a recuperação de 1 PM por dia é manual.
+## Conteúdo (0.4.0)
+- **00 - Regras para Grupos:** poderes Nome, Líder e Base, diário, ficha Base do Grupo e a macro **Atualizar Base do Grupo** (restaura os PM para a média dos personagens).
+- **01 - Aventura 1:** 3 fichas, 2 parceiros, 2 armas de metal arco-íris e 2 handouts. Não há mapas.
 
-Aventura 1: 3 fichas, 2 parceiros, 2 armas de metal arco-íris e 2 handouts. Ela não tem mapas.
-
-Mapas próprios podem ser colocados em `Data/fim-dos-tempos-local/<parte>/{mapas,tokens,handouts}/` e importados pelo mesmo botão.
+## Desenvolvimento
+`python scripts/build.py && npm install && npm run pack`
