@@ -1,26 +1,29 @@
-// Caixas "Conteúdo a importar" na janela de importação das aventuras.
+// Na primeira importação o Foundry não oferece escolha do conteúdo; estas caixas suprem isso.
+// Depois de importada, a janela já traz as caixas do próprio Foundry e nada é acrescentado.
 const MOD = "fim_dos_tempos-t20";
-const CONJUNTOS = { Actor: ["actors", "Fichas"], Item: ["items", "Poderes, parceiros e itens"], JournalEntry: ["journal", "Handouts e diários"], Macro: ["macros", "Macros"] };
+const TIPOS = { Actor: ["actors", "Fichas"], Item: ["items", "Poderes, parceiros e itens"], Scene: ["scenes", "Cenas"],
+  JournalEntry: ["journal", "Handouts e diários"], Macro: ["macros", "Macros"] };
 const desmarcados = new Map();
 
 function adicionarOpcoes(app, element) {
   const adventure = app.document ?? app.adventure ?? app.object;
   if (!adventure?.pack?.startsWith(`${MOD}.`)) return;
   const root = element instanceof HTMLElement ? element : element[0];
-  if (root.querySelector(".fdt-conjuntos")) return;
-  const fora = desmarcados.get(adventure.uuid) ?? new Set();
+  root.querySelector(".fdt-conjuntos")?.remove();
+  if (root.querySelector("input[type=checkbox]")) return desmarcados.delete(adventure.uuid);
+  const fora = new Set();
   desmarcados.set(adventure.uuid, fora);
   const fieldset = document.createElement("fieldset");
   fieldset.className = "fdt-conjuntos";
   fieldset.innerHTML = "<legend>Conteúdo a importar</legend>";
-  for (const [tipo, [campo, nome]] of Object.entries(CONJUNTOS)) {
+  for (const [tipo, [campo, nome]] of Object.entries(TIPOS)) {
     const total = adventure[campo]?.size ?? 0;
     if (!total) continue;
     const label = document.createElement("label");
     label.style.display = "block";
     const input = document.createElement("input");
     input.type = "checkbox";
-    input.checked = !fora.has(tipo);
+    input.checked = true;
     input.addEventListener("change", (ev) => { ev.stopPropagation(); input.checked ? fora.delete(tipo) : fora.add(tipo); });
     label.append(input, ` ${nome} (${total})`);
     fieldset.append(label);

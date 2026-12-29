@@ -47,7 +47,7 @@
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
+    "coreVersion": "14.370"
    },
    "_id": "3tV6rYANlQJAiosO",
    "_key": "!items.effects!dwNDFazvIqiRIAnI.3tV6rYANlQJAiosO"
@@ -58,6 +58,6 @@
  "_stats": {
   "systemId": "tormenta20",
   "systemVersion": "1.6.7",
-  "coreVersion": "14"
+  "coreVersion": "14.370"
  }
 }

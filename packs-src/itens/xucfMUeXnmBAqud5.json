@@ -91,7 +91,7 @@
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
+    "coreVersion": "14.370"
    },
    "_id": "OrgivaBd03gLI1s5",
    "_key": "!items.effects!xucfMUeXnmBAqud5.OrgivaBd03gLI1s5"
@@ -134,7 +134,7 @@
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
+    "coreVersion": "14.370"
    },
    "_id": "CP6IbTf2tU9NuLgV",
    "_key": "!items.effects!xucfMUeXnmBAqud5.CP6IbTf2tU9NuLgV"
@@ -145,6 +145,6 @@
  "_stats": {
   "systemId": "tormenta20",
   "systemVersion": "1.6.7",
-  "coreVersion": "14"
+  "coreVersion": "14.370"
  }
 }

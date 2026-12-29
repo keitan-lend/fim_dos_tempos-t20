@@ -111,7 +111,7 @@
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
+    "coreVersion": "14.370"
    },
    "_id": "e1ItfHjG7NBO8FuY",
    "name": "Base do Grupo",
@@ -180,7 +180,7 @@
      "_stats": {
       "systemId": "tormenta20",
       "systemVersion": "1.6.7",
-      "coreVersion": "14"
+      "coreVersion": "14.370"
      },
      "_id": "VFtm6TF8t9yIaJs2"
     }
@@ -246,7 +246,7 @@
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
+    "coreVersion": "14.370"
    },
    "pages": [
     {
@@ -273,7 +273,7 @@
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
+    "coreVersion": "14.370"
    }
   }
  ],
@@ -287,6 +287,6 @@
  "_stats": {
   "systemId": "tormenta20",
   "systemVersion": "1.6.7",
-  "coreVersion": "14"
+  "coreVersion": "14.370"
  }
 }

@@ -38,69 +38,292 @@
  "macros": [],
  "scenes": [
   {
-   "_id": "pcQyYGVmI7lbDDHY",
-   "name": "Colinas Centrais de Zakharov",
    "folder": "OU5blTGwpnKnEP2I",
+   "name": "Colinas Centrais de Zakharov",
+   "navigation": false,
+   "thumb": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp",
    "width": 3000,
    "height": 1732,
    "padding": 0,
-   "navigation": false,
-   "thumb": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp",
+   "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+   },
    "grid": {
     "type": 0,
     "size": 100,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
     "distance": 1,
     "units": "km"
    },
-   "initialLevel": "defaultLevel0000",
+   "tokenVision": false,
+   "fog": {
+    "colors": {
+     "explored": null,
+     "unexplored": null
+    },
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+     "enabled": true,
+     "alpha": 0.5,
+     "bright": false,
+     "color": null,
+     "coloration": 1,
+     "luminosity": 0,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     }
+    },
+    "cycle": true,
+    "base": {
+     "hue": 0,
+     "intensity": 0,
+     "luminosity": 0,
+     "saturation": 0,
+     "shadows": 0
+    },
+    "dark": {
+     "hue": 0.7138888888888889,
+     "intensity": 0,
+     "luminosity": -0.25,
+     "saturation": 0,
+     "shadows": 0
+    }
+   },
+   "drawings": [],
+   "tokens": [],
+   "lights": [],
+   "notes": [],
+   "sounds": [],
+   "regions": [],
+   "tiles": [],
+   "walls": [],
+   "playlist": null,
+   "playlistSound": null,
+   "journal": null,
+   "journalEntryPage": null,
+   "weather": "",
+   "flags": {},
+   "navName": "",
+   "ownership": {
+    "default": 0
+   },
+   "shiftX": 0,
+   "shiftY": 0,
    "levels": [
     {
      "_id": "defaultLevel0000",
-     "name": "Térreo",
+     "name": "Colinas Centrais de Zakharov",
      "background": {
-      "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp"
+      "color": "#3d3846",
+      "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "elevation": {
+      "bottom": 0,
+      "top": null
+     },
+     "foreground": {
+      "src": null,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "fog": {
+      "src": null
+     },
+     "textures": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "fill",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0
+     },
+     "visibility": {
+      "levels": []
+     },
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14.370"
      }
     }
    ],
-   "flags": {},
+   "initialLevel": "defaultLevel0000",
+   "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+   },
+   "templates": [],
+   "_id": "pcQyYGVmI7lbDDHY",
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
-   }
+    "coreVersion": "14.370"
+   },
+   "sort": 0
   },
   {
-   "_id": "DBWchexHEbIHzYDv",
-   "name": "Forte Cabeça-de-Martelo",
    "folder": "OU5blTGwpnKnEP2I",
+   "name": "Forte Cabeça-de-Martelo",
+   "navigation": false,
+   "thumb": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp",
    "width": 3258,
    "height": 2422,
    "padding": 0,
-   "navigation": false,
-   "thumb": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp",
+   "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+   },
    "grid": {
     "type": 1,
     "size": 70,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
     "distance": 1.5,
-    "units": "m",
-    "alpha": 0.2
+    "units": "m"
    },
-   "initialLevel": "defaultLevel0000",
+   "tokenVision": false,
+   "fog": {
+    "colors": {
+     "explored": null,
+     "unexplored": null
+    },
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+     "enabled": true,
+     "alpha": 0.5,
+     "bright": false,
+     "color": null,
+     "coloration": 1,
+     "luminosity": 0,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     }
+    },
+    "cycle": true,
+    "base": {
+     "hue": 0,
+     "intensity": 0,
+     "luminosity": 0,
+     "saturation": 0,
+     "shadows": 0
+    },
+    "dark": {
+     "hue": 0.7138888888888889,
+     "intensity": 0,
+     "luminosity": -0.25,
+     "saturation": 0,
+     "shadows": 0
+    }
+   },
+   "drawings": [],
+   "tokens": [],
+   "lights": [],
+   "notes": [],
+   "sounds": [],
+   "regions": [],
+   "tiles": [],
+   "walls": [],
+   "playlist": null,
+   "playlistSound": null,
+   "journal": null,
+   "journalEntryPage": null,
+   "weather": "",
+   "flags": {},
+   "navName": "",
+   "ownership": {
+    "default": 0
+   },
+   "shiftX": 0,
+   "shiftY": 0,
    "levels": [
     {
      "_id": "defaultLevel0000",
-     "name": "Térreo",
+     "name": "Forte Cabeça-de-Martelo",
      "background": {
-      "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp"
+      "color": "#3d3846",
+      "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "elevation": {
+      "bottom": 0,
+      "top": null
+     },
+     "foreground": {
+      "src": null,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "fog": {
+      "src": null
+     },
+     "textures": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "fill",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0
+     },
+     "visibility": {
+      "levels": []
+     },
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14.370"
      }
     }
    ],
-   "flags": {},
+   "initialLevel": "defaultLevel0000",
+   "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+   },
+   "templates": [],
+   "_id": "DBWchexHEbIHzYDv",
    "_stats": {
     "systemId": "tormenta20",
     "systemVersion": "1.6.7",
-    "coreVersion": "14"
-   }
+    "coreVersion": "14.370"
+   },
+   "sort": 0
   }
  ],
  "tables": [],
@@ -112,6 +335,6 @@
  "_stats": {
   "systemId": "tormenta20",
   "systemVersion": "1.6.7",
-  "coreVersion": "14"
+  "coreVersion": "14.370"
  }
 }

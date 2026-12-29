@@ -6,7 +6,7 @@ def nid(*p):
     n=int(hashlib.sha256("|".join(p).encode()).hexdigest(),16); s=""
     for _ in range(16): n,r=divmod(n,62); s+=ABC[r]
     return s
-STATS={"systemId":"tormenta20","systemVersion":"1.6.7","coreVersion":"14"}
+STATS={"systemId":"tormenta20","systemVersion":"1.6.7","coreVersion":"14.370"}
 def grava(pack,doc): json.dump(doc,open(f"packs-src/{pack}/{doc['_id']}.json","w"),ensure_ascii=False,indent=1)
 def item(i,*chave):
     i=dict(i,_id=nid(*chave,i["name"]))
@@ -14,6 +14,13 @@ def item(i,*chave):
     i["effects"]=list(i.get("effects",[]))+efeitos_de(i["name"])
     i["effects"]=[dict(e,_id=nid(*chave,i["name"],e["name"])) for e in i["effects"]]
     return i
+def cena(c,i,folder):
+    """Parte de uma cena exportada do v14: o fundo fica em levels[0].background.src."""
+    s=json.load(open("scripts/cena-v14-modelo.json",encoding="utf-8"))
+    s.update(_id=i,name=c["name"],folder=folder,width=c["width"],height=c["height"],thumb=c["src"],flags={},_stats=STATS,sort=0)
+    s["grid"].update(c["grid"])
+    nivel=s["levels"][0]; nivel.update(name=c["name"],_stats=STATS); nivel["background"]["src"]=c["src"]
+    return s
 def pasta(nome,tipo,pai=None):
     return {"_id":nid("pasta",tipo,nome),"name":nome,"type":tipo,"folder":pai,"sorting":"a","color":"#6b0606"}
 METAL="<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>"
@@ -73,9 +80,7 @@ for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     base={"effects":[],"flags":{},"_stats":STATS}
     atores=[]; itens=[]; diarios=[]; macros=[]; cenas=[]
     for c in d.get("cenas",[]):
-        cenas.append({"_id":nid(k,"cena",c["name"]),"name":c["name"],"folder":destino("Scene",c["name"]),"width":c["width"],"height":c["height"],
-          "padding":0,"navigation":False,"thumb":c["src"],"grid":c["grid"],"initialLevel":"defaultLevel0000",
-          "levels":[{"_id":"defaultLevel0000","name":"Térreo","background":{"src":c["src"]}}],"flags":{},"_stats":STATS})
+        cenas.append(cena(c,nid(k,"cena",c["name"]),destino("Scene",c["name"])))
     for a in d["atores"]:
         atores.append(dict(base,**a,_id=nid(k,"ator",a["name"]),folder=destino("Actor",a["name"])) | {"items":[item(i,k,a["name"]) for i in a["items"]]})
     for i in d["itens"]:
