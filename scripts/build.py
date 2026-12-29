@@ -26,11 +26,14 @@ METAIS=[("Metal arco-íris: elemento",[("dano","1")]),("Metal arco-íris: contra
 def efeitos_de(nome):
     if nome=="Nome do Grupo": return [uso("Auxílio do grupo",[("roll",1)],["skill","attack"])]
     if nome.startswith("Nadine"): return [uso("Nadine: +2 em ataque",[("ataque",2)],["attack"])]
+    if nome.startswith("Vyrda"): return [uso("Vyrda: +1d8 de dano corpo a corpo",[("dano","1d8")],["attack"])]
+    if nome.startswith("Plateia"): return [uso("Plateia: +2 em ataque",[("ataque",2)],["attack"])]
+    if nome.startswith("Híbridos"): return [uso("Híbridos: +1d6 de dano à distância",[("dano","1d6")],["attack"])]
     if nome.startswith("Doran"): return [uso("Doran: Ataque Furtivo",[("dano","1d6")],["attack"])]
     if "metal arco-íris" in nome: return [uso(n,c,["attack"]) for n,c in METAIS]
     return []
 SUB={"Actor":lambda n:"Fichas da base" if n=="Base do Grupo" else "Criaturas",
-     "Item":lambda n:"Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Poderes de grupo",
+     "Item":lambda n:"Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith("Poção") else "Poderes de grupo",
      "JournalEntry":lambda n:"Regras" if n.startswith("Regras") else "Handouts","Macro":lambda n:"Macros do grupo"}
 MACRO='''const herois = game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
 const base = game.actors.getName("Base do Grupo");
@@ -47,7 +50,8 @@ def pasta_pack(pack,nome,tipo):
         grava(pack,dict(pasta(nome,tipo),_id=i,_key=f"!folders!{i}"))
     return FEITAS[pack,nome]
 for ordem,(arq,resumo) in enumerate([("regras-de-grupo","Regras de grupo: nome, líder e base, com a ficha da Base do Grupo e uma macro que calcula os PM."),
-                                     ("aventura-01","Primeira aventura do arco: fichas, parceiros, armas de metal arco-íris e handouts.")]):
+                                     ("aventura-01","Primeira aventura do arco: fichas, parceiros, armas de metal arco-íris e handouts."),
+                                     ("aventura-02","Segunda aventura do arco: cinco fichas, três parceiros, uma poção e handouts.")]):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]
     def destino(tipo,nome):

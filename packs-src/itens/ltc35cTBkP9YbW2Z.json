@@ -1,0 +1,63 @@
+{
+ "name": "Plateia (Parceiro)",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque, por um combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+  }
+ },
+ "_id": "ltc35cTBkP9YbW2Z",
+ "img": "icons/svg/item-bag.svg",
+ "effects": [
+  {
+   "name": "Plateia: +2 em ataque",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "ataque",
+      "value": 2,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "wibuUSE75hwNTF6V",
+   "_key": "!items.effects!ltc35cTBkP9YbW2Z.wibuUSE75hwNTF6V"
+  }
+ ],
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!ltc35cTBkP9YbW2Z",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

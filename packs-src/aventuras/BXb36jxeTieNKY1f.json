@@ -1,0 +1,1686 @@
+{
+ "_id": "BXb36jxeTieNKY1f",
+ "_key": "!adventures!BXb36jxeTieNKY1f",
+ "name": "Fim dos Tempos 02 - Aventura 2",
+ "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
+ "caption": "Fim dos Tempos - 02 - Aventura 2",
+ "description": "<p>Segunda aventura do arco: cinco fichas, três parceiros, uma poção e handouts.</p>",
+ "folders": [
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "dTs4MFRiJaCE7Kvn",
+   "name": "02 - Aventura 2",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "X7r4fIVNFY0YDbwm",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "dTs4MFRiJaCE7Kvn",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "CqVTuJvtUmGo1Aqe",
+   "name": "Fim dos Tempos",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "vzX3DS3SeTJuHWKm",
+   "name": "02 - Aventura 2",
+   "type": "Item",
+   "folder": "CqVTuJvtUmGo1Aqe",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "itc7a7v0FnwscgCn",
+   "name": "Parceiros",
+   "type": "Item",
+   "folder": "vzX3DS3SeTJuHWKm",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "sIL4OuajZ09SHU6D",
+   "name": "Consumíveis",
+   "type": "Item",
+   "folder": "vzX3DS3SeTJuHWKm",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "gpgoUDlop1p9U4dM",
+   "name": "02 - Aventura 2",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "5qzhbKC99laqQI5P",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "gpgoUDlop1p9U4dM",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "X'illirienn",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "X'illirienn",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Língua de fogo",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+5",
+          "corte",
+          "weapon"
+         ],
+         [
+          "1d6",
+          "fogo",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "7mSH9zCjMKezqzOa",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Incendiar",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Quem sofre o dano de fogo fica em chamas (Reflexos CD 18 evita).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "LdbpDTj8vYZcukan",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Pirotecnia",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Ao acertar, quem vê o alvo fica ofuscado por 1 rodada (Reflexos CD 18 evita).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "t9rVjJ6A9SSbu7Wl",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 1
+     },
+     "des": {
+      "base": 5
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 2
+     },
+     "car": {
+      "base": 4
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 55,
+      "max": 55
+     },
+     "defesa": {
+      "base": 21
+     },
+     "movement": {
+      "walk": {
+       "base": 15
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "esp",
+     "resistencias": "imunidade a acertos críticos, atordoamento, fogo, metabolismo e movimento; RD 5/frio; vulnerabilidade a frio"
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {
+      "fogo": {
+       "imunidade": true
+      },
+      "frio": {
+       "vulnerabilidade": true
+      }
+     }
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 2
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 2
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 4
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 2
+     },
+     "atua": {
+      "atributo": "car",
+      "treinado": true,
+      "outros": 2
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 8
+     }
+    }
+   },
+   "_id": "9wYIDQRRtL5eEBys",
+   "folder": "X7r4fIVNFY0YDbwm"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Bhuluk",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Bhuluk",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Picareta coberta de insetos",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 4,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+2",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "k8mNbGg5ZncWLTo1",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Armadura de Insetos",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Defesa +6. Ao sofrer dano, ele é reduzido à metade e o bônus cai 2; em 0, a habilidade acaba. Reduza o valor do efeito conforme o combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Armadura de Insetos (+6)",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": true,
+       "disabled": false,
+       "system": {
+        "changes": [
+         {
+          "key": "system.attributes.defesa.bonus",
+          "value": "6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ]
+       },
+       "_id": "zmKZNNId9z96xCnq"
+      }
+     ],
+     "_id": "F91nciP93cNdzMIM",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Escudo de Insetos",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Reação. O primeiro ataque corpo a corpo errado contra ele em cada turno custa 1d4 PV (veneno) ao atacante.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "s714EIeUJRKD0GUz",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Enxame",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Movimento: cria 1d4+1 enxames em alcance curto (voo 9 m, 1 PV, For 1, Des 14). Outra ação de movimento os desloca; uma ação padrão faz com que envenenem criaturas adjacentes (1d4 PV cada).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "7vSeP8LlC8oWjnWd",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Veneno",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>O veneno da picareta causa perda de 1d4 PV.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "xv4zbudyK8jAnHfx",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 2
+     },
+     "des": {
+      "base": 1
+     },
+     "con": {
+      "base": 5
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 2
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 63,
+      "max": 63
+     },
+     "defesa": {
+      "base": 16
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 1
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   },
+   "_id": "ul7J6uPdVj1zgFFD",
+   "folder": "X7r4fIVNFY0YDbwm"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Gronko",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/aventura-02/tokens/gronko.webp",
+   "prototypeToken": {
+    "name": "Gronko",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-02/tokens/gronko.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Bocarra estomacal",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+6",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "abu8UJ4cm1O1zEv7",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Agarrar Aprimorado",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Ao acertar a bocarra, pode agarrar (+16).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "6sKbdEr7QeBK2RwN",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Digestão Insana",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Enquanto engole alguém, no início do turno dele quem está em alcance curto testa Vontade CD 20 ou fica pasmo por 1 turno (uma vez por cena).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "M05aIPOfpmuCQwXY",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Engolir",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Contra quem já está agarrado (Médio ou menor). Engolido sofre 1d4+6 de esmagamento e 2d4 de ácido por rodada. Escapa com agarrar ou causando 15 de dano ao estômago (Defesa 17).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "NUHLCoTWNBvmZZ2f",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Regurgitar",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Cone de 9 m, 4d4 de ácido e enjoado por 1 rodada (Reflexos CD 20: metade, sem enjoo). Recarga: usar Engolir.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "Ey7f4y2teAoMfLHf",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 4
+     },
+     "des": {
+      "base": -1
+     },
+     "con": {
+      "base": 7
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 70,
+      "max": 70
+     },
+     "defesa": {
+      "base": 17
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     },
+     "sentidos": {
+      "value": []
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 7
+     }
+    }
+   },
+   "_id": "LUWLlE3GjTgMOtFM",
+   "folder": "X7r4fIVNFY0YDbwm"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Gaspar",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Gaspar",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Marreta de madeira",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d10+17",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "5NH2pvb7gVqKVytF",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Anatomia Insana",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>25% de chance de ignorar o dano extra de crítico ou ataque furtivo.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "Gw0mu2oS4h9VVqkp",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Golpe Avassalador",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Ao acertar, arremessa o alvo 1d4 x 1,5 m, que fica caído; contra obstáculo, 1d6 de impacto por 1,5 m (Fortitude CD 18 evita).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "CBo6f0LYSW5zcNIJ",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Garotinho Assustado",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>-5 em resistência contra medo.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "XnOBfnbPEVtBkg4s",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 6
+     },
+     "des": {
+      "base": 1
+     },
+     "con": {
+      "base": 4
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 64,
+      "max": 64
+     },
+     "defesa": {
+      "base": 18
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     },
+     "sentidos": {
+      "value": []
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 1
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 1
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 10
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 7
+     }
+    }
+   },
+   "_id": "QuHCu1d7avXOR2CS",
+   "folder": "X7r4fIVNFY0YDbwm"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Zardu",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/aventura-02/tokens/zardu.webp",
+   "prototypeToken": {
+    "name": "Zardu",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-02/tokens/zardu.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Adaga",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d4-1",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "Q8QVZBhX1piJQ8Cv",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Bombas Ilusórias",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Alcance curto, 4d6 de impacto (Reflexos CD 20: metade).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "Ik9TXClvxDxfzJjV",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Engenhosidade",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Uma vez por rodada, soma a Inteligência em um teste de perícia que não seja ataque.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "vs9SFhec1kTzt6g6",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Meu Palco",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre, uma vez por rodada. Escolha: Buraco (1d6 e caído, Vontade CD 20 evita); Fogos (todos ofuscados 1 rodada); Fumaça (camuflagem total até o próximo turno); Palhaço Sinistro (2d6, Vontade CD 20 evita); Mil Faces (quatro cópias, uma vez por cena).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "unDdXHJ2QALM2UFg",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Ilusão ou Realidade",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Como ilusão: uma vez por rodada, dispara as bombas sem recarga. Quem perceber a ilusão ganha +5 na resistência e pode usar Reflexos ou Vontade.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "ZqIMGozUf4s1RPdb",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": -1
+     },
+     "des": {
+      "base": 2
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": 5
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": 2
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 32,
+      "max": 32
+     },
+     "defesa": {
+      "base": 18
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     },
+     "sentidos": {
+      "value": []
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 5
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": false,
+      "outros": 1
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 4
+     },
+     "enga": {
+      "atributo": "car",
+      "treinado": true,
+      "outros": 5
+     },
+     "mist": {
+      "atributo": "int",
+      "treinado": true,
+      "outros": 2
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 6
+     }
+    }
+   },
+   "_id": "0ztHpDIgacGjH0eK",
+   "folder": "X7r4fIVNFY0YDbwm"
+  }
+ ],
+ "items": [
+  {
+   "name": "Vyrda (Parceiro)",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro fortão iniciante. Uma vez por rodada, +1d8 em um dano corpo a corpo.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+    }
+   },
+   "_id": "GDepVlbbU3P5J29e",
+   "img": "icons/svg/item-bag.svg",
+   "effects": [
+    {
+     "name": "Vyrda: +1d8 de dano corpo a corpo",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d8",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "eems0HjdKQIKe6NH"
+    }
+   ],
+   "folder": "itc7a7v0FnwscgCn"
+  },
+  {
+   "name": "Plateia (Parceiro)",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque, por um combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+    }
+   },
+   "_id": "ltc35cTBkP9YbW2Z",
+   "img": "icons/svg/item-bag.svg",
+   "effects": [
+    {
+     "name": "Plateia: +2 em ataque",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "ataque",
+        "value": 2,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "wibuUSE75hwNTF6V"
+    }
+   ],
+   "folder": "itc7a7v0FnwscgCn"
+  },
+  {
+   "name": "Híbridos Profanos (Parceiro)",
+   "type": "poder",
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro atirador iniciante. Uma vez por rodada, +1d6 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+    }
+   },
+   "_id": "dKfE50Fr9tRrRoYZ",
+   "img": "icons/svg/item-bag.svg",
+   "effects": [
+    {
+     "name": "Híbridos: +1d6 de dano à distância",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14"
+     },
+     "_id": "IxIZa0ENi1QWXDFl"
+    }
+   ],
+   "folder": "itc7a7v0FnwscgCn"
+  },
+  {
+   "name": "Poção de Físico Divino",
+   "type": "consumivel",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+   "system": {
+    "description": {
+     "value": "<p>O alvo se torna uma versão mais poderosa de si mesmo. O alvo recebe +2 em Força, Destreza ou Constituição, a sua escolha. Esse aumento não oferece PV ou PM adicionais.</p>",
+     "unidentified": ""
+    },
+    "source": "",
+    "carregado": true,
+    "peso": 0.5,
+    "espacos": 0.5,
+    "qtd": 1,
+    "preco": 270,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "scene",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "touch",
+    "alvo": "",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": ""
+    },
+    "rolls": [],
+    "tipo": "potion",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "subtipo": "",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [
+    {
+     "origin": "Item.hSqgnFjh4qbtFzFq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {}
+     },
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": "sceneEnd",
+      "expired": false
+     },
+     "disabled": false,
+     "_id": "f5uzvs4Nz5cGJgeB",
+     "transfer": false,
+     "_stats": {
+      "coreVersion": "14.366",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.0",
+      "createdTime": 1788042504362,
+      "modifiedTime": 1788042504362,
+      "lastModifiedBy": "4fJviA1Q4qcjwsna",
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     },
+     "name": "Poção de Físico Divino (Força)",
+     "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.atributos.for.bonus",
+        "value": 2,
+        "priority": null,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "targets": [],
+      "status": null,
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": null,
+       "names": [],
+       "types": []
+      },
+      "aura": {
+       "isAura": false,
+       "range": 0,
+       "disposition": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "sort": 0,
+     "start": null,
+     "showIcon": 1,
+     "folder": null
+    },
+    {
+     "origin": "Item.hSqgnFjh4qbtFzFq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {}
+     },
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": "sceneEnd",
+      "expired": false
+     },
+     "disabled": false,
+     "_id": "JNvnpjHLvmT53ySp",
+     "transfer": false,
+     "_stats": {
+      "coreVersion": "14.366",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.0",
+      "createdTime": 1788042504362,
+      "modifiedTime": 1788042504362,
+      "lastModifiedBy": "4fJviA1Q4qcjwsna",
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     },
+     "name": "Poção do Físico Divino (Constituição)",
+     "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.atributos.con.bonus",
+        "value": 2,
+        "priority": null,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "targets": [],
+      "status": null,
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": null,
+       "names": [],
+       "types": []
+      },
+      "aura": {
+       "isAura": false,
+       "range": 0,
+       "disposition": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "sort": 0,
+     "start": null,
+     "showIcon": 1,
+     "folder": null
+    },
+    {
+     "origin": "Item.hSqgnFjh4qbtFzFq",
+     "tint": "#ffffff",
+     "flags": {
+      "tormenta20": {}
+     },
+     "duration": {
+      "value": null,
+      "units": "seconds",
+      "expiry": "sceneEnd",
+      "expired": false
+     },
+     "disabled": false,
+     "_id": "gOiiNx6XD6ZIPm43",
+     "transfer": false,
+     "_stats": {
+      "coreVersion": "14.366",
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.0",
+      "createdTime": 1788042504362,
+      "modifiedTime": 1788042504362,
+      "lastModifiedBy": "4fJviA1Q4qcjwsna",
+      "compendiumSource": null,
+      "duplicateSource": null,
+      "exportSource": null
+     },
+     "name": "Poção do Físico Divino (Destreza)",
+     "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+     "type": "base",
+     "system": {
+      "changes": [
+       {
+        "key": "system.atributos.des.bonus",
+        "value": 2,
+        "priority": null,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "targets": [],
+      "status": null,
+      "onuse": false,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": null,
+       "names": [],
+       "types": []
+      },
+      "aura": {
+       "isAura": false,
+       "range": 0,
+       "disposition": []
+      }
+     },
+     "description": "",
+     "statuses": [],
+     "sort": 0,
+     "start": null,
+     "showIcon": 1,
+     "folder": null
+    }
+   ],
+   "_id": "XvFLBynvzbGVkNR5",
+   "folder": "sIL4OuajZ09SHU6D"
+  }
+ ],
+ "journal": [
+  {
+   "_id": "PzQ2sRbMizjhIkiL",
+   "name": "Aventura 2: abertura",
+   "folder": "5qzhbKC99laqQI5P",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-02/handouts/abertura.webp",
+     "_id": "lZ2YUf6gxxHgHHQg",
+     "name": "Aventura 2: abertura"
+    }
+   ]
+  },
+  {
+   "_id": "zmgDxQDCfGjhhl3i",
+   "name": "O circo",
+   "folder": "5qzhbKC99laqQI5P",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-02/handouts/circo.webp",
+     "_id": "RqTt8JjIfDMKfSId",
+     "name": "O circo"
+    }
+   ]
+  },
+  {
+   "_id": "MHxr2GDTXnWbwIDk",
+   "name": "Ilustração da p. 79",
+   "folder": "5qzhbKC99laqQI5P",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-02/handouts/ilustracao-79.webp",
+     "_id": "16H93XBbWqn7BUAo",
+     "name": "Ilustração da p. 79"
+    }
+   ]
+  },
+  {
+   "_id": "OMVXl6Jx5YZW5sO9",
+   "name": "Ilustração da p. 91",
+   "folder": "5qzhbKC99laqQI5P",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-02/handouts/ilustracao-91.webp",
+     "_id": "lpuDJuv2BsgJlmF4",
+     "name": "Ilustração da p. 91"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 2000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

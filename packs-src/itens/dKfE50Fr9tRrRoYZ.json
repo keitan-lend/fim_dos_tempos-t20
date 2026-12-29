@@ -1,0 +1,63 @@
+{
+ "name": "Híbridos Profanos (Parceiro)",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro atirador iniciante. Uma vez por rodada, +1d6 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+  }
+ },
+ "_id": "dKfE50Fr9tRrRoYZ",
+ "img": "icons/svg/item-bag.svg",
+ "effects": [
+  {
+   "name": "Híbridos: +1d6 de dano à distância",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d6",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "IxIZa0ENi1QWXDFl",
+   "_key": "!items.effects!dKfE50Fr9tRrRoYZ.IxIZa0ENi1QWXDFl"
+  }
+ ],
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!dKfE50Fr9tRrRoYZ",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

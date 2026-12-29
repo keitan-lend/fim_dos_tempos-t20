@@ -1,0 +1,276 @@
+{
+ "name": "Poção de Físico Divino",
+ "type": "consumivel",
+ "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+ "system": {
+  "description": {
+   "value": "<p>O alvo se torna uma versão mais poderosa de si mesmo. O alvo recebe +2 em Força, Destreza ou Constituição, a sua escolha. Esse aumento não oferece PV ou PM adicionais.</p>",
+   "unidentified": ""
+  },
+  "source": "",
+  "carregado": true,
+  "peso": 0.5,
+  "espacos": 0.5,
+  "qtd": 1,
+  "preco": 270,
+  "pv": {
+   "value": 0,
+   "max": 0
+  },
+  "rd": 0,
+  "ativacao": {
+   "execucao": "action",
+   "custo": 0,
+   "qtd": "",
+   "condicao": "",
+   "special": ""
+  },
+  "duracao": {
+   "value": 0,
+   "units": "scene",
+   "special": ""
+  },
+  "range": {
+   "value": null,
+   "units": ""
+  },
+  "consume": {
+   "type": "",
+   "target": "",
+   "amount": null,
+   "mpMultiplier": false
+  },
+  "efeito": "",
+  "alcance": "touch",
+  "alvo": "",
+  "area": "",
+  "resistencia": {
+   "pericia": "",
+   "atributo": "sab",
+   "bonus": 0,
+   "txt": ""
+  },
+  "rolls": [],
+  "tipo": "potion",
+  "chatFlavor": "",
+  "origin": "",
+  "tags": [],
+  "chatGif": "",
+  "upgrades": {
+   "melhoria1": "",
+   "melhoria2": "",
+   "melhoria3": "",
+   "melhoria4": "",
+   "material": "",
+   "encanto1": "",
+   "encanto2": "",
+   "encanto3": ""
+  },
+  "subtipo": "",
+  "rolltags": [],
+  "automationtags": [],
+  "enableAutoUpgrades": true
+ },
+ "effects": [
+  {
+   "origin": "Item.hSqgnFjh4qbtFzFq",
+   "tint": "#ffffff",
+   "flags": {
+    "tormenta20": {}
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": "sceneEnd",
+    "expired": false
+   },
+   "disabled": false,
+   "_id": "f5uzvs4Nz5cGJgeB",
+   "transfer": false,
+   "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.0",
+    "createdTime": 1788042504362,
+    "modifiedTime": 1788042504362,
+    "lastModifiedBy": "4fJviA1Q4qcjwsna",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "name": "Poção de Físico Divino (Força)",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.atributos.for.bonus",
+      "value": 2,
+      "priority": null,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "targets": [],
+    "status": null,
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": null,
+     "names": [],
+     "types": []
+    },
+    "aura": {
+     "isAura": false,
+     "range": 0,
+     "disposition": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "sort": 0,
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!XvFLBynvzbGVkNR5.f5uzvs4Nz5cGJgeB"
+  },
+  {
+   "origin": "Item.hSqgnFjh4qbtFzFq",
+   "tint": "#ffffff",
+   "flags": {
+    "tormenta20": {}
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": "sceneEnd",
+    "expired": false
+   },
+   "disabled": false,
+   "_id": "JNvnpjHLvmT53ySp",
+   "transfer": false,
+   "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.0",
+    "createdTime": 1788042504362,
+    "modifiedTime": 1788042504362,
+    "lastModifiedBy": "4fJviA1Q4qcjwsna",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "name": "Poção do Físico Divino (Constituição)",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.atributos.con.bonus",
+      "value": 2,
+      "priority": null,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "targets": [],
+    "status": null,
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": null,
+     "names": [],
+     "types": []
+    },
+    "aura": {
+     "isAura": false,
+     "range": 0,
+     "disposition": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "sort": 0,
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!XvFLBynvzbGVkNR5.JNvnpjHLvmT53ySp"
+  },
+  {
+   "origin": "Item.hSqgnFjh4qbtFzFq",
+   "tint": "#ffffff",
+   "flags": {
+    "tormenta20": {}
+   },
+   "duration": {
+    "value": null,
+    "units": "seconds",
+    "expiry": "sceneEnd",
+    "expired": false
+   },
+   "disabled": false,
+   "_id": "gOiiNx6XD6ZIPm43",
+   "transfer": false,
+   "_stats": {
+    "coreVersion": "14.366",
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.0",
+    "createdTime": 1788042504362,
+    "modifiedTime": 1788042504362,
+    "lastModifiedBy": "4fJviA1Q4qcjwsna",
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null
+   },
+   "name": "Poção do Físico Divino (Destreza)",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+   "type": "base",
+   "system": {
+    "changes": [
+     {
+      "key": "system.atributos.des.bonus",
+      "value": 2,
+      "priority": null,
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "targets": [],
+    "status": null,
+    "onuse": false,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": null,
+     "names": [],
+     "types": []
+    },
+    "aura": {
+     "isAura": false,
+     "range": 0,
+     "disposition": []
+    }
+   },
+   "description": "",
+   "statuses": [],
+   "sort": 0,
+   "start": null,
+   "showIcon": 1,
+   "folder": null,
+   "_key": "!items.effects!XvFLBynvzbGVkNR5.gOiiNx6XD6ZIPm43"
+  }
+ ],
+ "_id": "XvFLBynvzbGVkNR5",
+ "folder": "RXRVyTjgu35pnLnJ",
+ "_key": "!items!XvFLBynvzbGVkNR5",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

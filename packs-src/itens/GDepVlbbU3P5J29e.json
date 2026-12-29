@@ -1,0 +1,63 @@
+{
+ "name": "Vyrda (Parceiro)",
+ "type": "poder",
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro fortão iniciante. Uma vez por rodada, +1d8 em um dano corpo a corpo.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+  }
+ },
+ "_id": "GDepVlbbU3P5J29e",
+ "img": "icons/svg/item-bag.svg",
+ "effects": [
+  {
+   "name": "Vyrda: +1d8 de dano corpo a corpo",
+   "type": "base",
+   "img": "icons/svg/aura.svg",
+   "transfer": false,
+   "disabled": true,
+   "description": "",
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d8",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    },
+    "upgrade": {
+     "type": null,
+     "itemType": []
+    }
+   },
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "_id": "eems0HjdKQIKe6NH",
+   "_key": "!items.effects!GDepVlbbU3P5J29e.eems0HjdKQIKe6NH"
+  }
+ ],
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!GDepVlbbU3P5J29e",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}
