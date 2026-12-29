@@ -1,0 +1,52 @@
+{
+ "name": "Isabrine (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Isabrine: +1d8 de dano corpo a corpo",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d8",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "_id": "4luATM4GfA4Fyynb",
+   "_key": "!items.effects!8rQ81JWZ38ZJaePf.4luATM4GfA4Fyynb"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: fortona iniciante. Uma vez por rodada, +1d8 em um dano corpo a corpo.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "8rQ81JWZ38ZJaePf",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!8rQ81JWZ38ZJaePf",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

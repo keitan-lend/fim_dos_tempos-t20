@@ -1,0 +1,21 @@
+{
+ "name": "Cletus Rigby (Parceiro)",
+ "type": "poder",
+ "effects": [],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: adepto e magivocador mestre. Magias de 1º e 2º círculo custam -1 PM (cumulativo), CD +2 e +2 dados de dano. Pode abandonar o grupo se ofendido (teste social CD 25).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "m6XdEs280SIB9WuW",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!m6XdEs280SIB9WuW",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

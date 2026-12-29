@@ -1,0 +1,21 @@
+{
+ "name": "Dona Erneshia (Parceiro)",
+ "type": "poder",
+ "effects": [],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: auxiliar de conhecimento. Não luta. Uma vez por rodada revela uma característica, resistência ou vulnerabilidade de um inimigo sem nome.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "p0iuZyjcyfhU7p4q",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!p0iuZyjcyfhU7p4q",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

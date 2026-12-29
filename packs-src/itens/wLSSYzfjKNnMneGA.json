@@ -1,0 +1,53 @@
+{
+ "name": "Mabel LeBlanc (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Mabel: resistências",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.fort.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     },
+     {
+      "key": "system.pericias.refl.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     },
+     {
+      "key": "system.pericias.vont.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "Jm7jRJdAOCiPnflp",
+   "_key": "!items.effects!wLSSYzfjKNnMneGA.Jm7jRJdAOCiPnflp"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: ajudante veterana. +2 em Fortitude, Reflexos e Vontade.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "wLSSYzfjKNnMneGA",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!wLSSYzfjKNnMneGA",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

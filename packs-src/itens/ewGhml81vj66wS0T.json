@@ -1,0 +1,21 @@
+{
+ "name": "Bartram Zonnar (Parceiro)",
+ "type": "poder",
+ "effects": [],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: ajudante iniciante. +2 em Ofício (armeiro) e Ofício (carpinteiro).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "ewGhml81vj66wS0T",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!ewGhml81vj66wS0T",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Raguria (Parceiro)",
+ "type": "poder",
+ "effects": [],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: destruidora veterana. Uma vez por rodada, 2 PM: 4d6 de ácido em alcance curto. Tem atrito com Moira.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "ueEZiji03Q8XMc40",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!ueEZiji03Q8XMc40",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

@@ -1,0 +1,21 @@
+{
+ "name": "Abner (Parceiro)",
+ "type": "poder",
+ "effects": [],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: médico iniciante. Pode gastar 1 PM para curar 1d8+1 PV de uma criatura adjacente (uma vez por rodada).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "5yvbR9joOjQ0IGUB",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!5yvbR9joOjQ0IGUB",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

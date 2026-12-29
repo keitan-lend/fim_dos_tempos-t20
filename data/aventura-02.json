@@ -993,7 +993,7 @@
     "tipo": "geral",
     "subtipo": "Parceiros",
     "description": {
-     "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque, por um combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+     "value": "<p>Parceiro combatente iniciante. +1 em testes de ataque, por um combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
     }
    }
   },

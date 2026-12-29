@@ -36,9 +36,9 @@ def material():
     return [base]
 def efeitos_de(nome):
     if nome=="Nome do Grupo": return [uso("Auxílio do grupo",[("roll",1)],["skill","attack"])]
-    if nome.startswith("Nadine"): return [uso("Nadine: +2 em ataque",[("ataque",2)],["attack"])]
+    if nome.startswith("Nadine"): return [uso("Nadine: +1 em ataque",[("ataque",1)],["attack"])]
     if nome.startswith("Vyrda"): return [uso("Vyrda: +1d8 de dano corpo a corpo",[("dano","1d8")],["attack"])]
-    if nome.startswith("Plateia"): return [uso("Plateia: +2 em ataque",[("ataque",2)],["attack"])]
+    if nome.startswith("Plateia"): return [uso("Plateia: +1 em ataque",[("ataque",1)],["attack"])]
     if nome.startswith("Híbridos"): return [uso("Híbridos: +1d6 de dano à distância",[("dano","1d6")],["attack"])]
     if nome.startswith("Doran"): return [uso("Doran: Ataque Furtivo",[("dano","1d6")],["attack"])]
     if "metal arco-íris" in nome.lower() and not nome.startswith("Metal"): return material()
@@ -55,6 +55,7 @@ ui.notifications.info(`Base do Grupo: ${max} PM.`);'''
 shutil.rmtree("packs-src",ignore_errors=True)
 for p in ("aventuras","itens","efeitos"): os.makedirs(f"packs-src/{p}")
 FEITAS={}
+IDS={}
 def pasta_pack(pack,nome,tipo):
     if (pack,nome) not in FEITAS:
         i=nid("pack",pack,nome); FEITAS[pack,nome]=i
@@ -67,7 +68,8 @@ LISTA=[
  ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-04","Aventura 04","O terror que veio do céu","A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno e handouts. A narrativa e a condução das cenas estão no livro."),
- ("aventura-045","Aventura 04.5","Plano das Colinas Centrais","Um interlúdio entre a quarta e a quinta aventura. Não tem fichas nem itens próprios: traz os handouts ilustrados do capítulo. A narrativa e a condução das cenas estão no livro.")]
+ ("aventura-045","Aventura 04.5","Plano das Colinas Centrais","Um interlúdio entre a quarta e a quinta aventura. Não tem fichas nem itens próprios: traz os handouts ilustrados do capítulo. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-05","Aventura 05","A noite dos maníacos aberrantes","A quinta aventura do arco, com a defesa do Forte. Traz as fichas dos atacantes, a lista de parceiros com seus efeitos, um diário com as regras de parceiros e handouts. Use o mapa do Forte que está na Introdução. A narrativa e a condução das cenas estão no livro.")]
 for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]
@@ -85,7 +87,7 @@ for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     for a in d["atores"]:
         atores.append(dict(base,**a,_id=nid(k,"ator",a["name"]),folder=destino("Actor",a["name"])) | {"items":[item(i,k,a["name"]) for i in a["items"]]})
     for i in d["itens"]:
-        doc=item(i,k,"item"); doc["folder"]=destino("Item",i["name"]); itens.append(doc)
+        doc=item(i,*IDS.setdefault(i["name"],(k,"item"))); doc["folder"]=destino("Item",i["name"]); itens.append(doc)
         solto=json.loads(json.dumps(doc)); solto.update(folder=pasta_pack('itens',SUB['Item'](i['name']),'Item'),_key=f"!items!{doc['_id']}",_stats=STATS)
         for e in solto["effects"]: e["_key"]=f"!items.effects!{doc['_id']}.{e['_id']}"
         grava("itens",solto)

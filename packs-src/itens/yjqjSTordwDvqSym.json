@@ -1,0 +1,52 @@
+{
+ "name": "Haran Gallobalt (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Haran: +1 em ataque",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "ataque",
+      "value": "1",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "_id": "ae00IpjR6DC2eCz9",
+   "_key": "!items.effects!yjqjSTordwDvqSym.ae00IpjR6DC2eCz9"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: combatente iniciante. +1 em testes de ataque.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "yjqjSTordwDvqSym",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!yjqjSTordwDvqSym",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

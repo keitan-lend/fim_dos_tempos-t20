@@ -1,0 +1,52 @@
+{
+ "name": "Gaspar LeBlanc (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Gaspar: +1d12 de dano corpo a corpo",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d12",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "_id": "rGrsUEEv1Uh5jNjq",
+   "_key": "!items.effects!grvE3qMsEiGEL2RA.rGrsUEEv1Uh5jNjq"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: fortão veterano. Uma vez por rodada, +1d12 em um dano corpo a corpo. Se Mabel for ferida, ele vai ajudá-la.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "grvE3qMsEiGEL2RA",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!grvE3qMsEiGEL2RA",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

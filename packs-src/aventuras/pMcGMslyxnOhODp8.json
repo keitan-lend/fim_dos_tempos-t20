@@ -1,0 +1,2183 @@
+{
+ "_id": "pMcGMslyxnOhODp8",
+ "_key": "!adventures!pMcGMslyxnOhODp8",
+ "name": "A noite dos maníacos aberrantes",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/a05.webp",
+ "folder": "wErMxHaL8LluVOV2",
+ "caption": "Fim dos Tempos, Arco 1, Aventura 05 - A noite dos maníacos aberrantes.",
+ "description": "<p>A quinta aventura do arco, com a defesa do Forte. Traz as fichas dos atacantes, a lista de parceiros com seus efeitos, um diário com as regras de parceiros e handouts. Use o mapa do Forte que está na Introdução. A narrativa e a condução das cenas estão no livro.</p>",
+ "folders": [
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "AdBIiBfx1xIcG2oF",
+   "name": "05 - Aventura 5",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "bmvVOx1FdGjO8Hab",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "AdBIiBfx1xIcG2oF",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "CqVTuJvtUmGo1Aqe",
+   "name": "Fim dos Tempos",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "PDXsStTTBKmuRpJs",
+   "name": "05 - Aventura 5",
+   "type": "Item",
+   "folder": "CqVTuJvtUmGo1Aqe",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "bW1te2fyZZ3iHzpp",
+   "name": "Parceiros",
+   "type": "Item",
+   "folder": "PDXsStTTBKmuRpJs",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "HbIW9mayhbmtq4H1",
+   "name": "05 - Aventura 5",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "CruzN0IG9mEIVBfF",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "HbIW9mayhbmtq4H1",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "BwllZ3F8nRmdUWVU",
+   "name": "Regras",
+   "type": "JournalEntry",
+   "folder": "HbIW9mayhbmtq4H1",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Irmão da Companhia",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Irmão da Companhia",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Espada curta",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+6",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "CwdRUGlOnHMKsOpe",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Pistola",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "xN5SiFkeT8v1qCWA",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Ataque Furtivo",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Uma vez por rodada, +2d6 contra alvo desprevenido ou flanqueado (à distância, só em alcance curto).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Ataque Furtivo +2d6",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "2d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "6eyRkMOZdeccicd3"
+      }
+     ],
+     "_id": "OOiTuj8qnciOpjB2",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Bomba",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Completa. Área de 3 m de raio em alcance curto, 6d6 de impacto (Reflexos CD 16: metade). Só um em cada quatro irmãos tem uma.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "FAGveK7pjsTNbVkf",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 1
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 0
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": 0
+     }
+    },
+    "attributes": {
+     "nd": "1",
+     "pv": {
+      "value": 12,
+      "max": 12
+     },
+     "defesa": {
+      "base": 15
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 1
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 3
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 2
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "inti": {
+      "atributo": "car",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 8
+     }
+    }
+   },
+   "_id": "HR1VaJOz61vXpOz0",
+   "folder": "bmvVOx1FdGjO8Hab"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Bando Desesperado",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Bando Desesperado",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Espada curta",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+4",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "1OJqyqXCXtNJm5HF",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Arco curto",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "GhxisvxbKGmquX3l",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Ataque em Bando",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Se o ataque supera a Defesa por 10 ou mais, causa o dobro do dano; se errar, causa metade.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "on3IuT4MoZFPJoqL",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Ataque Furtivo",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Uma vez por rodada, +4d6 contra alvo desprevenido ou flanqueado.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Ataque Furtivo +4d6",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "4d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "uqWc4RCogCaKqpjD"
+      }
+     ],
+     "_id": "6uNNk9CrAKC9EV1o",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Bomba",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Completa, uma vez por cena. Área de 4,5 m de raio, 12d6 de impacto (Reflexos CD 18: metade).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "RB1uY5WZFJDAzUBl",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Forma Coletiva",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Imune a efeitos sem dano que afetam uma só criatura; sofre 50% a mais de dano de área. Trespassar permite um ataque adicional contra o bando (uma vez por turno).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "BzB7H4khIl15Fg9s",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 2
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": 0
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "4",
+     "pv": {
+      "value": 50,
+      "max": 50
+     },
+     "defesa": {
+      "base": 15
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "gra"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 0
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "inti": {
+      "atributo": "car",
+      "treinado": false,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 13
+     }
+    }
+   },
+   "_id": "anoL4hC6B0Vot7d6",
+   "folder": "bmvVOx1FdGjO8Hab"
+  }
+ ],
+ "items": [
+  {
+   "name": "Abner (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: médico iniciante. Pode gastar 1 PM para curar 1d8+1 PV de uma criatura adjacente (uma vez por rodada).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "5yvbR9joOjQ0IGUB",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Annabel (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Annabel: +1d6 de dano à distância",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "NbXkpMKY2Nj3PWMh"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: atiradora e médica iniciante. Uma vez por rodada: +1d6 em um dano à distância, ou 1 PM para curar 1d8+1 PV de criatura adjacente.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "88pAsXuQfVZ4DIlP",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Arlo “Olho de Leite” (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Arlo: perícias",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.perc.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.sobr.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "hQ5DvMloAiIl8dMI"
+    },
+    {
+     "name": "Arlo: +1d10 de dano à distância",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d10",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "i8xnKQRV6yVphLkB"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: atirador veterano e perseguidor iniciante. +2 em Percepção e Sobrevivência; uma vez por rodada, +1d10 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "5xt5r9O7Z32iMck5",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Astelle (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: adepta iniciante. Magias de 1º círculo custam -1 PM.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "tnfBf5Mw0jCFqLO3",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Bartram Zonnar (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: ajudante iniciante. +2 em Ofício (armeiro) e Ofício (carpinteiro).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "ewGhml81vj66wS0T",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Belinda Arting (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: médica veterana. Uma vez por rodada, 3 PM: cura 3d8+3 PV ou remove uma condição de criatura adjacente. Com uma ação de movimento, lança Bênção, Físico Divino, Mente Divina ou Orientação pagando o PM. Conserta o dobro no Forte.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "Yo7n1ercYwMcL52i",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Cletus Rigby (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: adepto e magivocador mestre. Magias de 1º e 2º círculo custam -1 PM (cumulativo), CD +2 e +2 dados de dano. Pode abandonar o grupo se ofendido (teste social CD 25).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "m6XdEs280SIB9WuW",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Dona Erneshia (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: auxiliar de conhecimento. Não luta. Uma vez por rodada revela uma característica, resistência ou vulnerabilidade de um inimigo sem nome.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "p0iuZyjcyfhU7p4q",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Doran (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Doran: Ataque Furtivo",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14.370"
+     },
+     "_id": "w0lu2TcFwERtHhBR"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: assassino iniciante. Concede Ataque Furtivo +1d6 (cumulativo).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "FKnR9ulVO78z9PPJ",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Edwina (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Edwina: perícias",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.guer.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.conh.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "zg9W3qMEuaz9k6pB"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: ajudante iniciante. +2 em Guerra e Conhecimento.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "Gf55MfDcXxyB0XNT",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Fermond Aldaman (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Fermond: +1 em ataque",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "ataque",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "6fvgarY5f514M8RT"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: combatente iniciante. +1 em testes de ataque.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "PaJuC0CV0tGvMUKt",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Gaspar LeBlanc (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Gaspar: +1d12 de dano corpo a corpo",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d12",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "rGrsUEEv1Uh5jNjq"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: fortão veterano. Uma vez por rodada, +1d12 em um dano corpo a corpo. Se Mabel for ferida, ele vai ajudá-la.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "grvE3qMsEiGEL2RA",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Grena (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Grena: perícias",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.inic.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.perc.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "7Q80vaKxR5iFEcFo"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: vigilante iniciante. +2 em Iniciativa e Percepção.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "jXILSI9uZgA02XN1",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Haran Gallobalt (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Haran: +1 em ataque",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "ataque",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "ae00IpjR6DC2eCz9"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: combatente iniciante. +1 em testes de ataque.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "yjqjSTordwDvqSym",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Isabrine (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Isabrine: +1d8 de dano corpo a corpo",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d8",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "4luATM4GfA4Fyynb"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: fortona iniciante. Uma vez por rodada, +1d8 em um dano corpo a corpo.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "8rQ81JWZ38ZJaePf",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Jansel Gallobalt (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Jansel: +1d6 de dano à distância",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "GMV5gpnM0weou2CN"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: atirador iniciante. Uma vez por rodada, +1d6 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "964KqWHhK7Bt7JOd",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Jonid, o Homem-Bode (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Jonid: perícias",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.perc.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.sobr.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "YMhrzNNfIrlyF3xz"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: perseguidor veterano. +2 em Percepção e Sobrevivência e o poder Sentidos Aguçados.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "fhtiWijT66FVmS2f",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Mabel LeBlanc (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Mabel: resistências",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.fort.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.refl.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.vont.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "Jm7jRJdAOCiPnflp"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: ajudante veterana. +2 em Fortitude, Reflexos e Vontade.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "wLSSYzfjKNnMneGA",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Moira (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Moira: +2 na Defesa",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.attributes.defesa.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "y1hYgcifArvfn5JC"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: guardiã iniciante. +2 na Defesa. Uma vez por combate, em um momento de crise, cura 1d8+1 PV.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "YV7rTZsQeDezlE9q",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Mortimer (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Mortimer: +1 em ataque",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "ataque",
+        "value": "1",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "hheV14MvgedXT80q"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: combatente iniciante. +1 em testes de ataque. Junto de Morgan, conta como parceiro íntimo.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "en85Sto48lz0wsjN",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Nada Mais que a Verdade Reston (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Reston: perícias",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.conh.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.reli.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "9zKiIv273yQzlK1B"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: ajudante iniciante. +2 em Conhecimento e Religião.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "8XCdnZCGiLj55aOF",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Nadine (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Nadine: +1 em ataque",
+     "type": "base",
+     "img": "icons/svg/aura.svg",
+     "transfer": false,
+     "disabled": true,
+     "description": "",
+     "system": {
+      "changes": [
+       {
+        "key": "ataque",
+        "value": 1,
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      },
+      "upgrade": {
+       "type": null,
+       "itemType": []
+      }
+     },
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14.370"
+     },
+     "_id": "VsH9ipKGHA2nLUpC"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: combatente iniciante. +1 em testes de ataque.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "dwNDFazvIqiRIAnI",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Nathanael Gallobalt (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Nathanael: +1d10 de dano à distância",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d10",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "FECuwvThPOKbN2Hm"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: atirador veterano. Uma vez por rodada, +1d10 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "92qF09IP0kBVoSGX",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Tarik (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Tarik: +1d6 de dano à distância",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d6",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "CKpok7BBWogDzAlX"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: atirador iniciante. Uma vez por rodada, +1d6 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "LD2c0NVhOE3q10YL",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Quimby Ulysses Arronax (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Quimby: perícias",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.pericias.enga.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       },
+       {
+        "key": "system.pericias.ladi.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "b8VlpXWYPbblhhDD"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: destruidor e ajudante iniciante. Uma vez por turno, 1 PM: 2d6 de fogo em alcance curto. +2 em Enganação e Ladinagem.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "Cgdzxa0yzm0PVVCK",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Raguria (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: destruidora veterana. Uma vez por rodada, 2 PM: 4d6 de ácido em alcance curto. Tem atrito com Moira.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "ueEZiji03Q8XMc40",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Ritanna Gallobalt (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Ritanna: +2 na Defesa",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.attributes.defesa.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "BABnmgOhwalvdzTT"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: guardiã iniciante. +2 na Defesa.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "Y0q0h9o9JUmtrxE2",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Salisha Gallobalt (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Salisha: +1d10 de dano à distância",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d10",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "iFzDrDGld4RyzLnf"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: atiradora veterana. Uma vez por rodada, +1d10 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "5FSmaAf6NsljnlBP",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Sargento Morgan de Molok (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Morgan: +2 na Defesa",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": true,
+     "disabled": false,
+     "system": {
+      "changes": [
+       {
+        "key": "system.attributes.defesa.bonus",
+        "value": "2",
+        "type": "add",
+        "phase": "initial"
+       }
+      ]
+     },
+     "_id": "R1SFCrIB49xifxWC"
+    },
+    {
+     "name": "Morgan: +1d12 de dano corpo a corpo",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d12",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "rt9VOrhdvW4fpDVc"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: fortão veterano e guardião iniciante. +2 na Defesa; uma vez por rodada, +1d12 em um dano corpo a corpo. Concede o poder Comandar e suporta um ferimento a mais.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "5fWY0Yrpyg1vwtsi",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Tanna-Toh (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: adepta iniciante. Magias de 1º círculo custam -1 PM.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "kprykCzeLtVk1lin",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Vadrinne (Parceiro)",
+   "type": "poder",
+   "effects": [],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: médica iniciante. Pode gastar 1 PM para curar 1d8+1 PV de uma criatura adjacente (uma vez por rodada).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "3ARvtK921PyLq5Tw",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  },
+  {
+   "name": "Zagar (Parceiro)",
+   "type": "poder",
+   "effects": [
+    {
+     "name": "Zagar: +1d8 de dano corpo a corpo",
+     "img": "icons/svg/aura.svg",
+     "type": "base",
+     "transfer": false,
+     "disabled": true,
+     "system": {
+      "changes": [
+       {
+        "key": "dano",
+        "value": "1d8",
+        "type": "add",
+        "phase": "initial"
+       }
+      ],
+      "onuse": true,
+      "abilityUse": {
+       "description": "",
+       "automatic": false,
+       "aumenta": false,
+       "custo": 0,
+       "names": [],
+       "types": [
+        "attack"
+       ]
+      }
+     },
+     "_id": "mcAyNDPG2SOdOaGw"
+    }
+   ],
+   "system": {
+    "tipo": "geral",
+    "subtipo": "Parceiros",
+    "description": {
+     "value": "<p>Parceiro: fortão iniciante. Uma vez por rodada, +1d8 em um dano corpo a corpo.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+    }
+   },
+   "_id": "qZuLmNCOqPm5koZg",
+   "img": "icons/svg/item-bag.svg",
+   "folder": "bW1te2fyZZ3iHzpp"
+  }
+ ],
+ "journal": [
+  {
+   "_id": "a7UffjGgjSwfnE5b",
+   "name": "Ilustração da p. 142",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p142.webp",
+     "_id": "hKL7fGMa1wyPZAec",
+     "name": "Ilustração da p. 142"
+    }
+   ]
+  },
+  {
+   "_id": "GqQ7dJjSBH0scW5B",
+   "name": "Ilustração da p. 147",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p147.webp",
+     "_id": "kE99Mqc0WUiAAK3P",
+     "name": "Ilustração da p. 147"
+    }
+   ]
+  },
+  {
+   "_id": "Q1emUaIkRrCtiYmS",
+   "name": "Ilustração da p. 148",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p148.webp",
+     "_id": "5cOBYkV9JeZm1Bdo",
+     "name": "Ilustração da p. 148"
+    }
+   ]
+  },
+  {
+   "_id": "TvEcz7nE6KtBAz8J",
+   "name": "Ilustração da p. 150",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p150.webp",
+     "_id": "aeRMbTAxl6NafSUD",
+     "name": "Ilustração da p. 150"
+    }
+   ]
+  },
+  {
+   "_id": "3OzApdznBwCZBeu3",
+   "name": "Ilustração da p. 155",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p155.webp",
+     "_id": "tlxg9IyQG3PoNhxX",
+     "name": "Ilustração da p. 155"
+    }
+   ]
+  },
+  {
+   "_id": "cgNlTrVMIoNJgMRE",
+   "name": "Ilustração da p. 156",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p156.webp",
+     "_id": "Mfy7hBLjEBsieIOU",
+     "name": "Ilustração da p. 156"
+    }
+   ]
+  },
+  {
+   "_id": "N9t3KIwi1wKHasDU",
+   "name": "Ilustração da p. 157",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p157.webp",
+     "_id": "GtAOOdeobm9r8TEU",
+     "name": "Ilustração da p. 157"
+    }
+   ]
+  },
+  {
+   "_id": "ILG6OtHyMpqDYtIi",
+   "name": "Ilustração da p. 162",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p162.webp",
+     "_id": "TbI2TQ72ArHFmkRA",
+     "name": "Ilustração da p. 162"
+    }
+   ]
+  },
+  {
+   "_id": "mKVcO3U0PRjAlHyj",
+   "name": "Ilustração da p. 165",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p165.webp",
+     "_id": "8tg6uylo1elf7N9p",
+     "name": "Ilustração da p. 165"
+    }
+   ]
+  },
+  {
+   "_id": "VwQItLcxMGSgsCgJ",
+   "name": "Ilustração da p. 167",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p167.webp",
+     "_id": "AlvnKuUCfiYRwkO3",
+     "name": "Ilustração da p. 167"
+    }
+   ]
+  },
+  {
+   "_id": "xWXooSLPBmBvxLC0",
+   "name": "Ilustração da p. 168",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p168.webp",
+     "_id": "uoxNWQRHCXKlgmrz",
+     "name": "Ilustração da p. 168"
+    }
+   ]
+  },
+  {
+   "_id": "J3jwPvGzXpWGc4P4",
+   "name": "Ilustração da p. 170",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p170.webp",
+     "_id": "Lyr9dnQFH10soE30",
+     "name": "Ilustração da p. 170"
+    }
+   ]
+  },
+  {
+   "_id": "ZnkXjvms74UDI36R",
+   "name": "Ilustração da p. 171",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p171.webp",
+     "_id": "w5iOF0FclF2fhISl",
+     "name": "Ilustração da p. 171"
+    }
+   ]
+  },
+  {
+   "_id": "7kIEErKm5rLDIj5u",
+   "name": "Ilustração da p. 172",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p172.webp",
+     "_id": "MbX62YfIZqDPRAJe",
+     "name": "Ilustração da p. 172"
+    }
+   ]
+  },
+  {
+   "_id": "a9JVDlsF8lpSlytV",
+   "name": "Ilustração da p. 173",
+   "folder": "CruzN0IG9mEIVBfF",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-05/handouts/p173.webp",
+     "_id": "EGfG8ZhvoXOfBRDm",
+     "name": "Ilustração da p. 173"
+    }
+   ]
+  },
+  {
+   "_id": "B08Z2Be1kLSpHBcp",
+   "name": "Regras de parceiros da Aventura 5",
+   "folder": "BwllZ3F8nRmdUWVU",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "text",
+     "text": {
+      "content": "<h2>Parceiros nesta aventura</h2><p>Cada personagem comanda até 6 parceiros por rodada, um comando para cada, entre NPCs com quem teve contato amistoso ou neutro. Só NPCs treinados entram em combate. Ao fim do turno do jogador, role 1d6: se o resultado for igual ou menor que o número de parceiros usados, um deles (aleatório) fica ferido e sai do combate. Ao fim de cada onda, resultado ímpar significa que o ferido morreu.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>",
+      "format": 1
+     },
+     "_id": "cU7UlQsE46I0vFe3",
+     "name": "Regras de parceiros da Aventura 5"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 7000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

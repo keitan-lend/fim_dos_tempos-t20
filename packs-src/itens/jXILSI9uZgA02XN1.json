@@ -1,0 +1,47 @@
+{
+ "name": "Grena (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Grena: perícias",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.inic.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     },
+     {
+      "key": "system.pericias.perc.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "7Q80vaKxR5iFEcFo",
+   "_key": "!items.effects!jXILSI9uZgA02XN1.7Q80vaKxR5iFEcFo"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: vigilante iniciante. +2 em Iniciativa e Percepção.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "jXILSI9uZgA02XN1",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!jXILSI9uZgA02XN1",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

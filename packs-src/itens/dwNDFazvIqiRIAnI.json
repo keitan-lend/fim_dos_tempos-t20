@@ -1,18 +1,9 @@
 {
  "name": "Nadine (Parceiro)",
  "type": "poder",
- "system": {
-  "tipo": "geral",
-  "subtipo": "Parceiros",
-  "description": {
-   "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque.</p><p>Fim dos Tempos, Aventura 1; Tormenta20, Capítulo 6.</p>"
-  }
- },
- "_id": "dwNDFazvIqiRIAnI",
- "img": "icons/svg/item-bag.svg",
  "effects": [
   {
-   "name": "Nadine: +2 em ataque",
+   "name": "Nadine: +1 em ataque",
    "type": "base",
    "img": "icons/svg/aura.svg",
    "transfer": false,
@@ -22,7 +13,7 @@
     "changes": [
      {
       "key": "ataque",
-      "value": 2,
+      "value": 1,
       "type": "add",
       "phase": "initial"
      }
@@ -49,10 +40,19 @@
     "systemVersion": "1.6.7",
     "coreVersion": "14.370"
    },
-   "_id": "3tV6rYANlQJAiosO",
-   "_key": "!items.effects!dwNDFazvIqiRIAnI.3tV6rYANlQJAiosO"
+   "_id": "VsH9ipKGHA2nLUpC",
+   "_key": "!items.effects!dwNDFazvIqiRIAnI.VsH9ipKGHA2nLUpC"
   }
  ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: combatente iniciante. +1 em testes de ataque.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "dwNDFazvIqiRIAnI",
+ "img": "icons/svg/item-bag.svg",
  "folder": "ZtLwAytai8r71tIQ",
  "_key": "!items!dwNDFazvIqiRIAnI",
  "_stats": {

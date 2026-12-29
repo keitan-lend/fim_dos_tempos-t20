@@ -1,0 +1,21 @@
+{
+ "name": "Belinda Arting (Parceiro)",
+ "type": "poder",
+ "effects": [],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: médica veterana. Uma vez por rodada, 3 PM: cura 3d8+3 PV ou remove uma condição de criatura adjacente. Com uma ação de movimento, lança Bênção, Físico Divino, Mente Divina ou Orientação pagando o PM. Conserta o dobro no Forte.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "Yo7n1ercYwMcL52i",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!Yo7n1ercYwMcL52i",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

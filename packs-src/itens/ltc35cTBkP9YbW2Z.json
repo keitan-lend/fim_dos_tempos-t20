@@ -5,14 +5,14 @@
   "tipo": "geral",
   "subtipo": "Parceiros",
   "description": {
-   "value": "<p>Parceiro combatente iniciante. +2 em testes de ataque, por um combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+   "value": "<p>Parceiro combatente iniciante. +1 em testes de ataque, por um combate.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
   }
  },
  "_id": "ltc35cTBkP9YbW2Z",
  "img": "icons/svg/item-bag.svg",
  "effects": [
   {
-   "name": "Plateia: +2 em ataque",
+   "name": "Plateia: +1 em ataque",
    "type": "base",
    "img": "icons/svg/aura.svg",
    "transfer": false,
@@ -22,7 +22,7 @@
     "changes": [
      {
       "key": "ataque",
-      "value": 2,
+      "value": 1,
       "type": "add",
       "phase": "initial"
      }
@@ -49,8 +49,8 @@
     "systemVersion": "1.6.7",
     "coreVersion": "14.370"
    },
-   "_id": "wibuUSE75hwNTF6V",
-   "_key": "!items.effects!ltc35cTBkP9YbW2Z.wibuUSE75hwNTF6V"
+   "_id": "Omr9omg9E5IdNJLJ",
+   "_key": "!items.effects!ltc35cTBkP9YbW2Z.Omr9omg9E5IdNJLJ"
   }
  ],
  "folder": "ZtLwAytai8r71tIQ",

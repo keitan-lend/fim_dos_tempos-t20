@@ -1,0 +1,52 @@
+{
+ "name": "Annabel (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Annabel: +1d6 de dano à distância",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d6",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "_id": "NbXkpMKY2Nj3PWMh",
+   "_key": "!items.effects!88pAsXuQfVZ4DIlP.NbXkpMKY2Nj3PWMh"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: atiradora e médica iniciante. Uma vez por rodada: +1d6 em um dano à distância, ou 1 PM para curar 1d8+1 PV de criatura adjacente.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "88pAsXuQfVZ4DIlP",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!88pAsXuQfVZ4DIlP",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

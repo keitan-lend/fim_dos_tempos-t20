@@ -1,0 +1,47 @@
+{
+ "name": "Jonid, o Homem-Bode (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Jonid: perícias",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.perc.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     },
+     {
+      "key": "system.pericias.sobr.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "YMhrzNNfIrlyF3xz",
+   "_key": "!items.effects!fhtiWijT66FVmS2f.YMhrzNNfIrlyF3xz"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: perseguidor veterano. +2 em Percepção e Sobrevivência e o poder Sentidos Aguçados.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "fhtiWijT66FVmS2f",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!fhtiWijT66FVmS2f",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Quimby Ulysses Arronax (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Quimby: perícias",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.enga.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     },
+     {
+      "key": "system.pericias.ladi.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "b8VlpXWYPbblhhDD",
+   "_key": "!items.effects!Cgdzxa0yzm0PVVCK.b8VlpXWYPbblhhDD"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: destruidor e ajudante iniciante. Uma vez por turno, 1 PM: 2d6 de fogo em alcance curto. +2 em Enganação e Ladinagem.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "Cgdzxa0yzm0PVVCK",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!Cgdzxa0yzm0PVVCK",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

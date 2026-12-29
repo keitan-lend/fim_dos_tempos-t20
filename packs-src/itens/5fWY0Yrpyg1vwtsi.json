@@ -1,0 +1,71 @@
+{
+ "name": "Sargento Morgan de Molok (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Morgan: +2 na Defesa",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.attributes.defesa.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "R1SFCrIB49xifxWC",
+   "_key": "!items.effects!5fWY0Yrpyg1vwtsi.R1SFCrIB49xifxWC"
+  },
+  {
+   "name": "Morgan: +1d12 de dano corpo a corpo",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d12",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "_id": "rt9VOrhdvW4fpDVc",
+   "_key": "!items.effects!5fWY0Yrpyg1vwtsi.rt9VOrhdvW4fpDVc"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: fortão veterano e guardião iniciante. +2 na Defesa; uma vez por rodada, +1d12 em um dano corpo a corpo. Concede o poder Comandar e suporta um ferimento a mais.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "5fWY0Yrpyg1vwtsi",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!5fWY0Yrpyg1vwtsi",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

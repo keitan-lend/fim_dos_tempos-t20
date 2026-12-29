@@ -1,0 +1,52 @@
+{
+ "name": "Nathanael Gallobalt (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Nathanael: +1d10 de dano à distância",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": false,
+   "disabled": true,
+   "system": {
+    "changes": [
+     {
+      "key": "dano",
+      "value": "1d10",
+      "type": "add",
+      "phase": "initial"
+     }
+    ],
+    "onuse": true,
+    "abilityUse": {
+     "description": "",
+     "automatic": false,
+     "aumenta": false,
+     "custo": 0,
+     "names": [],
+     "types": [
+      "attack"
+     ]
+    }
+   },
+   "_id": "FECuwvThPOKbN2Hm",
+   "_key": "!items.effects!92qF09IP0kBVoSGX.FECuwvThPOKbN2Hm"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: atirador veterano. Uma vez por rodada, +1d10 em um dano à distância.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "92qF09IP0kBVoSGX",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!92qF09IP0kBVoSGX",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "name": "Edwina (Parceiro)",
+ "type": "poder",
+ "effects": [
+  {
+   "name": "Edwina: perícias",
+   "img": "icons/svg/aura.svg",
+   "type": "base",
+   "transfer": true,
+   "disabled": false,
+   "system": {
+    "changes": [
+     {
+      "key": "system.pericias.guer.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     },
+     {
+      "key": "system.pericias.conh.bonus",
+      "value": "2",
+      "type": "add",
+      "phase": "initial"
+     }
+    ]
+   },
+   "_id": "zg9W3qMEuaz9k6pB",
+   "_key": "!items.effects!Gf55MfDcXxyB0XNT.zg9W3qMEuaz9k6pB"
+  }
+ ],
+ "system": {
+  "tipo": "geral",
+  "subtipo": "Parceiros",
+  "description": {
+   "value": "<p>Parceiro: ajudante iniciante. +2 em Guerra e Conhecimento.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
+  }
+ },
+ "_id": "Gf55MfDcXxyB0XNT",
+ "img": "icons/svg/item-bag.svg",
+ "folder": "ZtLwAytai8r71tIQ",
+ "_key": "!items!Gf55MfDcXxyB0XNT",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}
