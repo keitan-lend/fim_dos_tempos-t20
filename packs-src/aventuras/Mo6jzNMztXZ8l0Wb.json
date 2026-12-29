@@ -1,0 +1,2128 @@
+{
+ "_id": "Mo6jzNMztXZ8l0Wb",
+ "_key": "!adventures!Mo6jzNMztXZ8l0Wb",
+ "name": "Templo do Vácuo",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/tv.webp",
+ "folder": "ydmsJYvlooaXwBve",
+ "caption": "Fim dos Tempos, Arco 1, Templo do Vácuo - Templo do Vácuo.",
+ "description": "<p>A masmorra das Colinas Centrais. Traz as fichas de oito criaturas, com ataques, habilidades e efeitos, e handouts ilustrados. As salas, armadilhas, enigmas e a recompensa final estão no livro.</p>",
+ "folders": [
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "NKyZcYw06ubZoYq5",
+   "name": "06 - Templo do Vácuo",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "4cpBSduoXI1YuBYf",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "NKyZcYw06ubZoYq5",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "C2qGqCGwTJ3I89sA",
+   "name": "06 - Templo do Vácuo",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "g97pjRRYJDugGvt4",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "C2qGqCGwTJ3I89sA",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Ameba Gigante Jovem",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Ameba Gigante Jovem",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Pseudópodo (4 ataques)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+4",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "JFXqlgiuqXYi4DPt",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Agarrar Aprimorado",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Ao acertar um pseudópodo, pode agarrar (+14).</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "x9w8Nj36ZHuT3hBZ",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Engolir",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Contra criatura Média ou menor já agarrada. Engolido sofre 2d6+8 de ácido no início do turno da ameba. Escapa com 10 de dano à membrana (Defesa 10) e sai caído.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "wClDcOVKBOS6GMph",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Núcleo",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Engolido pode atacar o núcleo (Defesa 12): ignora a redução de dano e causa dano dobrado.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "oSR2JM0f7WMmxCT7",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Paralisia",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Engolido fica paralisado por 1 minuto (Fortitude CD 18 evita; quem passar fica imune por um dia).</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "2kJafhdhYE6CAD8T",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 4
+     },
+     "des": {
+      "base": -5
+     },
+     "con": {
+      "base": 8
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": -5
+     },
+     "car": {
+      "base": -5
+     }
+    },
+    "attributes": {
+     "nd": "3",
+     "pv": {
+      "value": 126,
+      "max": 126
+     },
+     "defesa": {
+      "base": 18
+     },
+     "movement": {
+      "walk": {
+       "base": 4.5
+      }
+     },
+     "sentidos": {
+      "value": [
+       "cegas"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidade a eletricidade e metamorfose, RD 5, vulnerabilidade a fogo"
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "eletricidade": {
+       "imunidade": true
+      },
+      "fogo": {
+       "vulnerabilidade": true
+      }
+     }
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 4
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 6
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   },
+   "_id": "JFmJUF4Hs0Gl1qUj",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Ameba Gigante Adulta",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Ameba Gigante Adulta",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Pseudópodo (4 ataques)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+5",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "XNrgWhAHyhhETnhd",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Agarrar Aprimorado",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Ao acertar um pseudópodo, pode agarrar (+20).</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "KlDsBfz4HUKCykll",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Engolir",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Contra criatura Grande ou menor já agarrada. Engolido sofre 2d6+9 de ácido no início do turno da ameba. Escapa com 10 de dano à membrana (Defesa 10) e sai caído.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "A2WtEOHtMiBP9Uu0",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Núcleo",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Engolido pode atacar o núcleo (Defesa 12): ignora a redução de dano e causa dano dobrado.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "GFXs6S9z92bwn9gi",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Paralisia",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Engolido fica paralisado por 1 minuto (Fortitude CD 21 evita; quem passar fica imune por um dia).</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "EMydVTmMQGO1nKkL",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 5
+     },
+     "des": {
+      "base": -5
+     },
+     "con": {
+      "base": 9
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": -5
+     },
+     "car": {
+      "base": -5
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 209,
+      "max": 209
+     },
+     "defesa": {
+      "base": 21
+     },
+     "movement": {
+      "walk": {
+       "base": 4.5
+      }
+     },
+     "sentidos": {
+      "value": [
+       "cegas"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidade a eletricidade e metamorfose, RD 10, vulnerabilidade a fogo"
+    },
+    "tracos": {
+     "tamanho": "eno",
+     "resistencias": {
+      "eletricidade": {
+       "imunidade": true
+      },
+      "fogo": {
+       "vulnerabilidade": true
+      }
+     }
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 7
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 6
+     }
+    }
+   },
+   "_id": "SS3Ig9rJ4AI62nmh",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Cardume Carnívoro",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Cardume Carnívoro",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Enxame (dano automático)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "WOpBODBtEMA1T6LZ",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Enxame",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>No fim do turno, causa 2d6 de corte a quem estiver no mesmo espaço. Imune a manobras e efeitos de alvo único sem dano; metade do dano de armas; 50% a mais de dano de área.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "RFi8MAvQUSr6I6QT",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Morte por Mil Dentes",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Cada 6 em um dado de dano gera +1d6.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "0maCjkwmi4SDCtio",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Sangrar",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Quem sofrer 10 ou mais de dano do cardume na rodada fica sangrando.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "BogBb1MUnGTYTl6D",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 0
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -5
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "3",
+     "pv": {
+      "value": 30,
+      "max": 30
+     },
+     "defesa": {
+      "base": 18
+     },
+     "movement": {
+      "walk": {
+       "base": 0
+      },
+      "swim": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "cegas",
+       "penumbra"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "ani",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 6
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": false,
+      "outros": -1
+     }
+    }
+   },
+   "_id": "0HENbrWL1HqQ5nC0",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Cocatriz",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Cocatriz",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Bicada petrificante",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d4+8",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "RymexwTi54JXetVj",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Bicada Petrificante",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Quem sofre dano fica lento (Fortitude CD 19 evita); se já estava lento, fica petrificado. Efeitos que removem paralisia revertem.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "Xvx8Eh5SBH1c7LbJ",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Evasão",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Passando em um teste de Reflexos que reduziria o dano à metade, não sofre dano.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "LotFRiHifap8lEMZ",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 0
+     },
+     "des": {
+      "base": 5
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -5
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "3",
+     "pv": {
+      "value": 98,
+      "max": 98
+     },
+     "defesa": {
+      "base": 22
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      },
+      "fly": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "peq",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 11
+     }
+    }
+   },
+   "_id": "mPLuUk20kiFovi1x",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Mecanículo",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/templo/tokens/mecaniculo.webp",
+   "prototypeToken": {
+    "name": "Mecanículo",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/templo/tokens/mecaniculo.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Picareta aumentada",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 4,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+10",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "drxe1Qbb7nxJw1lZ",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Descarregar",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Reação. Ao cair a 0 PV ou menos, ataca uma criatura adjacente.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "mffFfiLLLzjDPYXF",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 3
+     },
+     "des": {
+      "base": 2
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 0
+     },
+     "car": {
+      "base": -5
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 32,
+      "max": 32
+     },
+     "defesa": {
+      "base": 18
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     },
+     "sentidos": {
+      "value": [
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "con",
+     "resistencias": "redução de ácido, eletricidade e fogo 5"
+    },
+    "tracos": {
+     "tamanho": "peq",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 3
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 6
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 8
+     }
+    }
+   },
+   "_id": "ygVnxWO07vr8toDj",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Monstro da Ferrugem",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Monstro da Ferrugem",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Antena (ferrugem)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "0",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "1tbLjw5SHt2r39Ar",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Mordida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+4",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "RFAeTwyyxEzP03Ki",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Ferrugem",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>A antena destrói objetos de metal atingidos, assim como armas de metal que o firam. Itens mágicos empunhados resistem com Fortitude CD 17. Construtos de metal: Fortitude CD 17 ou ficam fatigados, depois exaustos, depois paralisados.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "QSMizXMHOBa8JUFK",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 0
+     },
+     "des": {
+      "base": 4
+     },
+     "con": {
+      "base": 2
+     },
+     "int": {
+      "base": -4
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 72,
+      "max": 72
+     },
+     "defesa": {
+      "base": 20
+     },
+     "movement": {
+      "walk": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "faro",
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 2
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 9
+     }
+    }
+   },
+   "_id": "KW8wwhlQEbTcCnNu",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Tirano das Águas",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Tirano das Águas",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Mordida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+3",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "2TojXg5PgwlrQKt2",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Garra (2 ataques)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d4+3",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "cTunM5fkTOSVPQ9d",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Frenesi Sangrento",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Cada dano causado com a mordida dá +2 cumulativo em ataque e dano até o fim da cena. Marque o efeito uma vez por acúmulo.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Frenesi Sangrento (+2)",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "ataque",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         },
+         {
+          "key": "dano",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "tyCgCglZMiAcmAyL"
+      }
+     ],
+     "_id": "a8YcAs4LSGu0ES24",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 3
+     },
+     "des": {
+      "base": 2
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "1",
+     "pv": {
+      "value": 16,
+      "max": 16
+     },
+     "defesa": {
+      "base": 15
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      },
+      "swim": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "cegas",
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 1
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 3
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 1
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 2
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 6
+     }
+    }
+   },
+   "_id": "9KhmlyWZiwqwvnuf",
+   "folder": "4cpBSduoXI1YuBYf"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Tirano das Águas Barão",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Tirano das Águas Barão",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Mordida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+10",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "aVEClTrl5Lwd8nRf",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Garra (2 ataques)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d4+10",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "3d6avKnHtN0b8Ont",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Frenesi Sangrento",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Cada dano causado com a mordida dá +2 cumulativo em ataque e dano até o fim da cena. Marque o efeito uma vez por acúmulo.</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Frenesi Sangrento (+2)",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "ataque",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         },
+         {
+          "key": "dano",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "f2UXF556oI0UTLhF"
+      }
+     ],
+     "_id": "PfP69rfsBCcixkjz",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Mutação Rubra",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Escolha uma: Duas Cabeças (mordida extra, não é flanqueado); Escamas Reforçadas (Defesa 28, ligue o efeito); Quatro Braços (duas garras extras); Vômito Cáustico (movimento, criatura adjacente, 4d4 de ácido mais 2d4 na rodada seguinte, Reflexos CD 18 reduz à metade; recarrega ao acertar mordida).</p><p><em>Fim dos Tempos, Templo do Vácuo.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Escamas Reforçadas (+4 na Defesa)",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": true,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "system.attributes.defesa.bonus",
+          "value": "4",
+          "type": "add",
+          "phase": "initial"
+         }
+        ]
+       },
+       "_id": "SEWn3vdpBmnBN4ZK"
+      }
+     ],
+     "_id": "AHXqHzZY3k0rpHgt",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 4
+     },
+     "des": {
+      "base": 2
+     },
+     "con": {
+      "base": 2
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 156,
+      "max": 156
+     },
+     "defesa": {
+      "base": 24
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      },
+      "swim": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "cegas",
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med",
+     "resistencias": {}
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 6
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 6
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 5
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 2
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 9
+     }
+    }
+   },
+   "_id": "OzEsN23rmo4CfKjB",
+   "folder": "4cpBSduoXI1YuBYf"
+  }
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "xkcvNDozTe2zRbRD",
+   "name": "Ilustração da p. 174",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p174.webp",
+     "_id": "ZglxJSazYoXg7S9G",
+     "name": "Ilustração da p. 174"
+    }
+   ]
+  },
+  {
+   "_id": "MdPDEg5UJGkDxiuG",
+   "name": "Ilustração da p. 176",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p176.webp",
+     "_id": "WBomICxAJ2E7adKZ",
+     "name": "Ilustração da p. 176"
+    }
+   ]
+  },
+  {
+   "_id": "D4JDNjFxiI23g6Vs",
+   "name": "Ilustração da p. 177",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p177.webp",
+     "_id": "O5BAL9D9RgIvmy03",
+     "name": "Ilustração da p. 177"
+    }
+   ]
+  },
+  {
+   "_id": "gLLTCa8mGTsxhb3z",
+   "name": "Ilustração da p. 181",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p181.webp",
+     "_id": "EyoEHSh4KA6Pr99z",
+     "name": "Ilustração da p. 181"
+    }
+   ]
+  },
+  {
+   "_id": "TNXo7yEp61xZAQd8",
+   "name": "Ilustração da p. 185",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p185.webp",
+     "_id": "jtgpJOebNpZVpDDj",
+     "name": "Ilustração da p. 185"
+    }
+   ]
+  },
+  {
+   "_id": "vqpdykEHxaWEzdqF",
+   "name": "Ilustração da p. 187",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p187.webp",
+     "_id": "REjy6x5xSbudoeXU",
+     "name": "Ilustração da p. 187"
+    }
+   ]
+  },
+  {
+   "_id": "7oYY5YclVrCwCoSh",
+   "name": "Ilustração da p. 188",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p188.webp",
+     "_id": "dci7zfH4YN0PB4Xh",
+     "name": "Ilustração da p. 188"
+    }
+   ]
+  },
+  {
+   "_id": "b8bXMRjsIMlhI5ON",
+   "name": "Ilustração da p. 190",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p190.webp",
+     "_id": "n3B06kLeldV2o9Hh",
+     "name": "Ilustração da p. 190"
+    }
+   ]
+  },
+  {
+   "_id": "Ssb9qDwUaJ6LaGXA",
+   "name": "Ilustração da p. 195",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p195.webp",
+     "_id": "m5PQCed3S2NuaZsU",
+     "name": "Ilustração da p. 195"
+    }
+   ]
+  },
+  {
+   "_id": "oXvG96tEBUGtRsLX",
+   "name": "Ilustração da p. 197",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p197.webp",
+     "_id": "oKsSDzhSl15SXBqu",
+     "name": "Ilustração da p. 197"
+    }
+   ]
+  },
+  {
+   "_id": "bWyXtWo3yhoNbwtf",
+   "name": "Ilustração da p. 198",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p198.webp",
+     "_id": "7h67YuEhL49Ph3oD",
+     "name": "Ilustração da p. 198"
+    }
+   ]
+  },
+  {
+   "_id": "64elGVVBSYaFFR02",
+   "name": "Ilustração da p. 201",
+   "folder": "g97pjRRYJDugGvt4",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/templo/handouts/p201.webp",
+     "_id": "U7JSsyiYBcAFxMAe",
+     "name": "Ilustração da p. 201"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 8000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}
