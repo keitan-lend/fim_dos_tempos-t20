@@ -420,22 +420,7 @@
    }
   }
  ],
- "itens": [
-  {
-   "name": "Essência Abissal (dose)",
-   "type": "consumivel",
-   "img": "icons/svg/fire.svg",
-   "effects": [],
-   "system": {
-    "tipo": "material",
-    "qtd": 1,
-    "espacos": 0.5,
-    "description": {
-     "value": "<p>Extraída de um cão do inferno (CD 17). A criatura rende 1d4 doses.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
-    }
-   }
-  }
- ],
+ "itens": [],
  "handouts": [
   [
    "Ilustração da p. 110",

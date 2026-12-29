@@ -95,49 +95,6 @@
    },
    "_id": "bBMC33pDIogMTXGq",
    "_key": "!items.effects!rbdt0E7KRIQ5s0ZX.bBMC33pDIogMTXGq"
-  },
-  {
-   "name": "Metal Arco-Íris: contra as Colinas",
-   "type": "base",
-   "img": "icons/svg/aura.svg",
-   "transfer": false,
-   "disabled": true,
-   "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
-   "system": {
-    "changes": [
-     {
-      "key": "dano",
-      "value": "5",
-      "type": "add",
-      "phase": "initial"
-     }
-    ],
-    "onuse": true,
-    "abilityUse": {
-     "description": "",
-     "automatic": false,
-     "aumenta": false,
-     "custo": 0,
-     "names": [],
-     "types": [
-      "attack"
-     ]
-    },
-    "upgrade": {
-     "type": "material",
-     "itemType": [
-      "weapon"
-     ]
-    }
-   },
-   "flags": {},
-   "_stats": {
-    "systemId": "tormenta20",
-    "systemVersion": "1.6.7",
-    "coreVersion": "14.370"
-   },
-   "_id": "xsngRbPGndaBZ0X9",
-   "_key": "!items.effects!rbdt0E7KRIQ5s0ZX.xsngRbPGndaBZ0X9"
   }
  ],
  "folder": "IvV5b1TcywZLaq8w",

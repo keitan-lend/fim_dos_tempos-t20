@@ -1,0 +1,166 @@
+{
+ "_id": "pUGUwlax5UdqCD9U",
+ "_key": "!adventures!pUGUwlax5UdqCD9U",
+ "name": "Plano das Colinas Centrais",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/a045.webp",
+ "folder": "DKHsm1YJcPV1h1Cv",
+ "caption": "Fim dos Tempos, Arco 1, Aventura 04.5 - Plano das Colinas Centrais.",
+ "description": "<p>Um interlúdio entre a quarta e a quinta aventura. Não tem fichas nem itens próprios: traz os handouts ilustrados do capítulo. A narrativa e a condução das cenas estão no livro.</p>",
+ "folders": [
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "xVxldMjBEpsk1Ptl",
+   "name": "04.5 - Aventura 4.5",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "O2FTiHioadcK5M7Z",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "xVxldMjBEpsk1Ptl",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [],
+ "items": [],
+ "journal": [
+  {
+   "_id": "xhhwSvjoZvEHEEQR",
+   "name": "Ilustração da p. 130",
+   "folder": "O2FTiHioadcK5M7Z",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-045/handouts/p130.webp",
+     "_id": "V2ciwpMNh7guwKQN",
+     "name": "Ilustração da p. 130"
+    }
+   ]
+  },
+  {
+   "_id": "tJGJxcldATdFZELY",
+   "name": "Ilustração da p. 133",
+   "folder": "O2FTiHioadcK5M7Z",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-045/handouts/p133.webp",
+     "_id": "yqLGqWNMYsgbnH1M",
+     "name": "Ilustração da p. 133"
+    }
+   ]
+  },
+  {
+   "_id": "FnF0Pv68ZZbRzG1x",
+   "name": "Ilustração da p. 134",
+   "folder": "O2FTiHioadcK5M7Z",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-045/handouts/p134.webp",
+     "_id": "ciBzwRiifw18QOcQ",
+     "name": "Ilustração da p. 134"
+    }
+   ]
+  },
+  {
+   "_id": "bEmPtNcIuSjc6C4h",
+   "name": "Ilustração da p. 137",
+   "folder": "O2FTiHioadcK5M7Z",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-045/handouts/p137.webp",
+     "_id": "TrFBbQ1FUAnLO6BF",
+     "name": "Ilustração da p. 137"
+    }
+   ]
+  },
+  {
+   "_id": "OkDxsE9SjQIdSEY3",
+   "name": "Ilustração da p. 139",
+   "folder": "O2FTiHioadcK5M7Z",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-045/handouts/p139.webp",
+     "_id": "DNY1QlE3umYFFYul",
+     "name": "Ilustração da p. 139"
+    }
+   ]
+  },
+  {
+   "_id": "CEvqVmvj8mpzjjkb",
+   "name": "Ilustração da p. 141",
+   "folder": "O2FTiHioadcK5M7Z",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-045/handouts/p141.webp",
+     "_id": "lblWiLzdTtCZrW7m",
+     "name": "Ilustração da p. 141"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 6000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

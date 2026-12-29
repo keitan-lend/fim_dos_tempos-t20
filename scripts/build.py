@@ -33,8 +33,7 @@ METAIS=[]
 def material():
     mat={"type":"material","itemType":["weapon"]}
     base=uso("Metal Arco-Íris",[("dano","1")],["self"],METAL,mat); base.update(disabled=False); base["system"]["abilityUse"]["automatic"]=True
-    colinas=uso("Metal Arco-Íris: contra as Colinas",[("dano","5")],["attack"],METAL,mat)
-    return [base,colinas]
+    return [base]
 def efeitos_de(nome):
     if nome=="Nome do Grupo": return [uso("Auxílio do grupo",[("roll",1)],["skill","attack"])]
     if nome.startswith("Nadine"): return [uso("Nadine: +2 em ataque",[("ataque",2)],["attack"])]
@@ -65,9 +64,10 @@ LISTA=[
  ("introducao","00 - Introdução","As Colinas Centrais de Zakharov","O ponto de partida da campanha. Traz o mapa regional das Colinas Centrais, usado para acompanhar as viagens do grupo, e o mapa do Forte Cabeça-de-Martelo, com grade, para os encontros dentro e em volta das muralhas. A grade do forte é uma estimativa: ajuste na configuração da cena se for preciso."),
  ("regras-de-grupo","00 - Introdução","Regras para Grupos","Três benefícios para o grupo de personagens: um nome, um líder e uma base. Inclui os poderes, um diário com o resumo, a ficha da Base do Grupo e a macro que calcula a reserva de PM. Use antes da primeira aventura."),
  ("aventura-01","Aventura 01","Tragam-me a cabeça de Bartram Zonnar","A primeira aventura do arco, que apresenta as Colinas Centrais e seus perigos. Traz as fichas das ameaças, dois parceiros que podem acompanhar o grupo, armas de um novo material especial e handouts. A narrativa e a condução das cenas estão no livro."),
- ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros, uma poção e handouts. A narrativa e a condução das cenas estão no livro."),
- ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, uma poção e handouts. A narrativa e a condução das cenas estão no livro."),
- ("aventura-04","Aventura 04","O terror que veio do céu","A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno, a essência abissal e handouts. A narrativa e a condução das cenas estão no livro.")]
+ ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-04","Aventura 04","O terror que veio do céu","A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-045","Aventura 04.5","Plano das Colinas Centrais","Um interlúdio entre a quarta e a quinta aventura. Não tem fichas nem itens próprios: traz os handouts ilustrados do capítulo. A narrativa e a condução das cenas estão no livro.")]
 for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]
@@ -106,7 +106,4 @@ for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
 for e in material():
     i=nid("efeito",e["name"]); e.update(_id=i,_key=f"!effects!{i}",folder=pasta_pack("efeitos","Materiais","ActiveEffect"))
     grava("efeitos",e)
-i=nid("material","arco-iris")
-grava("itens",{"_id":i,"_key":f"!items!{i}","name":"Metal Arco-Íris","type":"consumivel","img":"icons/commodities/metal/ingot-stamped-spiral.webp",
-  "folder":pasta_pack("itens","Materiais especiais","Item"),"effects":[],"flags":{},"_stats":STATS,
-  "system":{"tipo":"material","qtd":1,"espacos":1,"description":{"value":"<p><strong>[Material Especial]</strong></p>"+METAL}}})
+

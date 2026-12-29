@@ -17,16 +17,16 @@ Em **Add-on Modules > Install Module**, cole:
 ## Uso
 Ative o módulo, abra o compêndio **Fim dos Tempos: Aventuras**, escolha a parte e escolha o conteúdo e clique em **Importar**. Os poderes, parceiros e itens também ficam no compêndio próprio.
 
-## Conteúdo (0.10.0)
+## Conteúdo (0.11.0)
 - **Introdução:** mapas das Colinas Centrais e do Forte Cabeça-de-Martelo.
 - **00 - Regras para Grupos:** poderes Nome, Líder e Base, diário, ficha Base do Grupo e a macro **Atualizar Base do Grupo** (restaura os PM para a média dos personagens).
 - **01 - Aventura 1:** 3 fichas, 2 parceiros, 2 armas de metal arco-íris e 2 handouts. 
-- **02 - Aventura 2:** 5 fichas, 3 parceiros, Poção de Físico Divino e 4 handouts. X’illirienn, Bhuluk e Gaspar usam ícone padrão.
-- **03 - Aventura 3:** 5 fichas, Poção de Sono e 5 handouts. Só Lorelei tem token próprio.
-- **04 - Aventura 4:** mapa da Harpia, Bandoleiro, Cão do Inferno, essência abissal e 9 handouts.
+- **02 - Aventura 2:** 5 fichas, 3 parceiros e 4 handouts. X’illirienn, Bhuluk e Gaspar usam ícone padrão.
+- **03 - Aventura 3:** 5 fichas e 5 handouts. Só Lorelei tem token próprio.
+- **04 - Aventura 4:** mapa da Harpia, Bandoleiro, Cão do Inferno, 9 handouts.
 
 ## Metal Arco-Íris
-Material especial para armas, em **Extras**. O +1 de dano é automático; o efeito contra as Colinas soma mais 5 (total +6) e é marcado na rolagem.
+Material especial para armas, em **Extras**. O +1 de dano é automático. Contra habitantes corrompidos das Colinas o total é +6: some os 5 restantes à mão.
 
 ## Desenvolvimento
 `python scripts/build.py && npm install && npm run pack`

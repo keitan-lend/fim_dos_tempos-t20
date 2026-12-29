@@ -5,7 +5,7 @@
  "img": "modules/fim_dos_tempos-t20/assets/capas/a03.webp",
  "folder": "a9cMIKEuzAFiD0Fs",
  "caption": "Fim dos Tempos, Arco 1, Aventura 03 - Cultistas puristas devem morrer.",
- "description": "<p>A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, uma poção e handouts. A narrativa e a condução das cenas estão no livro.</p>",
+ "description": "<p>A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, e handouts. A narrativa e a condução das cenas estão no livro.</p>",
  "folders": [
   {
    "_id": "XumiQh3lwHrzWEQ8",
@@ -28,30 +28,6 @@
    "name": "Criaturas",
    "type": "Actor",
    "folder": "FPABcYqrx2k5Yz2d",
-   "sorting": "a",
-   "color": "#6b0606"
-  },
-  {
-   "_id": "CqVTuJvtUmGo1Aqe",
-   "name": "Fim dos Tempos",
-   "type": "Item",
-   "folder": null,
-   "sorting": "a",
-   "color": "#6b0606"
-  },
-  {
-   "_id": "chQOC1SLFmJBXzMA",
-   "name": "03 - Aventura 3",
-   "type": "Item",
-   "folder": "CqVTuJvtUmGo1Aqe",
-   "sorting": "a",
-   "color": "#6b0606"
-  },
-  {
-   "_id": "7gtHbE82Uup86ckJ",
-   "name": "Consumíveis",
-   "type": "Item",
-   "folder": "chQOC1SLFmJBXzMA",
    "sorting": "a",
    "color": "#6b0606"
   },
@@ -1808,85 +1784,7 @@
    "folder": "jpJARJHTgMSiizGK"
   }
  ],
- "items": [
-  {
-   "name": "Poção de Sono",
-   "type": "consumivel",
-   "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
-   "system": {
-    "description": {
-     "value": "<p>Um cansaço místico recai sobre o alvo. Se falhar na resistência, ele fica inconsciente e caído ou, se estiver envolvido em combate ou outra situação perigosa, fica exausto por 1 rodada, depois fatigado. Em ambos os casos, se passar, o alvo fica fatigado por 1d4 rodadas.</p>",
-     "unidentified": ""
-    },
-    "source": "Tormenta20 — Edição Jogo do Ano, p. 207",
-    "carregado": true,
-    "peso": 0.5,
-    "espacos": 0.5,
-    "qtd": 1,
-    "preco": 30,
-    "pv": {
-     "value": 0,
-     "max": 0
-    },
-    "rd": 0,
-    "ativacao": {
-     "execucao": "action",
-     "custo": 0,
-     "qtd": "",
-     "condicao": "",
-     "special": ""
-    },
-    "duracao": {
-     "value": 0,
-     "units": "scene",
-     "special": ""
-    },
-    "range": {
-     "value": null,
-     "units": ""
-    },
-    "consume": {
-     "type": "",
-     "target": "",
-     "amount": null,
-     "mpMultiplier": false
-    },
-    "efeito": "",
-    "alcance": "touch",
-    "alvo": "1 criatura de ND 2 ou menor",
-    "area": "",
-    "resistencia": {
-     "pericia": "",
-     "atributo": "sab",
-     "bonus": 0,
-     "txt": "Vontade parcial"
-    },
-    "rolls": [],
-    "tipo": "potion",
-    "chatFlavor": "",
-    "origin": "",
-    "tags": [],
-    "chatGif": "",
-    "upgrades": {
-     "melhoria1": "",
-     "melhoria2": "",
-     "melhoria3": "",
-     "melhoria4": "",
-     "material": "",
-     "encanto1": "",
-     "encanto2": "",
-     "encanto3": ""
-    },
-    "subtipo": "",
-    "rolltags": [],
-    "automationtags": [],
-    "enableAutoUpgrades": true
-   },
-   "effects": [],
-   "_id": "L5V9ImDw1tMBtixe",
-   "folder": "7gtHbE82Uup86ckJ"
-  }
- ],
+ "items": [],
  "journal": [
   {
    "_id": "OPvlYXlj2QPl1rvH",

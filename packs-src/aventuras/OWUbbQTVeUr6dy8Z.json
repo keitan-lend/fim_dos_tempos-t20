@@ -5,7 +5,7 @@
  "img": "modules/fim_dos_tempos-t20/assets/capas/a04.webp",
  "folder": "XnO8NVQRVLXP2YRP",
  "caption": "Fim dos Tempos, Arco 1, Aventura 04 - O terror que veio do céu.",
- "description": "<p>A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno, a essência abissal e handouts. A narrativa e a condução das cenas estão no livro.</p>",
+ "description": "<p>A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno e handouts. A narrativa e a condução das cenas estão no livro.</p>",
  "folders": [
   {
    "_id": "f6c7saxKOaT38huT",
@@ -52,30 +52,6 @@
    "name": "Criaturas",
    "type": "Actor",
    "folder": "e6hZvE7100Hy2nkS",
-   "sorting": "a",
-   "color": "#6b0606"
-  },
-  {
-   "_id": "CqVTuJvtUmGo1Aqe",
-   "name": "Fim dos Tempos",
-   "type": "Item",
-   "folder": null,
-   "sorting": "a",
-   "color": "#6b0606"
-  },
-  {
-   "_id": "Q8vEpbUESWVDceGB",
-   "name": "04 - Aventura 4",
-   "type": "Item",
-   "folder": "CqVTuJvtUmGo1Aqe",
-   "sorting": "a",
-   "color": "#6b0606"
-  },
-  {
-   "_id": "ooOBBzjCLrvUKwNl",
-   "name": "Consumíveis",
-   "type": "Item",
-   "folder": "Q8vEpbUESWVDceGB",
    "sorting": "a",
    "color": "#6b0606"
   },
@@ -555,24 +531,7 @@
    "folder": "d3aVdYs73ulxFzIK"
   }
  ],
- "items": [
-  {
-   "name": "Essência Abissal (dose)",
-   "type": "consumivel",
-   "img": "icons/svg/fire.svg",
-   "effects": [],
-   "system": {
-    "tipo": "material",
-    "qtd": 1,
-    "espacos": 0.5,
-    "description": {
-     "value": "<p>Extraída de um cão do inferno (CD 17). A criatura rende 1d4 doses.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
-    }
-   },
-   "_id": "RCfgXtzg3ec195F1",
-   "folder": "ooOBBzjCLrvUKwNl"
-  }
- ],
+ "items": [],
  "journal": [
   {
    "_id": "MhrtSZyLzrQH1jSS",
