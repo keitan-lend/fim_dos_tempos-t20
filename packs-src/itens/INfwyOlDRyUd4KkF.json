@@ -1,0 +1,22 @@
+{
+ "name": "Truque na Mágica",
+ "type": "equipamento",
+ "img": "icons/svg/book.svg",
+ "effects": [],
+ "system": {
+  "tipo": "acessorio",
+  "qtd": 1,
+  "espacos": 1,
+  "description": {
+   "value": "<p>Um conjurador arcano muda a escola de uma magia arcana, para aprendê-la ou receber benefícios da própria escola. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+  }
+ },
+ "_id": "INfwyOlDRyUd4KkF",
+ "folder": "kMI2FkacNV3keFfW",
+ "_key": "!items!INfwyOlDRyUd4KkF",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

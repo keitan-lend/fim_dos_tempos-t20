@@ -1,0 +1,22 @@
+{
+ "name": "Alev",
+ "type": "equipamento",
+ "img": "icons/svg/fire.svg",
+ "effects": [],
+ "system": {
+  "tipo": "acessorio",
+  "qtd": 1,
+  "espacos": 1,
+  "description": {
+   "value": "<p>Vela que produz escuridão em vez de luz, por até uma hora a cada uso. 5 usos.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+  }
+ },
+ "_id": "skmhdwzJPfqUKiXE",
+ "folder": "kMI2FkacNV3keFfW",
+ "_key": "!items!skmhdwzJPfqUKiXE",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

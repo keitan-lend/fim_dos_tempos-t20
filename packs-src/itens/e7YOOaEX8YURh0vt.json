@@ -1,0 +1,22 @@
+{
+ "name": "Flauta Animalizante",
+ "type": "equipamento",
+ "img": "icons/svg/sound.svg",
+ "effects": [],
+ "system": {
+  "tipo": "acessorio",
+  "qtd": 1,
+  "espacos": 1,
+  "description": {
+   "value": "<p>Uma criatura passa a contar como do tipo animal por uma cena. Não afeta criaturas com ND maior que o nível do usuário. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+  }
+ },
+ "_id": "e7YOOaEX8YURh0vt",
+ "folder": "kMI2FkacNV3keFfW",
+ "_key": "!items!e7YOOaEX8YURh0vt",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

@@ -1,0 +1,224 @@
+{
+ "chave": "gt",
+ "titulo": "07 - Especial de Gatal",
+ "atores": [],
+ "itens": [
+  {
+   "name": "Flauta Animalizante",
+   "type": "equipamento",
+   "img": "icons/svg/sound.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Uma criatura passa a contar como do tipo animal por uma cena. Não afeta criaturas com ND maior que o nível do usuário. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   }
+  },
+  {
+   "name": "Balança Moral",
+   "type": "equipamento",
+   "img": "icons/svg/item-bag.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Indica o rumo mais bondoso e justo para uma decisão. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   }
+  },
+  {
+   "name": "Alev",
+   "type": "equipamento",
+   "img": "icons/svg/fire.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Vela que produz escuridão em vez de luz, por até uma hora a cada uso. 5 usos.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   }
+  },
+  {
+   "name": "Copo de Ar",
+   "type": "equipamento",
+   "img": "icons/svg/tankard.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Quem bebe pode respirar sob a água por até uma hora. 5 usos.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   }
+  },
+  {
+   "name": "Truque na Mágica",
+   "type": "equipamento",
+   "img": "icons/svg/book.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Um conjurador arcano muda a escola de uma magia arcana, para aprendê-la ou receber benefícios da própria escola. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   }
+  },
+  {
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/alabarda.webp",
+   "system": {
+    "description": {
+     "value": "<p>Alabarda que permite rolar novamente três testes. Cada uso desfaz uma parte: martelo, ponta de lança e machado.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    },
+    "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 6,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 10,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d10",
+        "corte",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": true,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": true,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": true,
+     "dupla": false,
+     "leve": false,
+     "municao": false,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "marcial",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "duas",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "name": "Criadora de Meios",
+   "effects": []
+  }
+ ],
+ "handouts": [
+  [
+   "Ilustração da p. 204",
+   "modules/fim_dos_tempos-t20/assets/gatal/handouts/p204.webp"
+  ],
+  [
+   "Ilustração da p. 207",
+   "modules/fim_dos_tempos-t20/assets/gatal/handouts/p207.webp"
+  ],
+  [
+   "Ilustração da p. 208",
+   "modules/fim_dos_tempos-t20/assets/gatal/handouts/p208.webp"
+  ],
+  [
+   "Ilustração da p. 211",
+   "modules/fim_dos_tempos-t20/assets/gatal/handouts/p211.webp"
+  ]
+ ]
+}

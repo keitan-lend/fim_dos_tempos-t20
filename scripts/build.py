@@ -43,8 +43,9 @@ def efeitos_de(nome):
     if nome.startswith("Doran"): return [uso("Doran: Ataque Furtivo",[("dano","1d6")],["attack"])]
     if "metal arco-íris" in nome.lower() and not nome.startswith("Metal"): return material()
     return []
+GATAL={i["name"] for i in json.load(open("data/gatal.json",encoding="utf-8"))["itens"]}
 SUB={"Actor":lambda n:"Fichas da base" if n=="Base do Grupo" else "Criaturas",
-     "Item":lambda n:"Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith(("Poção","Essência")) else "Poderes de grupo",
+     "Item":lambda n:"Presentes de Gatal" if n in GATAL else "Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith(("Poção","Essência")) else "Poderes de grupo",
      "JournalEntry":lambda n:"Regras" if n.startswith("Regras") else "Handouts","Macro":lambda n:"Macros do grupo","Scene":lambda n:"Mapas"}
 MACRO='''const herois = game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
 const base = game.actors.getName("Base do Grupo");
@@ -70,7 +71,8 @@ LISTA=[
  ("aventura-04","Aventura 04","O terror que veio do céu","A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-045","Aventura 04.5","Plano das Colinas Centrais","Um interlúdio entre a quarta e a quinta aventura. Não tem fichas nem itens próprios: traz os handouts ilustrados do capítulo. A narrativa e a condução das cenas estão no livro."),
  ("aventura-05","Aventura 05","A noite dos maníacos aberrantes","A quinta aventura do arco, com a defesa do Forte. Traz as fichas dos atacantes, a lista de parceiros com seus efeitos, um diário com as regras de parceiros e handouts. Use o mapa do Forte que está na Introdução. A narrativa e a condução das cenas estão no livro."),
- ("templo","Templo do Vácuo","Templo do Vácuo","A masmorra das Colinas Centrais. Traz as fichas de oito criaturas, com ataques, habilidades e efeitos, e handouts ilustrados. As salas, armadilhas, enigmas e a recompensa final estão no livro.")]
+ ("templo","Templo do Vácuo","Templo do Vácuo","A masmorra das Colinas Centrais. Traz as fichas de oito criaturas, com ataques, habilidades e efeitos, e handouts ilustrados. As salas, armadilhas, enigmas e a recompensa final estão no livro."),
+ ("gatal","Aventura extra","Especial de Gatal","A aventura extra de feriado. Traz os seis presentes mágicos que o grupo pode receber e os handouts ilustrados. A narrativa e as regras de fabricação dos presentes estão no livro.")]
 for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]

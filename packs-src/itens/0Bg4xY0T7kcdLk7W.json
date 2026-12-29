@@ -1,0 +1,22 @@
+{
+ "name": "Balança Moral",
+ "type": "equipamento",
+ "img": "icons/svg/item-bag.svg",
+ "effects": [],
+ "system": {
+  "tipo": "acessorio",
+  "qtd": 1,
+  "espacos": 1,
+  "description": {
+   "value": "<p>Indica o rumo mais bondoso e justo para uma decisão. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+  }
+ },
+ "_id": "0Bg4xY0T7kcdLk7W",
+ "folder": "kMI2FkacNV3keFfW",
+ "_key": "!items!0Bg4xY0T7kcdLk7W",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

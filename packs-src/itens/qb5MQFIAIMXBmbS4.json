@@ -1,0 +1,22 @@
+{
+ "name": "Copo de Ar",
+ "type": "equipamento",
+ "img": "icons/svg/tankard.svg",
+ "effects": [],
+ "system": {
+  "tipo": "acessorio",
+  "qtd": 1,
+  "espacos": 1,
+  "description": {
+   "value": "<p>Quem bebe pode respirar sob a água por até uma hora. 5 usos.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+  }
+ },
+ "_id": "qb5MQFIAIMXBmbS4",
+ "folder": "kMI2FkacNV3keFfW",
+ "_key": "!items!qb5MQFIAIMXBmbS4",
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

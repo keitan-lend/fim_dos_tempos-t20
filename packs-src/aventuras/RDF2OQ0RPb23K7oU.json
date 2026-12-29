@@ -1,0 +1,364 @@
+{
+ "_id": "RDF2OQ0RPb23K7oU",
+ "_key": "!adventures!RDF2OQ0RPb23K7oU",
+ "name": "Especial de Gatal",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/gt.webp",
+ "folder": "Dg0QNfTAziKjClaR",
+ "caption": "Fim dos Tempos, Arco 1, Aventura extra - Especial de Gatal.",
+ "description": "<p>A aventura extra de feriado. Traz os seis presentes mágicos que o grupo pode receber e os handouts ilustrados. A narrativa e as regras de fabricação dos presentes estão no livro.</p>",
+ "folders": [
+  {
+   "_id": "CqVTuJvtUmGo1Aqe",
+   "name": "Fim dos Tempos",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "ASkuoV0UIeSlRYaa",
+   "name": "07 - Especial de Gatal",
+   "type": "Item",
+   "folder": "CqVTuJvtUmGo1Aqe",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "gXv0zUhJ2FEsXYQ2",
+   "name": "Presentes de Gatal",
+   "type": "Item",
+   "folder": "ASkuoV0UIeSlRYaa",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "h3qJVjcKKsJabiF3",
+   "name": "07 - Especial de Gatal",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "NGX1Up5axoJNeoLV",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "h3qJVjcKKsJabiF3",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [],
+ "items": [
+  {
+   "name": "Flauta Animalizante",
+   "type": "equipamento",
+   "img": "icons/svg/sound.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Uma criatura passa a contar como do tipo animal por uma cena. Não afeta criaturas com ND maior que o nível do usuário. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   },
+   "_id": "e7YOOaEX8YURh0vt",
+   "folder": "gXv0zUhJ2FEsXYQ2"
+  },
+  {
+   "name": "Balança Moral",
+   "type": "equipamento",
+   "img": "icons/svg/item-bag.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Indica o rumo mais bondoso e justo para uma decisão. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   },
+   "_id": "0Bg4xY0T7kcdLk7W",
+   "folder": "gXv0zUhJ2FEsXYQ2"
+  },
+  {
+   "name": "Alev",
+   "type": "equipamento",
+   "img": "icons/svg/fire.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Vela que produz escuridão em vez de luz, por até uma hora a cada uso. 5 usos.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   },
+   "_id": "skmhdwzJPfqUKiXE",
+   "folder": "gXv0zUhJ2FEsXYQ2"
+  },
+  {
+   "name": "Copo de Ar",
+   "type": "equipamento",
+   "img": "icons/svg/tankard.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Quem bebe pode respirar sob a água por até uma hora. 5 usos.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   },
+   "_id": "qb5MQFIAIMXBmbS4",
+   "folder": "gXv0zUhJ2FEsXYQ2"
+  },
+  {
+   "name": "Truque na Mágica",
+   "type": "equipamento",
+   "img": "icons/svg/book.svg",
+   "effects": [],
+   "system": {
+    "tipo": "acessorio",
+    "qtd": 1,
+    "espacos": 1,
+    "description": {
+     "value": "<p>Um conjurador arcano muda a escola de uma magia arcana, para aprendê-la ou receber benefícios da própria escola. 1 uso.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    }
+   },
+   "_id": "INfwyOlDRyUd4KkF",
+   "folder": "gXv0zUhJ2FEsXYQ2"
+  },
+  {
+   "type": "arma",
+   "img": "systems/tormenta20/icons/itens/equipamentos/alabarda.webp",
+   "system": {
+    "description": {
+     "value": "<p>Alabarda que permite rolar novamente três testes. Cada uso desfaz uma parte: martelo, ponta de lança e machado.</p><p><em>Fim dos Tempos, Especial de Gatal.</em></p>"
+    },
+    "source": "Tormenta20 — Edição Jogo do Ano, p. 146",
+    "equipado": 0,
+    "equipado2": {
+     "slot": 0,
+     "type": "hand"
+    },
+    "carregado": true,
+    "peso": 6,
+    "espacos": 2,
+    "qtd": 1,
+    "preco": 10,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "rolls": [
+     {
+      "name": "Ataque",
+      "key": "ataque0",
+      "type": "ataque",
+      "parts": [
+       [
+        "1d20",
+        "",
+        ""
+       ],
+       [
+        "luta",
+        "",
+        ""
+       ],
+       [
+        "0",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     },
+     {
+      "name": "Dano",
+      "key": "dano1",
+      "type": "dano",
+      "parts": [
+       [
+        "1d10",
+        "corte",
+        ""
+       ],
+       [
+        "@for",
+        "",
+        ""
+       ]
+      ],
+      "versatil": "",
+      "adaptavel": ""
+     }
+    ],
+    "criticoM": 20,
+    "criticoX": 3,
+    "alcance": "",
+    "tipoUso": "sim",
+    "propriedades": {
+     "ada": false,
+     "agi": false,
+     "alo": true,
+     "dup": false,
+     "ver": false,
+     "adaptavel": false,
+     "agil": false,
+     "alongada": true,
+     "arremesso": false,
+     "ataqueDistancia": false,
+     "duasMaos": true,
+     "dupla": false,
+     "leve": false,
+     "municao": false,
+     "versatil": false,
+     "des": false
+    },
+    "ativacao": {
+     "custo": null,
+     "condicao": "",
+     "execucao": "",
+     "qtd": "",
+     "special": ""
+    },
+    "chatFlavor": "",
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "ataques": 0,
+    "proficiencia": "marcial",
+    "proposito": "corpo-a-corpo",
+    "empunhadura": "duas",
+    "size": "normal",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "name": "Criadora de Meios",
+   "effects": [],
+   "_id": "7YNpPfIVbc7drGr8",
+   "folder": "gXv0zUhJ2FEsXYQ2"
+  }
+ ],
+ "journal": [
+  {
+   "_id": "zhS57tbVoIBkOvUH",
+   "name": "Ilustração da p. 204",
+   "folder": "NGX1Up5axoJNeoLV",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/gatal/handouts/p204.webp",
+     "_id": "Y4GHll0OaEVW1axa",
+     "name": "Ilustração da p. 204"
+    }
+   ]
+  },
+  {
+   "_id": "GjmiKEg6OgnEhjMy",
+   "name": "Ilustração da p. 207",
+   "folder": "NGX1Up5axoJNeoLV",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/gatal/handouts/p207.webp",
+     "_id": "IG88uaUGJcdAmaFi",
+     "name": "Ilustração da p. 207"
+    }
+   ]
+  },
+  {
+   "_id": "HfHC90L9xV37QfY5",
+   "name": "Ilustração da p. 208",
+   "folder": "NGX1Up5axoJNeoLV",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/gatal/handouts/p208.webp",
+     "_id": "N3w8Ix1M9dOt1qlg",
+     "name": "Ilustração da p. 208"
+    }
+   ]
+  },
+  {
+   "_id": "03CJFJyKvbr1qXWh",
+   "name": "Ilustração da p. 211",
+   "folder": "NGX1Up5axoJNeoLV",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/gatal/handouts/p211.webp",
+     "_id": "GjpYLHAKDqSJ8OUG",
+     "name": "Ilustração da p. 211"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 9000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}
