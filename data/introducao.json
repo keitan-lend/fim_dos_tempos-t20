@@ -1,0 +1,34 @@
+{
+ "chave": "in",
+ "titulo": "00 - Introdução",
+ "atores": [],
+ "itens": [],
+ "handouts": [],
+ "cenas": [
+  {
+   "name": "Colinas Centrais de Zakharov",
+   "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp",
+   "width": 3000,
+   "height": 1732,
+   "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 1,
+    "units": "km"
+   }
+  },
+  {
+   "name": "Forte Cabeça-de-Martelo",
+   "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp",
+   "width": 3258,
+   "height": 2422,
+   "grid": {
+    "type": 1,
+    "size": 70,
+    "distance": 1.5,
+    "units": "m",
+    "alpha": 0.2
+   }
+  }
+ ]
+}

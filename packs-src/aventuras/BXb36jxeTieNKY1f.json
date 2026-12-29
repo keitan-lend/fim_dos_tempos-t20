@@ -1,10 +1,11 @@
 {
  "_id": "BXb36jxeTieNKY1f",
  "_key": "!adventures!BXb36jxeTieNKY1f",
- "name": "Fim dos Tempos 02 - Aventura 2",
- "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
- "caption": "Fim dos Tempos - 02 - Aventura 2",
- "description": "<p>Segunda aventura do arco: cinco fichas, três parceiros, uma poção e handouts.</p>",
+ "name": "Eu fui um lefou adolescente",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/a02.webp",
+ "folder": "LKBjOsshCocsfVUf",
+ "caption": "Fim dos Tempos, Arco 1, Aventura 02 - Eu fui um lefou adolescente.",
+ "description": "<p>A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros, uma poção e handouts. A narrativa e a condução das cenas estão no livro.</p>",
  "folders": [
   {
    "_id": "XumiQh3lwHrzWEQ8",
@@ -1676,7 +1677,7 @@
  "combats": [],
  "playlists": [],
  "cards": [],
- "sort": 2000,
+ "sort": 3000,
  "flags": {},
  "_stats": {
   "systemId": "tormenta20",

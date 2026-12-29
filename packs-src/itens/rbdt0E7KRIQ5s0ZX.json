@@ -54,12 +54,12 @@
  "img": "icons/svg/item-bag.svg",
  "effects": [
   {
-   "name": "Metal arco-íris: elemento",
+   "name": "Metal Arco-Íris",
    "type": "base",
    "img": "icons/svg/aura.svg",
    "transfer": false,
-   "disabled": true,
-   "description": "",
+   "disabled": false,
+   "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
    "system": {
     "changes": [
      {
@@ -72,17 +72,19 @@
     "onuse": true,
     "abilityUse": {
      "description": "",
-     "automatic": false,
+     "automatic": true,
      "aumenta": false,
      "custo": 0,
      "names": [],
      "types": [
-      "attack"
+      "self"
      ]
     },
     "upgrade": {
-     "type": null,
-     "itemType": []
+     "type": "material",
+     "itemType": [
+      "weapon"
+     ]
     }
    },
    "flags": {},
@@ -91,21 +93,21 @@
     "systemVersion": "1.6.7",
     "coreVersion": "14"
    },
-   "_id": "eCnWlWdSGVTDhkeK",
-   "_key": "!items.effects!rbdt0E7KRIQ5s0ZX.eCnWlWdSGVTDhkeK"
+   "_id": "bBMC33pDIogMTXGq",
+   "_key": "!items.effects!rbdt0E7KRIQ5s0ZX.bBMC33pDIogMTXGq"
   },
   {
-   "name": "Metal arco-íris: contra as Colinas",
+   "name": "Metal Arco-Íris: contra as Colinas",
    "type": "base",
    "img": "icons/svg/aura.svg",
    "transfer": false,
    "disabled": true,
-   "description": "",
+   "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
    "system": {
     "changes": [
      {
       "key": "dano",
-      "value": "6",
+      "value": "5",
       "type": "add",
       "phase": "initial"
      }
@@ -122,8 +124,10 @@
      ]
     },
     "upgrade": {
-     "type": null,
-     "itemType": []
+     "type": "material",
+     "itemType": [
+      "weapon"
+     ]
     }
    },
    "flags": {},
@@ -132,8 +136,8 @@
     "systemVersion": "1.6.7",
     "coreVersion": "14"
    },
-   "_id": "wkD7nZbTNZkjP2vf",
-   "_key": "!items.effects!rbdt0E7KRIQ5s0ZX.wkD7nZbTNZkjP2vf"
+   "_id": "xsngRbPGndaBZ0X9",
+   "_key": "!items.effects!rbdt0E7KRIQ5s0ZX.xsngRbPGndaBZ0X9"
   }
  ],
  "folder": "IvV5b1TcywZLaq8w",

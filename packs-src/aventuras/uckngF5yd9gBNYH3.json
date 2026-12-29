@@ -1,10 +1,11 @@
 {
  "_id": "uckngF5yd9gBNYH3",
  "_key": "!adventures!uckngF5yd9gBNYH3",
- "name": "Fim dos Tempos 01 - Aventura 1",
- "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
- "caption": "Fim dos Tempos - 01 - Aventura 1",
- "description": "<p>Primeira aventura do arco: fichas, parceiros, armas de metal arco-íris e handouts.</p>",
+ "name": "Tragam-me a cabeça de Bartram Zonnar",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/a01.webp",
+ "folder": "AYFa2VPn4kOc1DQ9",
+ "caption": "Fim dos Tempos, Arco 1, Aventura 01 - Tragam-me a cabeça de Bartram Zonnar.",
+ "description": "<p>A primeira aventura do arco, que apresenta as Colinas Centrais e seus perigos. Traz as fichas das ameaças, dois parceiros que podem acompanhar o grupo, armas de um novo material especial e handouts. A narrativa e a condução das cenas estão no livro.</p>",
  "folders": [
   {
    "_id": "XumiQh3lwHrzWEQ8",
@@ -378,12 +379,12 @@
      "img": "icons/svg/item-bag.svg",
      "effects": [
       {
-       "name": "Metal arco-íris: elemento",
+       "name": "Metal Arco-Íris",
        "type": "base",
        "img": "icons/svg/aura.svg",
        "transfer": false,
-       "disabled": true,
-       "description": "",
+       "disabled": false,
+       "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
        "system": {
         "changes": [
          {
@@ -396,17 +397,19 @@
         "onuse": true,
         "abilityUse": {
          "description": "",
-         "automatic": false,
+         "automatic": true,
          "aumenta": false,
          "custo": 0,
          "names": [],
          "types": [
-          "attack"
+          "self"
          ]
         },
         "upgrade": {
-         "type": null,
-         "itemType": []
+         "type": "material",
+         "itemType": [
+          "weapon"
+         ]
         }
        },
        "flags": {},
@@ -415,20 +418,20 @@
         "systemVersion": "1.6.7",
         "coreVersion": "14"
        },
-       "_id": "adqy34CVnMN8MMxi"
+       "_id": "g47c2jTVrmYzFkSC"
       },
       {
-       "name": "Metal arco-íris: contra as Colinas",
+       "name": "Metal Arco-Íris: contra as Colinas",
        "type": "base",
        "img": "icons/svg/aura.svg",
        "transfer": false,
        "disabled": true,
-       "description": "",
+       "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
        "system": {
         "changes": [
          {
           "key": "dano",
-          "value": "6",
+          "value": "5",
           "type": "add",
           "phase": "initial"
          }
@@ -445,8 +448,10 @@
          ]
         },
         "upgrade": {
-         "type": null,
-         "itemType": []
+         "type": "material",
+         "itemType": [
+          "weapon"
+         ]
         }
        },
        "flags": {},
@@ -455,7 +460,7 @@
         "systemVersion": "1.6.7",
         "coreVersion": "14"
        },
-       "_id": "uvObhxrTkyiZI5dI"
+       "_id": "PaAkEcquolGUfHNI"
       }
      ]
     }
@@ -936,12 +941,12 @@
    "img": "icons/svg/item-bag.svg",
    "effects": [
     {
-     "name": "Metal arco-íris: elemento",
+     "name": "Metal Arco-Íris",
      "type": "base",
      "img": "icons/svg/aura.svg",
      "transfer": false,
-     "disabled": true,
-     "description": "",
+     "disabled": false,
+     "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
      "system": {
       "changes": [
        {
@@ -954,17 +959,19 @@
       "onuse": true,
       "abilityUse": {
        "description": "",
-       "automatic": false,
+       "automatic": true,
        "aumenta": false,
        "custo": 0,
        "names": [],
        "types": [
-        "attack"
+        "self"
        ]
       },
       "upgrade": {
-       "type": null,
-       "itemType": []
+       "type": "material",
+       "itemType": [
+        "weapon"
+       ]
       }
      },
      "flags": {},
@@ -973,20 +980,20 @@
       "systemVersion": "1.6.7",
       "coreVersion": "14"
      },
-     "_id": "eCnWlWdSGVTDhkeK"
+     "_id": "bBMC33pDIogMTXGq"
     },
     {
-     "name": "Metal arco-íris: contra as Colinas",
+     "name": "Metal Arco-Íris: contra as Colinas",
      "type": "base",
      "img": "icons/svg/aura.svg",
      "transfer": false,
      "disabled": true,
-     "description": "",
+     "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
      "system": {
       "changes": [
        {
         "key": "dano",
-        "value": "6",
+        "value": "5",
         "type": "add",
         "phase": "initial"
        }
@@ -1003,8 +1010,10 @@
        ]
       },
       "upgrade": {
-       "type": null,
-       "itemType": []
+       "type": "material",
+       "itemType": [
+        "weapon"
+       ]
       }
      },
      "flags": {},
@@ -1013,7 +1022,7 @@
       "systemVersion": "1.6.7",
       "coreVersion": "14"
      },
-     "_id": "wkD7nZbTNZkjP2vf"
+     "_id": "xsngRbPGndaBZ0X9"
     }
    ],
    "folder": "jQFD7pZ8s5WPTnsU"
@@ -1074,12 +1083,12 @@
    "img": "icons/svg/item-bag.svg",
    "effects": [
     {
-     "name": "Metal arco-íris: elemento",
+     "name": "Metal Arco-Íris",
      "type": "base",
      "img": "icons/svg/aura.svg",
      "transfer": false,
-     "disabled": true,
-     "description": "",
+     "disabled": false,
+     "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
      "system": {
       "changes": [
        {
@@ -1092,17 +1101,19 @@
       "onuse": true,
       "abilityUse": {
        "description": "",
-       "automatic": false,
+       "automatic": true,
        "aumenta": false,
        "custo": 0,
        "names": [],
        "types": [
-        "attack"
+        "self"
        ]
       },
       "upgrade": {
-       "type": null,
-       "itemType": []
+       "type": "material",
+       "itemType": [
+        "weapon"
+       ]
       }
      },
      "flags": {},
@@ -1111,20 +1122,20 @@
       "systemVersion": "1.6.7",
       "coreVersion": "14"
      },
-     "_id": "FrnpFh4mN09zT2sv"
+     "_id": "OrgivaBd03gLI1s5"
     },
     {
-     "name": "Metal arco-íris: contra as Colinas",
+     "name": "Metal Arco-Íris: contra as Colinas",
      "type": "base",
      "img": "icons/svg/aura.svg",
      "transfer": false,
      "disabled": true,
-     "description": "",
+     "description": "<p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>",
      "system": {
       "changes": [
        {
         "key": "dano",
-        "value": "6",
+        "value": "5",
         "type": "add",
         "phase": "initial"
        }
@@ -1141,8 +1152,10 @@
        ]
       },
       "upgrade": {
-       "type": null,
-       "itemType": []
+       "type": "material",
+       "itemType": [
+        "weapon"
+       ]
       }
      },
      "flags": {},
@@ -1151,7 +1164,7 @@
       "systemVersion": "1.6.7",
       "coreVersion": "14"
      },
-     "_id": "sgXhvYMsJe3iwEPl"
+     "_id": "CP6IbTf2tU9NuLgV"
     }
    ],
    "folder": "jQFD7pZ8s5WPTnsU"
@@ -1203,7 +1216,7 @@
  "combats": [],
  "playlists": [],
  "cards": [],
- "sort": 1000,
+ "sort": 2000,
  "flags": {},
  "_stats": {
   "systemId": "tormenta20",

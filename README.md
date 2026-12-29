@@ -15,16 +15,17 @@ Em **Add-on Modules > Install Module**, cole:
 `https://github.com/keitan-lend/fim_dos_tempos-t20/releases/latest/download/module.json`
 
 ## Uso
-Ative o módulo, abra o compêndio **Fim dos Tempos: Aventuras**, escolha a parte e marque o **Conteúdo a importar** e clique em **Importar**. Os poderes, parceiros e itens também ficam no compêndio próprio.
+Ative o módulo, abra o compêndio **Fim dos Tempos: Aventuras**, escolha a parte e desmarque **Importar Tudo** se quiser escolher o conteúdo e clique em **Importar**. Os poderes, parceiros e itens também ficam no compêndio próprio.
 
-## Conteúdo (0.7.0)
+## Conteúdo (0.8.0)
+- **Introdução:** mapas das Colinas Centrais e do Forte Cabeça-de-Martelo.
 - **00 - Regras para Grupos:** poderes Nome, Líder e Base, diário, ficha Base do Grupo e a macro **Atualizar Base do Grupo** (restaura os PM para a média dos personagens).
-- **01 - Aventura 1:** 3 fichas, 2 parceiros, 2 armas de metal arco-íris e 2 handouts. Não há mapas.
+- **01 - Aventura 1:** 3 fichas, 2 parceiros, 2 armas de metal arco-íris e 2 handouts. 
 - **02 - Aventura 2:** 5 fichas, 3 parceiros, Poção de Físico Divino e 4 handouts. X’illirienn, Bhuluk e Gaspar usam ícone padrão.
 - **03 - Aventura 3:** 5 fichas, Poção de Sono e 5 handouts. Só Lorelei tem token próprio.
 
-## Efeitos
-Os efeitos de uso (auxílio do grupo, Nadine, Doran, metal arco-íris) são marcados na janela da rolagem. Os materiais de metal arco-íris ficam em **Extras**, para aplicar em armas.
+## Metal Arco-Íris
+Material especial para armas, em **Extras**. O +1 de dano é automático; o efeito contra as Colinas soma mais 5 (total +6) e é marcado na rolagem.
 
 ## Desenvolvimento
 `python scripts/build.py && npm install && npm run pack`

@@ -1,0 +1,117 @@
+{
+ "_id": "iuOWUPQJCt8osZaQ",
+ "_key": "!adventures!iuOWUPQJCt8osZaQ",
+ "name": "As Colinas Centrais de Zakharov",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/in.webp",
+ "folder": "lTNgddx7fQ79Q1Wt",
+ "caption": "Fim dos Tempos, Arco 1, 00 - Introdução - As Colinas Centrais de Zakharov.",
+ "description": "<p>O ponto de partida da campanha. Traz o mapa regional das Colinas Centrais, usado para acompanhar as viagens do grupo, e o mapa do Forte Cabeça-de-Martelo, com grade, para os encontros dentro e em volta das muralhas. A grade do forte é uma estimativa: ajuste na configuração da cena se for preciso.</p>",
+ "folders": [
+  {
+   "_id": "f6c7saxKOaT38huT",
+   "name": "Fim dos Tempos",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "Y7ZfBy6BAdIoXsMR",
+   "name": "00 - Introdução",
+   "type": "Scene",
+   "folder": "f6c7saxKOaT38huT",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "OU5blTGwpnKnEP2I",
+   "name": "Mapas",
+   "type": "Scene",
+   "folder": "Y7ZfBy6BAdIoXsMR",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [],
+ "items": [],
+ "journal": [],
+ "macros": [],
+ "scenes": [
+  {
+   "_id": "pcQyYGVmI7lbDDHY",
+   "name": "Colinas Centrais de Zakharov",
+   "folder": "OU5blTGwpnKnEP2I",
+   "width": 3000,
+   "height": 1732,
+   "padding": 0,
+   "navigation": false,
+   "thumb": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp",
+   "grid": {
+    "type": 0,
+    "size": 100,
+    "distance": 1,
+    "units": "km"
+   },
+   "initialLevel": "defaultLevel0000",
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "Térreo",
+     "background": {
+      "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/colinas-centrais.webp"
+     }
+    }
+   ],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   }
+  },
+  {
+   "_id": "DBWchexHEbIHzYDv",
+   "name": "Forte Cabeça-de-Martelo",
+   "folder": "OU5blTGwpnKnEP2I",
+   "width": 3258,
+   "height": 2422,
+   "padding": 0,
+   "navigation": false,
+   "thumb": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp",
+   "grid": {
+    "type": 1,
+    "size": 70,
+    "distance": 1.5,
+    "units": "m",
+    "alpha": 0.2
+   },
+   "initialLevel": "defaultLevel0000",
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "Térreo",
+     "background": {
+      "src": "modules/fim_dos_tempos-t20/assets/introducao/mapas/forte.webp"
+     }
+    }
+   ],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   }
+  }
+ ],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 0,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}

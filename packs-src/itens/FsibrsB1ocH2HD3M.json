@@ -1,0 +1,23 @@
+{
+ "_id": "FsibrsB1ocH2HD3M",
+ "_key": "!items!FsibrsB1ocH2HD3M",
+ "name": "Metal Arco-Íris",
+ "type": "consumivel",
+ "img": "icons/commodities/metal/ingot-stamped-spiral.webp",
+ "folder": "TbFkcD6o33bNsUrN",
+ "effects": [],
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ },
+ "system": {
+  "tipo": "material",
+  "qtd": 1,
+  "espacos": 1,
+  "description": {
+   "value": "<p><strong>[Material Especial]</strong></p><p>Arma de metal arco-íris: +1 de dano de um elemento ao qual o alvo seja vulnerável; sem vulnerabilidade, sorteie o tipo. Contra habitantes das Colinas corrompidos pela Tormenta, +6 de dano.</p><p><em>Fim dos Tempos, Aventura 1.</em></p>"
+  }
+ }
+}

@@ -1,10 +1,11 @@
 {
  "_id": "hRGDyz3WO0QNyBO4",
  "_key": "!adventures!hRGDyz3WO0QNyBO4",
- "name": "Fim dos Tempos 00 - Regras para Grupos",
- "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
- "caption": "Fim dos Tempos - 00 - Regras para Grupos",
- "description": "<p>Regras de grupo: nome, líder e base, com a ficha da Base do Grupo e uma macro que calcula os PM.</p>",
+ "name": "Regras para Grupos",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/rg.webp",
+ "folder": "lTNgddx7fQ79Q1Wt",
+ "caption": "Fim dos Tempos, Arco 1, 00 - Introdução - Regras para Grupos.",
+ "description": "<p>Três benefícios para o grupo de personagens: um nome, um líder e uma base. Inclui os poderes, um diário com o resumo, a ficha da Base do Grupo e a macro que calcula a reserva de PM. Use antes da primeira aventura.</p>",
  "folders": [
   {
    "_id": "CqVTuJvtUmGo1Aqe",
@@ -281,7 +282,7 @@
  "combats": [],
  "playlists": [],
  "cards": [],
- "sort": 0,
+ "sort": 1000,
  "flags": {},
  "_stats": {
   "systemId": "tormenta20",

@@ -1,10 +1,11 @@
 {
  "_id": "r0UF4wP0V3vflg7K",
  "_key": "!adventures!r0UF4wP0V3vflg7K",
- "name": "Fim dos Tempos 03 - Aventura 3",
- "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
- "caption": "Fim dos Tempos - 03 - Aventura 3",
- "description": "<p>Terceira aventura do arco: cinco fichas, uma poção e handouts.</p>",
+ "name": "Cultistas puristas devem morrer",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/a03.webp",
+ "folder": "a9cMIKEuzAFiD0Fs",
+ "caption": "Fim dos Tempos, Arco 1, Aventura 03 - Cultistas puristas devem morrer.",
+ "description": "<p>A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, uma poção e handouts. A narrativa e a condução das cenas estão no livro.</p>",
  "folders": [
   {
    "_id": "XumiQh3lwHrzWEQ8",
@@ -1989,7 +1990,7 @@
  "combats": [],
  "playlists": [],
  "cards": [],
- "sort": 3000,
+ "sort": 4000,
  "flags": {},
  "_stats": {
   "systemId": "tormenta20",

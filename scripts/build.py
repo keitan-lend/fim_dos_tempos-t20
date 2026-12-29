@@ -22,7 +22,12 @@ def uso(nome,changes,tipos,desc="",upgrade=None):
       "system":{"changes":[{"key":k,"value":v,"type":"add","phase":"initial"} for k,v in changes],"onuse":True,
         "abilityUse":{"description":"","automatic":False,"aumenta":False,"custo":0,"names":[],"types":tipos},
         "upgrade":upgrade or {"type":None,"itemType":[]}},"flags":{},"_stats":STATS}
-METAIS=[("Metal arco-íris: elemento",[("dano","1")]),("Metal arco-íris: contra as Colinas",[("dano","6")])]
+METAIS=[]
+def material():
+    mat={"type":"material","itemType":["weapon"]}
+    base=uso("Metal Arco-Íris",[("dano","1")],["self"],METAL,mat); base.update(disabled=False); base["system"]["abilityUse"]["automatic"]=True
+    colinas=uso("Metal Arco-Íris: contra as Colinas",[("dano","5")],["attack"],METAL,mat)
+    return [base,colinas]
 def efeitos_de(nome):
     if nome=="Nome do Grupo": return [uso("Auxílio do grupo",[("roll",1)],["skill","attack"])]
     if nome.startswith("Nadine"): return [uso("Nadine: +2 em ataque",[("ataque",2)],["attack"])]
@@ -30,11 +35,11 @@ def efeitos_de(nome):
     if nome.startswith("Plateia"): return [uso("Plateia: +2 em ataque",[("ataque",2)],["attack"])]
     if nome.startswith("Híbridos"): return [uso("Híbridos: +1d6 de dano à distância",[("dano","1d6")],["attack"])]
     if nome.startswith("Doran"): return [uso("Doran: Ataque Furtivo",[("dano","1d6")],["attack"])]
-    if "metal arco-íris" in nome: return [uso(n,c,["attack"]) for n,c in METAIS]
+    if "metal arco-íris" in nome.lower() and not nome.startswith("Metal"): return material()
     return []
 SUB={"Actor":lambda n:"Fichas da base" if n=="Base do Grupo" else "Criaturas",
      "Item":lambda n:"Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith("Poção") else "Poderes de grupo",
-     "JournalEntry":lambda n:"Regras" if n.startswith("Regras") else "Handouts","Macro":lambda n:"Macros do grupo"}
+     "JournalEntry":lambda n:"Regras" if n.startswith("Regras") else "Handouts","Macro":lambda n:"Macros do grupo","Scene":lambda n:"Mapas"}
 MACRO='''const herois = game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
 const base = game.actors.getName("Base do Grupo");
 if (!herois.length || !base) return ui.notifications.warn("É preciso ter a ficha Base do Grupo e personagens de jogadores.");
@@ -49,10 +54,13 @@ def pasta_pack(pack,nome,tipo):
         i=nid("pack",pack,nome); FEITAS[pack,nome]=i
         grava(pack,dict(pasta(nome,tipo),_id=i,_key=f"!folders!{i}"))
     return FEITAS[pack,nome]
-for ordem,(arq,resumo) in enumerate([("regras-de-grupo","Regras de grupo: nome, líder e base, com a ficha da Base do Grupo e uma macro que calcula os PM."),
-                                     ("aventura-01","Primeira aventura do arco: fichas, parceiros, armas de metal arco-íris e handouts."),
-                                     ("aventura-02","Segunda aventura do arco: cinco fichas, três parceiros, uma poção e handouts."),
-                                     ("aventura-03","Terceira aventura do arco: cinco fichas, uma poção e handouts.")]):
+LISTA=[
+ ("introducao","00 - Introdução","As Colinas Centrais de Zakharov","O ponto de partida da campanha. Traz o mapa regional das Colinas Centrais, usado para acompanhar as viagens do grupo, e o mapa do Forte Cabeça-de-Martelo, com grade, para os encontros dentro e em volta das muralhas. A grade do forte é uma estimativa: ajuste na configuração da cena se for preciso."),
+ ("regras-de-grupo","00 - Introdução","Regras para Grupos","Três benefícios para o grupo de personagens: um nome, um líder e uma base. Inclui os poderes, um diário com o resumo, a ficha da Base do Grupo e a macro que calcula a reserva de PM. Use antes da primeira aventura."),
+ ("aventura-01","Aventura 01","Tragam-me a cabeça de Bartram Zonnar","A primeira aventura do arco, que apresenta as Colinas Centrais e seus perigos. Traz as fichas das ameaças, dois parceiros que podem acompanhar o grupo, armas de um novo material especial e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros, uma poção e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, uma poção e handouts. A narrativa e a condução das cenas estão no livro.")]
+for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]
     def destino(tipo,nome):
@@ -63,7 +71,11 @@ for ordem,(arq,resumo) in enumerate([("regras-de-grupo","Regras de grupo: nome, 
         if leaf not in pastas: pastas.append(leaf)
         return leaf["_id"]
     base={"effects":[],"flags":{},"_stats":STATS}
-    atores=[]; itens=[]; diarios=[]; macros=[]
+    atores=[]; itens=[]; diarios=[]; macros=[]; cenas=[]
+    for c in d.get("cenas",[]):
+        cenas.append({"_id":nid(k,"cena",c["name"]),"name":c["name"],"folder":destino("Scene",c["name"]),"width":c["width"],"height":c["height"],
+          "padding":0,"navigation":False,"thumb":c["src"],"grid":c["grid"],"initialLevel":"defaultLevel0000",
+          "levels":[{"_id":"defaultLevel0000","name":"Térreo","background":{"src":c["src"]}}],"flags":{},"_stats":STATS})
     for a in d["atores"]:
         atores.append(dict(base,**a,_id=nid(k,"ator",a["name"]),folder=destino("Actor",a["name"])) | {"items":[item(i,k,a["name"]) for i in a["items"]]})
     for i in d["itens"]:
@@ -82,11 +94,13 @@ for ordem,(arq,resumo) in enumerate([("regras-de-grupo","Regras de grupo: nome, 
         macros.append({"_id":nid(k,"macro"),"name":"Atualizar Base do Grupo","type":"script","img":"icons/svg/house.svg",
                        "command":MACRO,"folder":destino("Macro",""),"flags":{},"_stats":STATS})
     i=nid("aventura",k)
-    grava("aventuras",{"_id":i,"_key":f"!adventures!{i}","name":f"Fim dos Tempos {t}","img":f"modules/{M}/assets/capa.webp",
-        "caption":f"Fim dos Tempos - {t}","description":f"<p>{resumo}</p>","folders":pastas,"actors":atores,"items":itens,"journal":diarios,
-        "macros":macros,"scenes":[],"tables":[],"combats":[],"playlists":[],"cards":[],"sort":ordem*1000,"flags":{},"_stats":STATS})
-for tipo_item,rotulo in [("weapon","Arma")]:
-    for n,c in METAIS:
-        e=uso(n,c,["attack"],METAL,{"type":"material","itemType":[tipo_item]}); i=nid("efeito",n,tipo_item)
-        e.update(_id=i,_key=f"!effects!{i}",folder=pasta_pack("efeitos","Materiais","ActiveEffect"),transfer=True,disabled=False)
-        grava("efeitos",e)
+    grava("aventuras",{"_id":i,"_key":f"!adventures!{i}","name":titulo,"img":f"modules/{M}/assets/capas/{k}.webp","folder":pasta_pack("aventuras",grupo,"Adventure"),
+        "caption":f"Fim dos Tempos, Arco 1, {grupo} - {titulo}.","description":f"<p>{resumo}</p>","folders":pastas,"actors":atores,"items":itens,"journal":diarios,
+        "macros":macros,"scenes":cenas,"tables":[],"combats":[],"playlists":[],"cards":[],"sort":ordem*1000,"flags":{},"_stats":STATS})
+for e in material():
+    i=nid("efeito",e["name"]); e.update(_id=i,_key=f"!effects!{i}",folder=pasta_pack("efeitos","Materiais","ActiveEffect"))
+    grava("efeitos",e)
+i=nid("material","arco-iris")
+grava("itens",{"_id":i,"_key":f"!items!{i}","name":"Metal Arco-Íris","type":"consumivel","img":"icons/commodities/metal/ingot-stamped-spiral.webp",
+  "folder":pasta_pack("itens","Materiais especiais","Item"),"effects":[],"flags":{},"_stats":STATS,
+  "system":{"tipo":"material","qtd":1,"espacos":1,"description":{"value":"<p><strong>[Material Especial]</strong></p>"+METAL}}})
