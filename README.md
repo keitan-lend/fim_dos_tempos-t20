@@ -17,10 +17,11 @@ Em **Add-on Modules > Install Module**, cole:
 ## Uso
 Ative o módulo, abra o compêndio **Fim dos Tempos: Aventuras**, escolha a parte e marque o **Conteúdo a importar** e clique em **Importar**. Os poderes, parceiros e itens também ficam no compêndio próprio.
 
-## Conteúdo (0.6.0)
+## Conteúdo (0.7.0)
 - **00 - Regras para Grupos:** poderes Nome, Líder e Base, diário, ficha Base do Grupo e a macro **Atualizar Base do Grupo** (restaura os PM para a média dos personagens).
 - **01 - Aventura 1:** 3 fichas, 2 parceiros, 2 armas de metal arco-íris e 2 handouts. Não há mapas.
 - **02 - Aventura 2:** 5 fichas, 3 parceiros, Poção de Físico Divino e 4 handouts. X’illirienn, Bhuluk e Gaspar usam ícone padrão.
+- **03 - Aventura 3:** 5 fichas, Poção de Sono e 5 handouts. Só Lorelei tem token próprio.
 
 ## Efeitos
 Os efeitos de uso (auxílio do grupo, Nadine, Doran, metal arco-íris) são marcados na janela da rolagem. Os materiais de metal arco-íris ficam em **Extras**, para aplicar em armas.

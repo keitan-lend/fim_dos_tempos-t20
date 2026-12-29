@@ -51,7 +51,8 @@ def pasta_pack(pack,nome,tipo):
     return FEITAS[pack,nome]
 for ordem,(arq,resumo) in enumerate([("regras-de-grupo","Regras de grupo: nome, líder e base, com a ficha da Base do Grupo e uma macro que calcula os PM."),
                                      ("aventura-01","Primeira aventura do arco: fichas, parceiros, armas de metal arco-íris e handouts."),
-                                     ("aventura-02","Segunda aventura do arco: cinco fichas, três parceiros, uma poção e handouts.")]):
+                                     ("aventura-02","Segunda aventura do arco: cinco fichas, três parceiros, uma poção e handouts."),
+                                     ("aventura-03","Terceira aventura do arco: cinco fichas, uma poção e handouts.")]):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]
     def destino(tipo,nome):

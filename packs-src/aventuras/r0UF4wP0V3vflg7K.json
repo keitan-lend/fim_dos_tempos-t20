@@ -1,0 +1,1999 @@
+{
+ "_id": "r0UF4wP0V3vflg7K",
+ "_key": "!adventures!r0UF4wP0V3vflg7K",
+ "name": "Fim dos Tempos 03 - Aventura 3",
+ "img": "modules/fim_dos_tempos-t20/assets/capa.webp",
+ "caption": "Fim dos Tempos - 03 - Aventura 3",
+ "description": "<p>Terceira aventura do arco: cinco fichas, uma poção e handouts.</p>",
+ "folders": [
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "FPABcYqrx2k5Yz2d",
+   "name": "03 - Aventura 3",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "jpJARJHTgMSiizGK",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "FPABcYqrx2k5Yz2d",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "CqVTuJvtUmGo1Aqe",
+   "name": "Fim dos Tempos",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "chQOC1SLFmJBXzMA",
+   "name": "03 - Aventura 3",
+   "type": "Item",
+   "folder": "CqVTuJvtUmGo1Aqe",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "7gtHbE82Uup86ckJ",
+   "name": "Consumíveis",
+   "type": "Item",
+   "folder": "chQOC1SLFmJBXzMA",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "vGYCbVzY22KBYuBH",
+   "name": "03 - Aventura 3",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "FVCAv7pCZoOjKLDE",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "vGYCbVzY22KBYuBH",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Guarda de Dornbach",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Guarda de Dornbach",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Espada curta",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+5",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "NsGJf93fQxxzeO4F",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 2
+     },
+     "des": {
+      "base": 1
+     },
+     "con": {
+      "base": 2
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": 0
+     }
+    },
+    "attributes": {
+     "nd": "1/2",
+     "pv": {
+      "value": 9,
+      "max": 9
+     },
+     "defesa": {
+      "base": 15
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 1
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 2
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 1
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 4
+     }
+    }
+   },
+   "_id": "KCRzDLZSdWy3thCE",
+   "folder": "jpJARJHTgMSiizGK"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Aldeão de Dornbach",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Aldeão de Dornbach",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Clava",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+2",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "vQc2m4DBdqYNf3Wo",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Arco curto",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "-1",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "LuLfptZt28jkPPM8",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 0
+     },
+     "des": {
+      "base": 2
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": 0
+     }
+    },
+    "attributes": {
+     "nd": "1/4",
+     "pv": {
+      "value": 5,
+      "max": 5
+     },
+     "defesa": {
+      "base": 10
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": ""
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": false,
+      "outros": 0
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "inti": {
+      "atributo": "car",
+      "treinado": false,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 4
+     }
+    }
+   },
+   "_id": "iLFBFaAk6P1IWdkH",
+   "folder": "jpJARJHTgMSiizGK"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Zagar, Cobaia “purificada”",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Zagar, Cobaia “purificada”",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Tacape",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d10+4",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "GK3aj5krt8nikYFu",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Desajeitado",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Destreza reduzida em 3 enquanto se acostuma à nova forma (já aplicada). Ao passar: Des 2, Iniciativa +2, Defesa 14, Reflexos +1.</p><p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "CBIKpIlCgTvwKPV6",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 3
+     },
+     "des": {
+      "base": -1
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": 0
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "1/4",
+     "pv": {
+      "value": 7,
+      "max": 7
+     },
+     "defesa": {
+      "base": 11
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidade a efeitos de metamorfose"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 3
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": -1
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 2
+     }
+    }
+   },
+   "_id": "fDZZzGcKl5lgiWIw",
+   "folder": "jpJARJHTgMSiizGK"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Soldado de Lorelei",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Soldado de Lorelei",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Espada bastarda",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d10+10",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "haqFqZ11yHv0bNoY",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Besta pesada",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "-3",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d12",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "EhSzNL6pxxoOD4Vh",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Lutar em Formação",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Adjacente a um aliado com este poder, +1 em ataque e na Defesa. Ligue o efeito quando valer.</p><p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Lutar em Formação",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": true,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "ataque",
+          "value": "1",
+          "type": "add",
+          "phase": "initial"
+         },
+         {
+          "key": "system.attributes.defesa.bonus",
+          "value": "1",
+          "type": "add",
+          "phase": "initial"
+         }
+        ]
+       },
+       "_id": "h7I6FI1BXbPkpbWK"
+      }
+     ],
+     "_id": "45C1bRgVDh9ASDc6",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Ódio Puro",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Seguindo ordens de um purista de ND 3 ou maior: +5 em Vontade e +2 de dano contra humanoides não humanos.</p><p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Ódio Puro: +5 em Vontade",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": true,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "system.pericias.vont.bonus",
+          "value": "5",
+          "type": "add",
+          "phase": "initial"
+         }
+        ]
+       },
+       "_id": "Ar0I12Rnj1CI9W96"
+      },
+      {
+       "name": "Ódio Puro: +2 de dano",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "OT9lUxsb6NmRhBpi"
+      }
+     ],
+     "_id": "ycIKUGHTd4B9TYvh",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 4
+     },
+     "des": {
+      "base": 1
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": -1
+     },
+     "car": {
+      "base": -1
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 32,
+      "max": 32
+     },
+     "defesa": {
+      "base": 21
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": "resistência a magia divina +5, resistência a Tormenta +10"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 1
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   },
+   "_id": "PlvEGpytztYIwKmu",
+   "folder": "jpJARJHTgMSiizGK"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "name": "Lorelei Wulff",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/aventura-03/tokens/lorelei.webp",
+   "prototypeToken": {
+    "name": "Lorelei Wulff",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-03/tokens/lorelei.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Martelo de guerra cruel",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+13",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "cGIARlcRm98G1scQ",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Bênção",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/bencao.webp",
+     "system": {
+      "description": {
+       "value": "<p style=\"text-align:justify\">Abençoa seus aliados, que recebem +1 em testes de ataque e rolagens de dano. Bênção anula Perdição.</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 182",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "scene",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "short",
+      "alvo": "Aliados",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "sab",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [],
+      "tipo": "div",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "enc",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "effects": [
+      {
+       "_id": "8WyhuX5lMZoF6V4N",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.OTsBw84Ci2IKPStn",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471092,
+        "modifiedTime": 1788042471092,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Bênção",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 cadáver",
+          "priority": 0,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "duracao",
+          "value": "1 semana",
+          "priority": 0,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 cadáver e a duração para 1 semana. O cadáver não se decompõe nem pode ser transformado em morto-vivo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      },
+      {
+       "_id": "8WyhuX5lMZoF6V4N",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.OTsBw84Ci2IKPStn",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471092,
+        "modifiedTime": 1788042471092,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Bênção",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.modificadores.ataque.geral",
+          "value": 1,
+          "priority": 0,
+          "type": "add",
+          "phase": "initial"
+         },
+         {
+          "key": "system.modificadores.dano.geral",
+          "value": 1,
+          "priority": 0,
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta os bônus em +1 (bônus máximo limitado pelo círculo máximo de magia que você pode lançar).</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      },
+      {
+       "_id": "TRMGD1lbBguN3zcM",
+       "disabled": false,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": "sceneEnd",
+        "expired": false
+       },
+       "origin": "Item.Z6YBQOJEKRQ5UbAM",
+       "transfer": false,
+       "flags": {
+        "tormenta20": {}
+       },
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471092,
+        "modifiedTime": 1788042471092,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Benção",
+       "img": "systems/tormenta20/icons/magias/bencao.webp",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "system.modificadores.ataque.geral",
+          "type": "add",
+          "value": 1,
+          "phase": "initial",
+          "priority": null
+         },
+         {
+          "key": "system.modificadores.dano.geral",
+          "type": "add",
+          "value": 1,
+          "phase": "initial",
+          "priority": null
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": false,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": []
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      }
+     ],
+     "_id": "YweQu3OyI01oMGW9"
+    },
+    {
+     "name": "Curar Ferimentos",
+     "type": "magia",
+     "img": "systems/tormenta20/icons/magias/curar-ferimentos.webp",
+     "system": {
+      "description": {
+       "value": "<p>Você canaliza luz que recupera 2d8+2 pontos de vida na criatura tocada. Curar Ferimentos anula Infligir Ferimentos. Truque: muda o alvo para 1 morto-vivo. Em vez do normal, causa 1d8 pontos de dano de luz (Vontade reduz à metade).</p>",
+       "unidentified": ""
+      },
+      "source": "Tormenta20 — Edição Jogo do Ano, p. 189",
+      "ativacao": {
+       "execucao": "action",
+       "custo": 1,
+       "qtd": "",
+       "condicao": "",
+       "special": ""
+      },
+      "duracao": {
+       "value": 0,
+       "units": "inst",
+       "special": ""
+      },
+      "range": {
+       "value": null,
+       "units": ""
+      },
+      "consume": {
+       "type": "",
+       "target": "",
+       "amount": null,
+       "mpMultiplier": false
+      },
+      "efeito": "",
+      "alcance": "touch",
+      "alvo": "1 criatura",
+      "area": "",
+      "resistencia": {
+       "pericia": "",
+       "atributo": "sab",
+       "bonus": 0,
+       "txt": ""
+      },
+      "rolls": [
+       {
+        "name": "Cura",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "2d8+2",
+          "curapv",
+          ""
+         ]
+        ],
+        "versatil": "",
+        "adaptavel": ""
+       }
+      ],
+      "tipo": "div",
+      "circulo": 1,
+      "preparada": false,
+      "escola": "evo",
+      "chatFlavor": "",
+      "origin": "",
+      "tags": [],
+      "chatGif": "",
+      "rolltags": [],
+      "automationtags": [],
+      "equipado2": {
+       "slot": 0,
+       "type": ""
+      }
+     },
+     "effects": [
+      {
+       "_id": "88B8wXn5FdmAbOHa",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.soVAGPRWQmKxOrPm",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471186,
+        "modifiedTime": 1788042471186,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Curar Ferimentos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alvo",
+          "value": "1 morto-vivo",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": null,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alvo para 1 morto-vivo. Em vez do normal, causa 1d8 pontos de dano de luz (Vontade reduz à metade).</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      },
+      {
+       "_id": "88B8wXn5FdmAbOHa",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.soVAGPRWQmKxOrPm",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471186,
+        "modifiedTime": 1788042471186,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Curar Ferimentos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d8+1",
+          "priority": null,
+          "type": "custom",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": true,
+         "custo": 1,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>aumenta a cura em +1d8+1.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      },
+      {
+       "_id": "88B8wXn5FdmAbOHa",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.soVAGPRWQmKxOrPm",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471186,
+        "modifiedTime": 1788042471186,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Curar Ferimentos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>também remove uma condição de cansaço do alvo.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      },
+      {
+       "_id": "88B8wXn5FdmAbOHa",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.soVAGPRWQmKxOrPm",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471187,
+        "modifiedTime": 1788042471187,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Curar Ferimentos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alcance",
+          "value": "curto",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 2,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alcance para curto.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      },
+      {
+       "_id": "88B8wXn5FdmAbOHa",
+       "flags": {
+        "tormenta20": {}
+       },
+       "disabled": true,
+       "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+       },
+       "origin": "Compendium.tormenta20.magias.soVAGPRWQmKxOrPm",
+       "transfer": false,
+       "tint": "#ffffff",
+       "_stats": {
+        "coreVersion": "14.366",
+        "systemId": "tormenta20",
+        "systemVersion": "1.6.0",
+        "createdTime": 1788042471187,
+        "modifiedTime": 1788042471187,
+        "lastModifiedBy": "4fJviA1Q4qcjwsna",
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+       },
+       "name": "Curar Ferimentos",
+       "img": "icons/svg/upgrade.svg",
+       "type": "base",
+       "system": {
+        "changes": [
+         {
+          "key": "alcance",
+          "value": "curto",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         },
+         {
+          "key": "alvo",
+          "value": "criaturas escolhidas",
+          "priority": null,
+          "type": "override",
+          "phase": "initial"
+         }
+        ],
+        "targets": [],
+        "status": null,
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 5,
+         "names": [],
+         "types": [
+          "self"
+         ]
+        },
+        "aura": {
+         "isAura": false,
+         "range": 0,
+         "disposition": []
+        }
+       },
+       "description": "<p>muda o alcance para curto e o alvo para criaturas escolhidas.</p>",
+       "statuses": [],
+       "sort": 0,
+       "start": null,
+       "showIcon": 1,
+       "folder": null
+      }
+     ],
+     "_id": "vMYYSsSPdScZ3TYV"
+    },
+    {
+     "name": "Soco de Arsenal",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Magia: padrão, 5 PM. Alcance médio, 5d6+5 de impacto e empurra 3 m (Fortitude CD 18: metade e não empurra).</p><p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "q1Knw5pEQtzKZtRG",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Conjuração",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Lança magias como clériga de 5º nível (CD 18).</p><p><em>Fim dos Tempos, Aventura 3.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "6z5BMwxVHEWeXBT4",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 5
+     },
+     "des": {
+      "base": 1
+     },
+     "con": {
+      "base": 4
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 3
+     },
+     "car": {
+      "base": 2
+     }
+    },
+    "attributes": {
+     "nd": "4",
+     "pv": {
+      "value": 110,
+      "max": 110
+     },
+     "defesa": {
+      "base": 21
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     },
+     "pm": {
+      "value": 24,
+      "max": 24
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 2
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 8
+     },
+     "mist": {
+      "atributo": "int",
+      "treinado": true,
+      "outros": 0
+     },
+     "reli": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 6
+     }
+    }
+   },
+   "_id": "HaDV66PBYMOYI9LP",
+   "folder": "jpJARJHTgMSiizGK"
+  }
+ ],
+ "items": [
+  {
+   "name": "Poção de Sono",
+   "type": "consumivel",
+   "img": "systems/tormenta20/icons/itens/itens-magicos/pocao.webp",
+   "system": {
+    "description": {
+     "value": "<p>Um cansaço místico recai sobre o alvo. Se falhar na resistência, ele fica inconsciente e caído ou, se estiver envolvido em combate ou outra situação perigosa, fica exausto por 1 rodada, depois fatigado. Em ambos os casos, se passar, o alvo fica fatigado por 1d4 rodadas.</p>",
+     "unidentified": ""
+    },
+    "source": "Tormenta20 — Edição Jogo do Ano, p. 207",
+    "carregado": true,
+    "peso": 0.5,
+    "espacos": 0.5,
+    "qtd": 1,
+    "preco": 30,
+    "pv": {
+     "value": 0,
+     "max": 0
+    },
+    "rd": 0,
+    "ativacao": {
+     "execucao": "action",
+     "custo": 0,
+     "qtd": "",
+     "condicao": "",
+     "special": ""
+    },
+    "duracao": {
+     "value": 0,
+     "units": "scene",
+     "special": ""
+    },
+    "range": {
+     "value": null,
+     "units": ""
+    },
+    "consume": {
+     "type": "",
+     "target": "",
+     "amount": null,
+     "mpMultiplier": false
+    },
+    "efeito": "",
+    "alcance": "touch",
+    "alvo": "1 criatura de ND 2 ou menor",
+    "area": "",
+    "resistencia": {
+     "pericia": "",
+     "atributo": "sab",
+     "bonus": 0,
+     "txt": "Vontade parcial"
+    },
+    "rolls": [],
+    "tipo": "potion",
+    "chatFlavor": "",
+    "origin": "",
+    "tags": [],
+    "chatGif": "",
+    "upgrades": {
+     "melhoria1": "",
+     "melhoria2": "",
+     "melhoria3": "",
+     "melhoria4": "",
+     "material": "",
+     "encanto1": "",
+     "encanto2": "",
+     "encanto3": ""
+    },
+    "subtipo": "",
+    "rolltags": [],
+    "automationtags": [],
+    "enableAutoUpgrades": true
+   },
+   "effects": [],
+   "_id": "L5V9ImDw1tMBtixe",
+   "folder": "7gtHbE82Uup86ckJ"
+  }
+ ],
+ "journal": [
+  {
+   "_id": "OPvlYXlj2QPl1rvH",
+   "name": "Aventura 3: abertura",
+   "folder": "FVCAv7pCZoOjKLDE",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-03/handouts/abertura.webp",
+     "_id": "b0ID7np07yOY4fNf",
+     "name": "Aventura 3: abertura"
+    }
+   ]
+  },
+  {
+   "_id": "8imSK37JTVN2U1ac",
+   "name": "Ilustração da p. 96: figura 1",
+   "folder": "FVCAv7pCZoOjKLDE",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-03/handouts/p96-a.webp",
+     "_id": "o2ZKSXugzIMMYo4O",
+     "name": "Ilustração da p. 96: figura 1"
+    }
+   ]
+  },
+  {
+   "_id": "T56D1sLf2xG82yne",
+   "name": "Ilustração da p. 96: figura 2",
+   "folder": "FVCAv7pCZoOjKLDE",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-03/handouts/p96-b.webp",
+     "_id": "IU0TyiD0iBr7Fo7I",
+     "name": "Ilustração da p. 96: figura 2"
+    }
+   ]
+  },
+  {
+   "_id": "7N3ckWaWeyxVrm8i",
+   "name": "Ilustração da p. 98",
+   "folder": "FVCAv7pCZoOjKLDE",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-03/handouts/p98.webp",
+     "_id": "Ja3HjEQjrtpQXGnf",
+     "name": "Ilustração da p. 98"
+    }
+   ]
+  },
+  {
+   "_id": "XwfE9vYOJQd9h5V8",
+   "name": "Lorelei Wulff",
+   "folder": "FVCAv7pCZoOjKLDE",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-03/handouts/lorelei.webp",
+     "_id": "kzyt3VTnLZR3e4mO",
+     "name": "Lorelei Wulff"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 3000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14"
+ }
+}
