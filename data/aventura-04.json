@@ -1,0 +1,492 @@
+{
+ "chave": "a04",
+ "titulo": "04 - Aventura 4",
+ "atores": [
+  {
+   "name": "Bandoleiro",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Bandoleiro",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Espada longa",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+2",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Besta leve",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+2",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Ataque Furtivo",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Uma vez por rodada, +1d6 contra alvo desprevenido ou flanqueado (à distância, só em alcance curto).</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Ataque Furtivo +1d6",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       }
+      }
+     ]
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 2
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": 0
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "1/2",
+     "pv": {
+      "value": 10,
+      "max": 10
+     },
+     "defesa": {
+      "base": 15
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": "imunidade a ofuscado"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 0
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   }
+  },
+  {
+   "name": "Cão do Inferno",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Cão do Inferno",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Mordida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+6",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "2d6",
+          "fogo",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Sopro",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Cone de 6 m, 4d6+4 de fogo (Reflexos CD 17 reduz à metade). Recarga: movimento.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      }
+     },
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 6
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 4
+     },
+     "int": {
+      "base": -2
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 95,
+      "max": 95
+     },
+     "defesa": {
+      "base": 21
+     },
+     "movement": {
+      "walk": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "faro",
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "esp",
+     "resistencias": "imunidade a ofuscado e fogo, RD 10/mágico, vulnerabilidade a frio"
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "fogo": {
+       "imunidade": true
+      },
+      "frio": {
+       "vulnerabilidade": true
+      }
+     }
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 3
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   }
+  }
+ ],
+ "itens": [
+  {
+   "name": "Essência Abissal (dose)",
+   "type": "consumivel",
+   "img": "icons/svg/fire.svg",
+   "effects": [],
+   "system": {
+    "tipo": "material",
+    "qtd": 1,
+    "espacos": 0.5,
+    "description": {
+     "value": "<p>Extraída de um cão do inferno (CD 17). A criatura rende 1d4 doses.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+    }
+   }
+  }
+ ],
+ "handouts": [
+  [
+   "Ilustração da p. 110",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p110.webp"
+  ],
+  [
+   "Ilustração da p. 113",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p113.webp"
+  ],
+  [
+   "Ilustração da p. 117",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p117.webp"
+  ],
+  [
+   "Ilustração da p. 118",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p118.webp"
+  ],
+  [
+   "Ilustração da p. 120",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p120.webp"
+  ],
+  [
+   "Ilustração da p. 121",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p121.webp"
+  ],
+  [
+   "Ilustração da p. 123",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p123.webp"
+  ],
+  [
+   "Ilustração da p. 127",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p127.webp"
+  ],
+  [
+   "Ilustração da p. 129",
+   "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p129.webp"
+  ]
+ ],
+ "cenas": [
+  {
+   "name": "A Harpia",
+   "src": "modules/fim_dos_tempos-t20/assets/aventura-04/mapas/harpia.webp",
+   "width": 3628,
+   "height": 4177,
+   "grid": {
+    "type": 1,
+    "size": 81,
+    "distance": 1.5,
+    "units": "m",
+    "alpha": 0.2
+   }
+  }
+ ]
+}

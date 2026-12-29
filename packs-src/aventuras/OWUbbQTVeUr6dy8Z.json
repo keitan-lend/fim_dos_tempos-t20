@@ -1,0 +1,907 @@
+{
+ "_id": "OWUbbQTVeUr6dy8Z",
+ "_key": "!adventures!OWUbbQTVeUr6dy8Z",
+ "name": "O terror que veio do céu",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/a04.webp",
+ "folder": "XnO8NVQRVLXP2YRP",
+ "caption": "Fim dos Tempos, Arco 1, Aventura 04 - O terror que veio do céu.",
+ "description": "<p>A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno, a essência abissal e handouts. A narrativa e a condução das cenas estão no livro.</p>",
+ "folders": [
+  {
+   "_id": "f6c7saxKOaT38huT",
+   "name": "Fim dos Tempos",
+   "type": "Scene",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "c69zzOwA6G5z9Ntn",
+   "name": "04 - Aventura 4",
+   "type": "Scene",
+   "folder": "f6c7saxKOaT38huT",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "IraZnnOVvKpp8i2j",
+   "name": "Mapas",
+   "type": "Scene",
+   "folder": "c69zzOwA6G5z9Ntn",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "e6hZvE7100Hy2nkS",
+   "name": "04 - Aventura 4",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "d3aVdYs73ulxFzIK",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "e6hZvE7100Hy2nkS",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "CqVTuJvtUmGo1Aqe",
+   "name": "Fim dos Tempos",
+   "type": "Item",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "Q8vEpbUESWVDceGB",
+   "name": "04 - Aventura 4",
+   "type": "Item",
+   "folder": "CqVTuJvtUmGo1Aqe",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "ooOBBzjCLrvUKwNl",
+   "name": "Consumíveis",
+   "type": "Item",
+   "folder": "Q8vEpbUESWVDceGB",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "1R8dC3ud4xP7Rq9D",
+   "name": "04 - Aventura 4",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "YxssPar6t3RiCDLz",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "1R8dC3ud4xP7Rq9D",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Bandoleiro",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Bandoleiro",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Espada longa",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+2",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "qimb45xgHAMGogGz",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Besta leve",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+2",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "6Pm4D240zBvPJ3U4",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Ataque Furtivo",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Uma vez por rodada, +1d6 contra alvo desprevenido ou flanqueado (à distância, só em alcance curto).</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Ataque Furtivo +1d6",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "CDNMAlBWkwyXSFNd"
+      }
+     ],
+     "_id": "hnu2I72ebXf9fLM5",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 2
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -1
+     },
+     "sab": {
+      "base": 0
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "1/2",
+     "pv": {
+      "value": 10,
+      "max": 10
+     },
+     "defesa": {
+      "base": 15
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": "imunidade a ofuscado"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 0
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": false,
+      "outros": 0
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   },
+   "_id": "ZbvvQtP5qhMoP7Ku",
+   "folder": "d3aVdYs73ulxFzIK"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Cão do Inferno",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Cão do Inferno",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Mordida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+6",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "2d6",
+          "fogo",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "b2gRLe4BU8cUPuaA",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Sopro",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão. Cone de 6 m, 4d6+4 de fogo (Reflexos CD 17 reduz à metade). Recarga: movimento.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "wCvRDC8kOBOgUM54",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 6
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 4
+     },
+     "int": {
+      "base": -2
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 95,
+      "max": 95
+     },
+     "defesa": {
+      "base": 21
+     },
+     "movement": {
+      "walk": {
+       "base": 12
+      }
+     },
+     "sentidos": {
+      "value": [
+       "faro",
+       "escuro"
+      ]
+     }
+    },
+    "detalhes": {
+     "tipo": "esp",
+     "resistencias": "imunidade a ofuscado e fogo, RD 10/mágico, vulnerabilidade a frio"
+    },
+    "tracos": {
+     "tamanho": "gra",
+     "resistencias": {
+      "fogo": {
+       "imunidade": true
+      },
+      "frio": {
+       "vulnerabilidade": true
+      }
+     }
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 3
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   },
+   "_id": "UPXCIIPaQxC7COK2",
+   "folder": "d3aVdYs73ulxFzIK"
+  }
+ ],
+ "items": [
+  {
+   "name": "Essência Abissal (dose)",
+   "type": "consumivel",
+   "img": "icons/svg/fire.svg",
+   "effects": [],
+   "system": {
+    "tipo": "material",
+    "qtd": 1,
+    "espacos": 0.5,
+    "description": {
+     "value": "<p>Extraída de um cão do inferno (CD 17). A criatura rende 1d4 doses.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+    }
+   },
+   "_id": "RCfgXtzg3ec195F1",
+   "folder": "ooOBBzjCLrvUKwNl"
+  }
+ ],
+ "journal": [
+  {
+   "_id": "MhrtSZyLzrQH1jSS",
+   "name": "Ilustração da p. 110",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p110.webp",
+     "_id": "7kCMs7dIVeleuEtZ",
+     "name": "Ilustração da p. 110"
+    }
+   ]
+  },
+  {
+   "_id": "WOz4Cm5aoE7T7Oac",
+   "name": "Ilustração da p. 113",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p113.webp",
+     "_id": "UkXisz0d6i3BuApr",
+     "name": "Ilustração da p. 113"
+    }
+   ]
+  },
+  {
+   "_id": "Akm1scaXdaos83Ds",
+   "name": "Ilustração da p. 117",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p117.webp",
+     "_id": "MlHOiYEUq5OVg14m",
+     "name": "Ilustração da p. 117"
+    }
+   ]
+  },
+  {
+   "_id": "sQs7INopENR4G5GM",
+   "name": "Ilustração da p. 118",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p118.webp",
+     "_id": "FL0OfRmsuzwidWl0",
+     "name": "Ilustração da p. 118"
+    }
+   ]
+  },
+  {
+   "_id": "NJOgDWcIE2z2NwPj",
+   "name": "Ilustração da p. 120",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p120.webp",
+     "_id": "QtR4E9cBxAoLAh2O",
+     "name": "Ilustração da p. 120"
+    }
+   ]
+  },
+  {
+   "_id": "jdnaNvgHmeWZjGNZ",
+   "name": "Ilustração da p. 121",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p121.webp",
+     "_id": "7EEzmQI2J0gemgs8",
+     "name": "Ilustração da p. 121"
+    }
+   ]
+  },
+  {
+   "_id": "Ni9ZblGD4JB8VBbU",
+   "name": "Ilustração da p. 123",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p123.webp",
+     "_id": "SO5Lx9LXCYEGd3zi",
+     "name": "Ilustração da p. 123"
+    }
+   ]
+  },
+  {
+   "_id": "j6c9mgwsTBEOEJch",
+   "name": "Ilustração da p. 127",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p127.webp",
+     "_id": "84szowwQdEY4wnYv",
+     "name": "Ilustração da p. 127"
+    }
+   ]
+  },
+  {
+   "_id": "pKSIHDacKQ0xYFzj",
+   "name": "Ilustração da p. 129",
+   "folder": "YxssPar6t3RiCDLz",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/aventura-04/handouts/p129.webp",
+     "_id": "uve58tXaxHzhxxH9",
+     "name": "Ilustração da p. 129"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [
+  {
+   "folder": "IraZnnOVvKpp8i2j",
+   "name": "A Harpia",
+   "navigation": false,
+   "thumb": "modules/fim_dos_tempos-t20/assets/aventura-04/mapas/harpia.webp",
+   "width": 3628,
+   "height": 4177,
+   "padding": 0,
+   "initial": {
+    "x": null,
+    "y": null,
+    "scale": null
+   },
+   "grid": {
+    "type": 1,
+    "size": 81,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0.2,
+    "distance": 1.5,
+    "units": "m"
+   },
+   "tokenVision": false,
+   "fog": {
+    "colors": {
+     "explored": null,
+     "unexplored": null
+    },
+    "mode": 0
+   },
+   "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+     "enabled": true,
+     "alpha": 0.5,
+     "bright": false,
+     "color": null,
+     "coloration": 1,
+     "luminosity": 0,
+     "saturation": 0,
+     "contrast": 0,
+     "shadows": 0,
+     "darkness": {
+      "min": 0,
+      "max": 1
+     }
+    },
+    "cycle": true,
+    "base": {
+     "hue": 0,
+     "intensity": 0,
+     "luminosity": 0,
+     "saturation": 0,
+     "shadows": 0
+    },
+    "dark": {
+     "hue": 0.7138888888888889,
+     "intensity": 0,
+     "luminosity": -0.25,
+     "saturation": 0,
+     "shadows": 0
+    }
+   },
+   "drawings": [],
+   "tokens": [],
+   "lights": [],
+   "notes": [],
+   "sounds": [],
+   "regions": [],
+   "tiles": [],
+   "walls": [],
+   "playlist": null,
+   "playlistSound": null,
+   "journal": null,
+   "journalEntryPage": null,
+   "weather": "",
+   "flags": {},
+   "navName": "",
+   "ownership": {
+    "default": 0
+   },
+   "shiftX": 0,
+   "shiftY": 0,
+   "levels": [
+    {
+     "_id": "defaultLevel0000",
+     "name": "A Harpia",
+     "background": {
+      "color": "#3d3846",
+      "src": "modules/fim_dos_tempos-t20/assets/aventura-04/mapas/harpia.webp",
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "elevation": {
+      "bottom": 0,
+      "top": null
+     },
+     "foreground": {
+      "src": null,
+      "tint": "#ffffff",
+      "alphaThreshold": 0.75
+     },
+     "fog": {
+      "src": null
+     },
+     "textures": {
+      "anchorX": 0.5,
+      "anchorY": 0.5,
+      "offsetX": 0,
+      "offsetY": 0,
+      "fit": "fill",
+      "scaleX": 1,
+      "scaleY": 1,
+      "rotation": 0
+     },
+     "visibility": {
+      "levels": []
+     },
+     "sort": 0,
+     "flags": {},
+     "_stats": {
+      "systemId": "tormenta20",
+      "systemVersion": "1.6.7",
+      "coreVersion": "14.370"
+     }
+    }
+   ],
+   "initialLevel": "defaultLevel0000",
+   "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+   },
+   "templates": [],
+   "_id": "sNPHcxczyTXRgeVE",
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "sort": 0
+  }
+ ],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 5000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

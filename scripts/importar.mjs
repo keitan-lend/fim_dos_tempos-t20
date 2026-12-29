@@ -9,28 +9,41 @@ function adicionarOpcoes(app, element) {
   const adventure = app.document ?? app.adventure ?? app.object;
   if (!adventure?.pack?.startsWith(`${MOD}.`)) return;
   const root = element instanceof HTMLElement ? element : element[0];
-  root.querySelector(".fdt-conjuntos")?.remove();
+  root.querySelectorAll(".fdt-caixa").forEach((e) => e.remove());
+  // Com caixas do próprio Foundry (aventura já importada), não há o que acrescentar.
   if (root.querySelector("input[type=checkbox]")) return desmarcados.delete(adventure.uuid);
   const fora = new Set();
   desmarcados.set(adventure.uuid, fora);
-  const fieldset = document.createElement("fieldset");
-  fieldset.className = "fdt-conjuntos";
-  fieldset.innerHTML = "<legend>Conteúdo a importar</legend>";
-  for (const [tipo, [campo, nome]] of Object.entries(TIPOS)) {
-    const total = adventure[campo]?.size ?? 0;
-    if (!total) continue;
-    const label = document.createElement("label");
-    label.style.display = "block";
+
+  const caixa = (aoMudar) => {
     const input = document.createElement("input");
     input.type = "checkbox";
+    input.className = "fdt-caixa";
     input.checked = true;
-    input.addEventListener("change", (ev) => { ev.stopPropagation(); input.checked ? fora.delete(tipo) : fora.add(tipo); });
-    label.append(input, ` ${nome} (${total})`);
-    fieldset.append(label);
+    input.style.cssText = "width:16px;height:16px;margin:0 6px 0 0;vertical-align:middle";
+    input.addEventListener("change", (ev) => { ev.stopPropagation(); aoMudar(input.checked); });
+    return input;
+  };
+  const marcar = (tipo, ok) => ok ? fora.delete(tipo) : fora.add(tipo);
+
+  // Cada linha da lista "Conteúdo" é reconhecida pelo ícone do tipo de documento.
+  const linhas = [];
+  for (const [tipo, [campo]] of Object.entries(TIPOS)) {
+    if (!adventure[campo]?.size) continue;
+    const classe = CONFIG[tipo].sidebarIcon.split(" ").pop();
+    const icone = root.querySelector(`li i.${classe}`);
+    if (icone) linhas.push({ tipo, icone, input: caixa((ok) => marcar(tipo, ok)) });
   }
-  const rodape = root.querySelector("footer, button[type=submit]");
-  if (rodape) rodape.before(fieldset);
-  else (root.querySelector("form") ?? root).append(fieldset);
+  if (!linhas.length) return;
+  for (const { icone, input } of linhas) icone.before(input);
+
+  const tudo = document.createElement("label");
+  tudo.className = "fdt-caixa";
+  tudo.style.display = "block";
+  tudo.append(caixa((ok) => {
+    for (const { tipo, input } of linhas) { input.checked = ok; marcar(tipo, ok); }
+  }), "Importar Tudo");
+  linhas[0].icone.closest("li").parentElement.before(tudo);
 }
 
 Hooks.on("renderAdventureImporter", adicionarOpcoes);

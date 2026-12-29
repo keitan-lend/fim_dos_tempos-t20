@@ -45,7 +45,7 @@ def efeitos_de(nome):
     if "metal arco-íris" in nome.lower() and not nome.startswith("Metal"): return material()
     return []
 SUB={"Actor":lambda n:"Fichas da base" if n=="Base do Grupo" else "Criaturas",
-     "Item":lambda n:"Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith("Poção") else "Poderes de grupo",
+     "Item":lambda n:"Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith(("Poção","Essência")) else "Poderes de grupo",
      "JournalEntry":lambda n:"Regras" if n.startswith("Regras") else "Handouts","Macro":lambda n:"Macros do grupo","Scene":lambda n:"Mapas"}
 MACRO='''const herois = game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
 const base = game.actors.getName("Base do Grupo");
@@ -66,7 +66,8 @@ LISTA=[
  ("regras-de-grupo","00 - Introdução","Regras para Grupos","Três benefícios para o grupo de personagens: um nome, um líder e uma base. Inclui os poderes, um diário com o resumo, a ficha da Base do Grupo e a macro que calcula a reserva de PM. Use antes da primeira aventura."),
  ("aventura-01","Aventura 01","Tragam-me a cabeça de Bartram Zonnar","A primeira aventura do arco, que apresenta as Colinas Centrais e seus perigos. Traz as fichas das ameaças, dois parceiros que podem acompanhar o grupo, armas de um novo material especial e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros, uma poção e handouts. A narrativa e a condução das cenas estão no livro."),
- ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, uma poção e handouts. A narrativa e a condução das cenas estão no livro.")]
+ ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, uma poção e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-04","Aventura 04","O terror que veio do céu","A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno, a essência abissal e handouts. A narrativa e a condução das cenas estão no livro.")]
 for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     d=json.load(open(f"data/{arq}.json")); t=d["titulo"]; k=d["chave"]
     pastas=[]
