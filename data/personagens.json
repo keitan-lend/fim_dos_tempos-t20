@@ -1,0 +1,1282 @@
+{
+ "chave": "pj",
+ "titulo": "00 - Personagens e Vilões",
+ "atores": [
+  {
+   "name": "Belinda Arting",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc00.webp",
+   "prototypeToken": {
+    "name": "Belinda Arting",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc00.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Sargento Morgan de Molok",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc01.webp",
+   "prototypeToken": {
+    "name": "Sargento Morgan de Molok",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc01.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Dr. Arthemus Vesper",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc02.webp",
+   "prototypeToken": {
+    "name": "Dr. Arthemus Vesper",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc02.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Tolbert",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc03.webp",
+   "prototypeToken": {
+    "name": "Tolbert",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc03.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Abner",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc04.webp",
+   "prototypeToken": {
+    "name": "Abner",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc04.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Quimby Ulysses Arronax",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc05.webp",
+   "prototypeToken": {
+    "name": "Quimby Ulysses Arronax",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc05.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Arlo “Olho de Leite”",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc06.webp",
+   "prototypeToken": {
+    "name": "Arlo “Olho de Leite”",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc06.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Mungo Joe",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc07.webp",
+   "prototypeToken": {
+    "name": "Mungo Joe",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc07.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Jonid, o Homem-Bode",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc08.webp",
+   "prototypeToken": {
+    "name": "Jonid, o Homem-Bode",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc08.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Ebenezer",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc09.webp",
+   "prototypeToken": {
+    "name": "Ebenezer",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc09.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Diabo das Colinas",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc10.webp",
+   "prototypeToken": {
+    "name": "Diabo das Colinas",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc10.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Nada Mais que a Verdade Reston",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc11.webp",
+   "prototypeToken": {
+    "name": "Nada Mais que a Verdade Reston",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc11.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Ladrão de Rabos",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc12.webp",
+   "prototypeToken": {
+    "name": "Ladrão de Rabos",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc12.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Elmer",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc13.webp",
+   "prototypeToken": {
+    "name": "Elmer",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc13.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Fortunata",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc14.webp",
+   "prototypeToken": {
+    "name": "Fortunata",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc14.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Ayla",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc15.webp",
+   "prototypeToken": {
+    "name": "Ayla",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc15.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Ignis",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc16.webp",
+   "prototypeToken": {
+    "name": "Ignis",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc16.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Kiki",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc17.webp",
+   "prototypeToken": {
+    "name": "Kiki",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc17.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Arius Gorgonius Dubitatius",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc18.webp",
+   "prototypeToken": {
+    "name": "Arius Gorgonius Dubitatius",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc18.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Rexthor",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc19.webp",
+   "prototypeToken": {
+    "name": "Rexthor",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc19.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Timm",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc20.webp",
+   "prototypeToken": {
+    "name": "Timm",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc20.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Chèvre",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc21.webp",
+   "prototypeToken": {
+    "name": "Chèvre",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc21.webp"
+    }
+   },
+   "items": [],
+   "system": {}
+  },
+  {
+   "name": "Syvarian",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp",
+   "prototypeToken": {
+    "name": "Syvarian",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Serra giratória",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+9",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Lançador de arpão",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d12+4",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Serra Giratória",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Role dois dados de ataque e use o melhor. Superando a Defesa por 10 ou mais, +2d6 de dano.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Serra: +2d6",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "2d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Lançador de Arpões",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Empurra 4,5 m (Fortitude CD 20 evita). Contra um obstáculo, o alvo fica preso e imóvel; solta-se com ação padrão e Força CD 15. Recarregar é movimento.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Granada Sônica",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão, 3 granadas. Alcance médio, raio de 3 m, 4d6 de impacto e atordoado 1 rodada (Reflexos CD 20: metade, sem atordoar).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Engenhosidade",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Uma vez por rodada, soma a Inteligência em um teste de perícia que não seja ataque.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Evasão Blindada",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Passando em Reflexos que reduziria o dano à metade, não sofre dano. Não funciona se estiver imóvel.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Ossos Frágeis",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Sofre 1 de dano adicional por dado de dano de impacto.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Forma Final",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Reação ao chegar a 60 PV ou menos: use a ficha Syvarian (Forma Final).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 1
+     },
+     "des": {
+      "base": 4
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": 5
+     },
+     "sab": {
+      "base": 2
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 180,
+      "max": 180
+     },
+     "defesa": {
+      "base": 25
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": "imunidade a atordoamento e a efeitos que dependam de respiração, RD 5"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "pilo": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 12
+     }
+    }
+   }
+  },
+  {
+   "name": "Syvarian (Forma Final)",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp",
+   "prototypeToken": {
+    "name": "Syvarian (Forma Final)",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Pancada (3 ataques, alcance 3 m)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+9",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Transformação Enlouquecedora",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Quem testemunhar a transformação fica alquebrado até o fim da cena (Vontade CD 20 evita).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Engenhosidade",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Uma vez por rodada, soma a Inteligência em um teste de perícia que não seja ataque.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Evasão Blindada",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Passando em Reflexos que reduziria o dano à metade, não sofre dano. Não funciona se estiver imóvel.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Ossos Frágeis",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Sofre 1 de dano adicional por dado de dano de impacto.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 1
+     },
+     "des": {
+      "base": 4
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": 5
+     },
+     "sab": {
+      "base": 2
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 60,
+      "max": 60
+     },
+     "defesa": {
+      "base": 25
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidade a atordoamento e a efeitos que dependam de respiração, RD 5"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "pilo": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 12
+     }
+    }
+   }
+  },
+  {
+   "name": "Torgo",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe54.webp",
+   "prototypeToken": {
+    "name": "Torgo",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe54.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Pancada (2 ataques)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+6",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "1d6",
+          "eletricidade",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Elemental Elétrico",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Dano mágico de eletricidade o cura em metade do valor e, até o fim do próximo turno, pancadas e Olhar Elétrico causam +1d6.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Carregado: +1d6 de eletricidade",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Fúria",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Movimento, uma vez por cena. +2 em ataque e dano corpo a corpo; sem ações de concentração. Termina numa rodada sem atacar nem ser alvo.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Fúria de Torgo (+2)",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "ataque",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         },
+         {
+          "key": "dano",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       }
+      }
+     ]
+    },
+    {
+     "name": "Olhar Elétrico",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Movimento. Linha em alcance curto, 4d6 de eletricidade (Reflexos CD 20: metade). Recarrega ao acertar pancada em criatura viva.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 6
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 5
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 170,
+      "max": 170
+     },
+     "defesa": {
+      "base": 24
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "con",
+     "resistencias": "imunidade a cansaço, metabolismo e veneno, RD 5"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 3
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "acro": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 6
+     }
+    }
+   }
+  }
+ ],
+ "itens": [],
+ "handouts": [
+  [
+   "Introdução, p. 4",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i00.webp"
+  ],
+  [
+   "Introdução, p. 6",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i01.webp"
+  ],
+  [
+   "Introdução, p. 11",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i02.webp"
+  ],
+  [
+   "Dr. Arthemus Vesper",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i04.webp"
+  ],
+  [
+   "Syvarian",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i05.webp"
+  ],
+  [
+   "Introdução, p. 17",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i06.webp"
+  ],
+  [
+   "Introdução, p. 20",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i08.webp"
+  ],
+  [
+   "Belinda Arting",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i09.webp"
+  ],
+  [
+   "Sargento Morgan de Molok",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i10.webp"
+  ],
+  [
+   "O pessoal do Forte",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i11.webp"
+  ],
+  [
+   "Dahllan Daninhas",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i12.webp"
+  ],
+  [
+   "A propriedade dos LeBlanc",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i13.webp"
+  ],
+  [
+   "Introdução, p. 29",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i14.webp"
+  ],
+  [
+   "Rexthor e seus punhos",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i15.webp"
+  ],
+  [
+   "A família Gallobalt",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i16.webp"
+  ],
+  [
+   "Introdução, p. 32",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i17.webp"
+  ],
+  [
+   "Tolbert",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i18.webp"
+  ],
+  [
+   "Abner",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i19.webp"
+  ],
+  [
+   "Quimby Ulysses Arronax",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i20.webp"
+  ],
+  [
+   "Gormaggor",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i21.webp"
+  ],
+  [
+   "A cabana de Raguria",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i22.webp"
+  ],
+  [
+   "Arlo “Olho de Leite”",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i23.webp"
+  ],
+  [
+   "Mungo Joe",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i24.webp"
+  ],
+  [
+   "Puristas Caipiras",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i25.webp"
+  ],
+  [
+   "Jonid, o Homem-Bode",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i26.webp"
+  ],
+  [
+   "A cidade fantasma de Duas Pedras",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i27.webp"
+  ],
+  [
+   "Ebenezer",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i28.webp"
+  ],
+  [
+   "O Museu de Coisas Quase Vivas",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i29.webp"
+  ],
+  [
+   "Introdução, p. 39",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i30.webp"
+  ],
+  [
+   "Diabo das Colinas",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i31.webp"
+  ],
+  [
+   "Shanamarie, Shaylyne e Shadolenn",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i32.webp"
+  ],
+  [
+   "A casa de Cletus Rigby",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i33.webp"
+  ],
+  [
+   "Nada Mais que a Verdade Reston",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i34.webp"
+  ],
+  [
+   "Introdução, p. 42",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i35.webp"
+  ],
+  [
+   "Ladrão de Rabos",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i36.webp"
+  ],
+  [
+   "Elmer",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i37.webp"
+  ],
+  [
+   "Introdução, p. 44",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i38.webp"
+  ],
+  [
+   "Fortunata",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i39.webp"
+  ],
+  [
+   "Introdução, p. 45",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i40.webp"
+  ],
+  [
+   "O Cemitério Errante",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i41.webp"
+  ],
+  [
+   "Ayla",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i42.webp"
+  ],
+  [
+   "Kiki",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i43.webp"
+  ],
+  [
+   "Ignis",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i44.webp"
+  ],
+  [
+   "Arius Gorgonius Dubitatius",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i45.webp"
+  ],
+  [
+   "Rexthor",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i46.webp"
+  ],
+  [
+   "Timm",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i47.webp"
+  ],
+  [
+   "Chèvre",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i48.webp"
+  ],
+  [
+   "Introdução, p. 50",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i49.webp"
+  ],
+  [
+   "Tilliann",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i50.webp"
+  ],
+  [
+   "Introdução, p. 54",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i51.webp"
+  ],
+  [
+   "Introdução, p. 55",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i52.webp"
+  ],
+  [
+   "Syvarian armado",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i53.webp"
+  ],
+  [
+   "Torgo",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i54.webp"
+  ],
+  [
+   "Introdução, p. 60",
+   "modules/fim_dos_tempos-t20/assets/personagens/handouts/i55.webp"
+  ]
+ ]
+}

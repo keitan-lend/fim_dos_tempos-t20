@@ -972,6 +972,239 @@
      }
     }
    }
+  },
+  {
+   "name": "Chupacabra da Tormenta",
+   "type": "npc",
+   "img": "systems/tormenta20/icons/svg/orc-head.svg",
+   "prototypeToken": {
+    "name": "Chupacabra da Tormenta",
+    "texture": {
+     "src": "systems/tormenta20/icons/svg/orc-head.svg"
+    }
+   },
+   "items": [
+    {
+     "name": "Mordida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d6+4",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Cauda bipartida",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+4",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "name": "Agarrar Aprimorado",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Ao acertar a mordida, pode agarrar (+12).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Drenar Sangue",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. No início do turno, quem está agarrado perde 1d6 PV (metabolismo) e o chupacabra ganha o mesmo em PV temporários.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": []
+    },
+    {
+     "name": "Lefeu",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Imunidades de lefeu; não pode ser flanqueado. Insanidade da Tormenta CD 14.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      }
+     },
+     "effects": []
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 4
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 1
+     },
+     "int": {
+      "base": -4
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -4
+     }
+    },
+    "attributes": {
+     "nd": "2",
+     "pv": {
+      "value": 56,
+      "max": 56
+     },
+     "defesa": {
+      "base": 19
+     },
+     "movement": {
+      "walk": {
+       "base": 12
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidades de lefeu"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 1
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 5
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 2
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 6
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 1
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 1
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     }
+    }
+   }
   }
  ],
  "itens": [

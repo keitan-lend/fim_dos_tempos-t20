@@ -1,0 +1,2436 @@
+{
+ "_id": "dBIqDWQFNeIZftZ6",
+ "_key": "!adventures!dBIqDWQFNeIZftZ6",
+ "name": "Personagens e vilões das Colinas",
+ "img": "modules/fim_dos_tempos-t20/assets/capas/pj.webp",
+ "folder": "lTNgddx7fQ79Q1Wt",
+ "caption": "Fim dos Tempos, Arco 1, 00 - Introdução - Personagens e vilões das Colinas.",
+ "description": "<p>Os moradores e figuras das Colinas Centrais como fichas só com retrato, prontas para virar tokens, as fichas de Syvarian e Torgo e as ilustrações da introdução como handouts.</p>",
+ "folders": [
+  {
+   "_id": "XumiQh3lwHrzWEQ8",
+   "name": "Fim dos Tempos",
+   "type": "Actor",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "lTJyGTCU1CmiHrDA",
+   "name": "00 - Personagens e Vilões",
+   "type": "Actor",
+   "folder": "XumiQh3lwHrzWEQ8",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "I9ZF2zVIGLWwUz5C",
+   "name": "Personagens",
+   "type": "Actor",
+   "folder": "lTJyGTCU1CmiHrDA",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "MyLIO354n8tMcB65",
+   "name": "Criaturas",
+   "type": "Actor",
+   "folder": "lTJyGTCU1CmiHrDA",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "P67iW1WCTt2FQV4r",
+   "name": "Fim dos Tempos",
+   "type": "JournalEntry",
+   "folder": null,
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "xSvFZFSisYCaxnPV",
+   "name": "00 - Personagens e Vilões",
+   "type": "JournalEntry",
+   "folder": "P67iW1WCTt2FQV4r",
+   "sorting": "a",
+   "color": "#6b0606"
+  },
+  {
+   "_id": "C34dVOPjhR103IdJ",
+   "name": "Handouts",
+   "type": "JournalEntry",
+   "folder": "xSvFZFSisYCaxnPV",
+   "sorting": "a",
+   "color": "#6b0606"
+  }
+ ],
+ "actors": [
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Belinda Arting",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc00.webp",
+   "prototypeToken": {
+    "name": "Belinda Arting",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc00.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "kaCp9MDDkT8Ab6PK",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Sargento Morgan de Molok",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc01.webp",
+   "prototypeToken": {
+    "name": "Sargento Morgan de Molok",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc01.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "mOLXQupWnQkRAzyS",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Dr. Arthemus Vesper",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc02.webp",
+   "prototypeToken": {
+    "name": "Dr. Arthemus Vesper",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc02.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "ubShB2Nj0igyLSPC",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Tolbert",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc03.webp",
+   "prototypeToken": {
+    "name": "Tolbert",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc03.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "zhzZyka9R1rHysHc",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Abner",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc04.webp",
+   "prototypeToken": {
+    "name": "Abner",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc04.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "sNmsDfVGX6W5yOx0",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Quimby Ulysses Arronax",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc05.webp",
+   "prototypeToken": {
+    "name": "Quimby Ulysses Arronax",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc05.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "KfF99PqM5MBOl82R",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Arlo “Olho de Leite”",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc06.webp",
+   "prototypeToken": {
+    "name": "Arlo “Olho de Leite”",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc06.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "bvCwgzn854BHdrpI",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Mungo Joe",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc07.webp",
+   "prototypeToken": {
+    "name": "Mungo Joe",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc07.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "0y0rbZ0PHiR6EPqu",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Jonid, o Homem-Bode",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc08.webp",
+   "prototypeToken": {
+    "name": "Jonid, o Homem-Bode",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc08.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "aIbzlrxnjV7iktgZ",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Ebenezer",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc09.webp",
+   "prototypeToken": {
+    "name": "Ebenezer",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc09.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "3RxRSy6Wk76rP2l9",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Diabo das Colinas",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc10.webp",
+   "prototypeToken": {
+    "name": "Diabo das Colinas",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc10.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "BJRAA6eg01nswlHr",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Nada Mais que a Verdade Reston",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc11.webp",
+   "prototypeToken": {
+    "name": "Nada Mais que a Verdade Reston",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc11.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "bjtKDaiRkpRntzbZ",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Ladrão de Rabos",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc12.webp",
+   "prototypeToken": {
+    "name": "Ladrão de Rabos",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc12.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "VLP2LxAOE1LBAZa3",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Elmer",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc13.webp",
+   "prototypeToken": {
+    "name": "Elmer",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc13.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "se9nswTEeVQ3qWke",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Fortunata",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc14.webp",
+   "prototypeToken": {
+    "name": "Fortunata",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc14.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "2aYC5zZ6Ur4AcMDE",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Ayla",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc15.webp",
+   "prototypeToken": {
+    "name": "Ayla",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc15.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "fImkbi1U3Y82h8gi",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Ignis",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc16.webp",
+   "prototypeToken": {
+    "name": "Ignis",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc16.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "XJ20bN66gWDmebJQ",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Kiki",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc17.webp",
+   "prototypeToken": {
+    "name": "Kiki",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc17.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "kWCrLiG2zxO9VcVp",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Arius Gorgonius Dubitatius",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc18.webp",
+   "prototypeToken": {
+    "name": "Arius Gorgonius Dubitatius",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc18.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "49Ju4FbPTr0rD9zY",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Rexthor",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc19.webp",
+   "prototypeToken": {
+    "name": "Rexthor",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc19.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "uvGFQrnuxXbp5ZG4",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Timm",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc20.webp",
+   "prototypeToken": {
+    "name": "Timm",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc20.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "k39wOxHuWgRT5e4u",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Chèvre",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc21.webp",
+   "prototypeToken": {
+    "name": "Chèvre",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/npc21.webp"
+    }
+   },
+   "items": [],
+   "system": {},
+   "_id": "d9Hah1WETCuRqd8k",
+   "folder": "I9ZF2zVIGLWwUz5C"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Syvarian",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp",
+   "prototypeToken": {
+    "name": "Syvarian",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Serra giratória",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 19,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "2d6+9",
+          "corte",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "9xQhgeyqck9onTvj",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Lançador de arpão",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 3,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d12+4",
+          "perfuracao",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "qazyqXyaRYaTcMQA",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Serra Giratória",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Role dois dados de ataque e use o melhor. Superando a Defesa por 10 ou mais, +2d6 de dano.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Serra: +2d6",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "2d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "EbVKoICR7ZkoKh7N"
+      }
+     ],
+     "_id": "0Zc3J0Q6jBi5gKEi",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Lançador de Arpões",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Empurra 4,5 m (Fortitude CD 20 evita). Contra um obstáculo, o alvo fica preso e imóvel; solta-se com ação padrão e Força CD 15. Recarregar é movimento.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "1Z9LwrQkZf7M4VLH",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Granada Sônica",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Padrão, 3 granadas. Alcance médio, raio de 3 m, 4d6 de impacto e atordoado 1 rodada (Reflexos CD 20: metade, sem atordoar).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "ASFKjSQG2fs7hiLg",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Engenhosidade",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Uma vez por rodada, soma a Inteligência em um teste de perícia que não seja ataque.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "D2UODv9KBhzTDOmJ",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Evasão Blindada",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Passando em Reflexos que reduziria o dano à metade, não sofre dano. Não funciona se estiver imóvel.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "8WIASSN5jmA6JE9V",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Ossos Frágeis",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Sofre 1 de dano adicional por dado de dano de impacto.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "eOcRdA7RhuNXRa01",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Forma Final",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Reação ao chegar a 60 PV ou menos: use a ficha Syvarian (Forma Final).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "2zVopMqQb5srcwvK",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 1
+     },
+     "des": {
+      "base": 4
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": 5
+     },
+     "sab": {
+      "base": 2
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 180,
+      "max": 180
+     },
+     "defesa": {
+      "base": 25
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "hum",
+     "resistencias": "imunidade a atordoamento e a efeitos que dependam de respiração, RD 5"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "pilo": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 12
+     }
+    }
+   },
+   "_id": "40wF9YyH6aGWJlTJ",
+   "folder": "MyLIO354n8tMcB65"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Syvarian (Forma Final)",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp",
+   "prototypeToken": {
+    "name": "Syvarian (Forma Final)",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Pancada (3 ataques, alcance 3 m)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+9",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "9SWkeI73iMGZuOt7",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Transformação Enlouquecedora",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Quem testemunhar a transformação fica alquebrado até o fim da cena (Vontade CD 20 evita).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "nZAH8AH3UnBljBus",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Engenhosidade",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Livre. Uma vez por rodada, soma a Inteligência em um teste de perícia que não seja ataque.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "0Kej87AiJlARqVRQ",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Evasão Blindada",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Passando em Reflexos que reduziria o dano à metade, não sofre dano. Não funciona se estiver imóvel.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "SDPpl0TXTIpogWQf",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Ossos Frágeis",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Sofre 1 de dano adicional por dado de dano de impacto.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "lMhH9YxQaVCBLTw1",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 1
+     },
+     "des": {
+      "base": 4
+     },
+     "con": {
+      "base": 3
+     },
+     "int": {
+      "base": 5
+     },
+     "sab": {
+      "base": 2
+     },
+     "car": {
+      "base": 1
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 60,
+      "max": 60
+     },
+     "defesa": {
+      "base": 25
+     },
+     "movement": {
+      "walk": {
+       "base": 6
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "mon",
+     "resistencias": "imunidade a atordoamento e a efeitos que dependam de respiração, RD 5"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 5
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 5
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 0
+     },
+     "furt": {
+      "atributo": "des",
+      "treinado": false,
+      "outros": 1
+     },
+     "pilo": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 12
+     }
+    }
+   },
+   "_id": "s7LayVrYbgfsCU6B",
+   "folder": "MyLIO354n8tMcB65"
+  },
+  {
+   "effects": [],
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "name": "Torgo",
+   "type": "npc",
+   "img": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe54.webp",
+   "prototypeToken": {
+    "name": "Torgo",
+    "texture": {
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe54.webp"
+    }
+   },
+   "items": [
+    {
+     "name": "Pancada (2 ataques)",
+     "type": "arma",
+     "system": {
+      "equipado": 1,
+      "criticoM": 20,
+      "criticoX": 2,
+      "description": {
+       "value": "<p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "rolls": [
+       {
+        "name": "Ataque",
+        "key": "ataque0",
+        "type": "ataque",
+        "parts": [
+         [
+          "1d20",
+          "",
+          ""
+         ],
+         [
+          "luta",
+          "",
+          ""
+         ],
+         [
+          "0",
+          "",
+          ""
+         ]
+        ]
+       },
+       {
+        "name": "Dano",
+        "key": "dano1",
+        "type": "dano",
+        "parts": [
+         [
+          "1d8+6",
+          "impacto",
+          "weapon"
+         ],
+         [
+          "1d6",
+          "eletricidade",
+          ""
+         ],
+         [
+          "",
+          "",
+          ""
+         ]
+        ]
+       }
+      ]
+     },
+     "_id": "1eF3zhVzA3SUgAoa",
+     "img": "icons/svg/item-bag.svg",
+     "effects": []
+    },
+    {
+     "name": "Elemental Elétrico",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Dano mágico de eletricidade o cura em metade do valor e, até o fim do próximo turno, pancadas e Olhar Elétrico causam +1d6.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Carregado: +1d6 de eletricidade",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "dano",
+          "value": "1d6",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "vhxPhLCk1FpISIyx"
+      }
+     ],
+     "_id": "xdDVSMit0jiu9RiC",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Fúria",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Movimento, uma vez por cena. +2 em ataque e dano corpo a corpo; sem ações de concentração. Termina numa rodada sem atacar nem ser alvo.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [
+      {
+       "name": "Fúria de Torgo (+2)",
+       "img": "icons/svg/aura.svg",
+       "type": "base",
+       "transfer": false,
+       "disabled": true,
+       "system": {
+        "changes": [
+         {
+          "key": "ataque",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         },
+         {
+          "key": "dano",
+          "value": "2",
+          "type": "add",
+          "phase": "initial"
+         }
+        ],
+        "onuse": true,
+        "abilityUse": {
+         "description": "",
+         "automatic": false,
+         "aumenta": false,
+         "custo": 0,
+         "names": [],
+         "types": [
+          "attack"
+         ]
+        }
+       },
+       "_id": "QDm6zUIVnS6E5myJ"
+      }
+     ],
+     "_id": "zVfdD1aY5gvTSVpG",
+     "img": "icons/svg/item-bag.svg"
+    },
+    {
+     "name": "Olhar Elétrico",
+     "type": "poder",
+     "system": {
+      "tipo": "geral",
+      "description": {
+       "value": "<p>Movimento. Linha em alcance curto, 4d6 de eletricidade (Reflexos CD 20: metade). Recarrega ao acertar pancada em criatura viva.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      }
+     },
+     "effects": [],
+     "_id": "N2JzJ0v8MdEEDeV5",
+     "img": "icons/svg/item-bag.svg"
+    }
+   ],
+   "system": {
+    "atributos": {
+     "for": {
+      "base": 6
+     },
+     "des": {
+      "base": 3
+     },
+     "con": {
+      "base": 5
+     },
+     "int": {
+      "base": 0
+     },
+     "sab": {
+      "base": 1
+     },
+     "car": {
+      "base": -2
+     }
+    },
+    "attributes": {
+     "nd": "5",
+     "pv": {
+      "value": 170,
+      "max": 170
+     },
+     "defesa": {
+      "base": 24
+     },
+     "movement": {
+      "walk": {
+       "base": 9
+      }
+     }
+    },
+    "detalhes": {
+     "tipo": "con",
+     "resistencias": "imunidade a cansaço, metabolismo e veneno, RD 5"
+    },
+    "tracos": {
+     "tamanho": "med"
+    },
+    "pericias": {
+     "inic": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 0
+     },
+     "perc": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 0
+     },
+     "fort": {
+      "atributo": "con",
+      "treinado": true,
+      "outros": 4
+     },
+     "refl": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 3
+     },
+     "vont": {
+      "atributo": "sab",
+      "treinado": true,
+      "outros": 3
+     },
+     "acro": {
+      "atributo": "des",
+      "treinado": true,
+      "outros": 2
+     },
+     "atle": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 5
+     },
+     "luta": {
+      "atributo": "for",
+      "treinado": true,
+      "outros": 6
+     }
+    }
+   },
+   "_id": "aTlzQmPqxNNmgOw4",
+   "folder": "MyLIO354n8tMcB65"
+  }
+ ],
+ "items": [],
+ "journal": [
+  {
+   "_id": "o3vC3CzUGDkbHli3",
+   "name": "Introdução, p. 4",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i00.webp",
+     "_id": "vYDWwkxFK5ZT0ILA",
+     "name": "Introdução, p. 4"
+    }
+   ]
+  },
+  {
+   "_id": "LQke8tfQhsYt3qwS",
+   "name": "Introdução, p. 6",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i01.webp",
+     "_id": "7Vp8VixHVOQogPju",
+     "name": "Introdução, p. 6"
+    }
+   ]
+  },
+  {
+   "_id": "uwMyEbiLl84gZn8O",
+   "name": "Introdução, p. 11",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i02.webp",
+     "_id": "n7eWHyMdDku5Qcvn",
+     "name": "Introdução, p. 11"
+    }
+   ]
+  },
+  {
+   "_id": "LRP86Eqebfuc6jGA",
+   "name": "Dr. Arthemus Vesper",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i04.webp",
+     "_id": "uyZUa5wA2DS3cm5D",
+     "name": "Dr. Arthemus Vesper"
+    }
+   ]
+  },
+  {
+   "_id": "DW5J0nUq5I4pLTVP",
+   "name": "Syvarian",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i05.webp",
+     "_id": "WdKDPqtnI4GrAWDJ",
+     "name": "Syvarian"
+    }
+   ]
+  },
+  {
+   "_id": "bed6c0FqHaRCjljQ",
+   "name": "Introdução, p. 17",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i06.webp",
+     "_id": "lK8cPYjbWYdlpd3J",
+     "name": "Introdução, p. 17"
+    }
+   ]
+  },
+  {
+   "_id": "0wrzNoFDBT3MtEyN",
+   "name": "Introdução, p. 20",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i08.webp",
+     "_id": "Ia4a24bQWW4ydXWr",
+     "name": "Introdução, p. 20"
+    }
+   ]
+  },
+  {
+   "_id": "mzEk7TTjX0029ZAg",
+   "name": "Belinda Arting",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i09.webp",
+     "_id": "eiy58bCZgrzLa7mz",
+     "name": "Belinda Arting"
+    }
+   ]
+  },
+  {
+   "_id": "hszJQW4enOTPWOAE",
+   "name": "Sargento Morgan de Molok",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i10.webp",
+     "_id": "aVIHErWbN3QRwUjE",
+     "name": "Sargento Morgan de Molok"
+    }
+   ]
+  },
+  {
+   "_id": "TPOvRn2SCPLv5dXi",
+   "name": "O pessoal do Forte",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i11.webp",
+     "_id": "waxO5UEu5mYLTlyJ",
+     "name": "O pessoal do Forte"
+    }
+   ]
+  },
+  {
+   "_id": "n5c4cJR5KDvWgFwa",
+   "name": "Dahllan Daninhas",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i12.webp",
+     "_id": "OOfwVzNRowR3G5a7",
+     "name": "Dahllan Daninhas"
+    }
+   ]
+  },
+  {
+   "_id": "exN3d5qeJUSNQa2e",
+   "name": "A propriedade dos LeBlanc",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i13.webp",
+     "_id": "9PRQNJ8iR4K33EQ4",
+     "name": "A propriedade dos LeBlanc"
+    }
+   ]
+  },
+  {
+   "_id": "r7g4HWAr5LtRSnZK",
+   "name": "Introdução, p. 29",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i14.webp",
+     "_id": "XoTiln2a5BYpsBl4",
+     "name": "Introdução, p. 29"
+    }
+   ]
+  },
+  {
+   "_id": "JGJfEz867BZCjrQr",
+   "name": "Rexthor e seus punhos",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i15.webp",
+     "_id": "LO9m8jebmuNpLRyS",
+     "name": "Rexthor e seus punhos"
+    }
+   ]
+  },
+  {
+   "_id": "UKXQV0Ek1wkeVLlA",
+   "name": "A família Gallobalt",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i16.webp",
+     "_id": "IGDuo6QL45TaB9PB",
+     "name": "A família Gallobalt"
+    }
+   ]
+  },
+  {
+   "_id": "xtQZgOhanheyNjh0",
+   "name": "Introdução, p. 32",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i17.webp",
+     "_id": "DLI7fEG9rrVODbrd",
+     "name": "Introdução, p. 32"
+    }
+   ]
+  },
+  {
+   "_id": "hJXX8B50HWT6ghuu",
+   "name": "Tolbert",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i18.webp",
+     "_id": "v9SYTu7mAnztbvZj",
+     "name": "Tolbert"
+    }
+   ]
+  },
+  {
+   "_id": "wrdWZqmRopETW00l",
+   "name": "Abner",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i19.webp",
+     "_id": "lGMjGKiLOh2ddFXL",
+     "name": "Abner"
+    }
+   ]
+  },
+  {
+   "_id": "tn93JuBf1D7nFWja",
+   "name": "Quimby Ulysses Arronax",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i20.webp",
+     "_id": "BPIGLTPh6n7kaXCZ",
+     "name": "Quimby Ulysses Arronax"
+    }
+   ]
+  },
+  {
+   "_id": "PRo1uY3Bz5GQUdvP",
+   "name": "Gormaggor",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i21.webp",
+     "_id": "E8bGE4bfcdXEZsub",
+     "name": "Gormaggor"
+    }
+   ]
+  },
+  {
+   "_id": "EgUDoyu6oMCYknVh",
+   "name": "A cabana de Raguria",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i22.webp",
+     "_id": "GNhqxISP9luPZjLr",
+     "name": "A cabana de Raguria"
+    }
+   ]
+  },
+  {
+   "_id": "ghdrXsdw3bsYjbVL",
+   "name": "Arlo “Olho de Leite”",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i23.webp",
+     "_id": "VjvOvUv6HOmZQEFv",
+     "name": "Arlo “Olho de Leite”"
+    }
+   ]
+  },
+  {
+   "_id": "pK1BOMv7Gc5B0LGS",
+   "name": "Mungo Joe",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i24.webp",
+     "_id": "LYp71ZXN1z48442u",
+     "name": "Mungo Joe"
+    }
+   ]
+  },
+  {
+   "_id": "wXrPZ1OQHt28vqIr",
+   "name": "Puristas Caipiras",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i25.webp",
+     "_id": "Hw6MtnNiFo6QxKay",
+     "name": "Puristas Caipiras"
+    }
+   ]
+  },
+  {
+   "_id": "bP0m4ZVp7QnjXJGW",
+   "name": "Jonid, o Homem-Bode",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i26.webp",
+     "_id": "w6oXrznBJCdzjOeu",
+     "name": "Jonid, o Homem-Bode"
+    }
+   ]
+  },
+  {
+   "_id": "LOCHfS5GNTB2qbmX",
+   "name": "A cidade fantasma de Duas Pedras",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i27.webp",
+     "_id": "3FN3xiu0wNPY1fOZ",
+     "name": "A cidade fantasma de Duas Pedras"
+    }
+   ]
+  },
+  {
+   "_id": "tDBtVTfp2FqB4gAz",
+   "name": "Ebenezer",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i28.webp",
+     "_id": "CdlE2HSw84VDfCnS",
+     "name": "Ebenezer"
+    }
+   ]
+  },
+  {
+   "_id": "CQ2hnSeGGkAOw1K1",
+   "name": "O Museu de Coisas Quase Vivas",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i29.webp",
+     "_id": "uPnHGpQqsHXAiJsb",
+     "name": "O Museu de Coisas Quase Vivas"
+    }
+   ]
+  },
+  {
+   "_id": "mXi3Xu8exXCUvsVD",
+   "name": "Introdução, p. 39",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i30.webp",
+     "_id": "PbxW429dqZLAkMRn",
+     "name": "Introdução, p. 39"
+    }
+   ]
+  },
+  {
+   "_id": "1K11OOQZSa5216Od",
+   "name": "Diabo das Colinas",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i31.webp",
+     "_id": "Fckdj29nK8blb9v2",
+     "name": "Diabo das Colinas"
+    }
+   ]
+  },
+  {
+   "_id": "yd106NKRWfinxMAY",
+   "name": "Shanamarie, Shaylyne e Shadolenn",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i32.webp",
+     "_id": "OW836AgJjE5GnVb6",
+     "name": "Shanamarie, Shaylyne e Shadolenn"
+    }
+   ]
+  },
+  {
+   "_id": "8Ntt0nsc48kSdcuq",
+   "name": "A casa de Cletus Rigby",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i33.webp",
+     "_id": "GgH5kkKGpiniJkui",
+     "name": "A casa de Cletus Rigby"
+    }
+   ]
+  },
+  {
+   "_id": "9hhlcQG0zVHdan9u",
+   "name": "Nada Mais que a Verdade Reston",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i34.webp",
+     "_id": "z7M56ypar65B30aB",
+     "name": "Nada Mais que a Verdade Reston"
+    }
+   ]
+  },
+  {
+   "_id": "TJs3doBsvYx7o1ry",
+   "name": "Introdução, p. 42",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i35.webp",
+     "_id": "477IBtjlGqdG11dU",
+     "name": "Introdução, p. 42"
+    }
+   ]
+  },
+  {
+   "_id": "qVk8VJ3hEtJWxEVF",
+   "name": "Ladrão de Rabos",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i36.webp",
+     "_id": "KRYGuvjCYnAPkEEN",
+     "name": "Ladrão de Rabos"
+    }
+   ]
+  },
+  {
+   "_id": "dhFajBmmFy0fxFRE",
+   "name": "Elmer",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i37.webp",
+     "_id": "xsrW5ROU2sE53NZw",
+     "name": "Elmer"
+    }
+   ]
+  },
+  {
+   "_id": "QS5k2RnaxvEbaqyc",
+   "name": "Introdução, p. 44",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i38.webp",
+     "_id": "JqTM7htVwSmq8GUf",
+     "name": "Introdução, p. 44"
+    }
+   ]
+  },
+  {
+   "_id": "r073TyNye3ynDtEW",
+   "name": "Fortunata",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i39.webp",
+     "_id": "DTySdN3dvHVuYptK",
+     "name": "Fortunata"
+    }
+   ]
+  },
+  {
+   "_id": "Cug39FSTU9on2qVs",
+   "name": "Introdução, p. 45",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i40.webp",
+     "_id": "ITCbUZFseszLbt4p",
+     "name": "Introdução, p. 45"
+    }
+   ]
+  },
+  {
+   "_id": "9SBKIUdJzIFQywjV",
+   "name": "O Cemitério Errante",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i41.webp",
+     "_id": "iioJSg0TySKFjg3G",
+     "name": "O Cemitério Errante"
+    }
+   ]
+  },
+  {
+   "_id": "XORcq1YyQfFFJomn",
+   "name": "Ayla",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i42.webp",
+     "_id": "jYaC3UMZfP3P5qui",
+     "name": "Ayla"
+    }
+   ]
+  },
+  {
+   "_id": "Q9wqaPeD50nTGRBf",
+   "name": "Kiki",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i43.webp",
+     "_id": "950URJ4ukcN2vTOI",
+     "name": "Kiki"
+    }
+   ]
+  },
+  {
+   "_id": "iAYeEvZZOoly6tqo",
+   "name": "Ignis",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i44.webp",
+     "_id": "BlFMbaw3qqUIhPhb",
+     "name": "Ignis"
+    }
+   ]
+  },
+  {
+   "_id": "3t9PEhJQ6mzyk5wE",
+   "name": "Arius Gorgonius Dubitatius",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i45.webp",
+     "_id": "N9H8H2QB2jgEG5rA",
+     "name": "Arius Gorgonius Dubitatius"
+    }
+   ]
+  },
+  {
+   "_id": "0Pqk5MJSyZhRj7M6",
+   "name": "Rexthor",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i46.webp",
+     "_id": "1xYl9UyZnue6Yf21",
+     "name": "Rexthor"
+    }
+   ]
+  },
+  {
+   "_id": "PAqKQFh7EW92NAiD",
+   "name": "Timm",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i47.webp",
+     "_id": "rsusgBAtdsnvf3JL",
+     "name": "Timm"
+    }
+   ]
+  },
+  {
+   "_id": "eMpBgEJcK5irb991",
+   "name": "Chèvre",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i48.webp",
+     "_id": "1JDTesOwo6xcRdh9",
+     "name": "Chèvre"
+    }
+   ]
+  },
+  {
+   "_id": "8X5YLciB3Wk7zxZv",
+   "name": "Introdução, p. 50",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i49.webp",
+     "_id": "xCx6XeOqCmXCOAQB",
+     "name": "Introdução, p. 50"
+    }
+   ]
+  },
+  {
+   "_id": "6RDv7V6Idm7PhX31",
+   "name": "Tilliann",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i50.webp",
+     "_id": "8g4526nsjs3VgVtk",
+     "name": "Tilliann"
+    }
+   ]
+  },
+  {
+   "_id": "hTYvhsF2Fet7ODDF",
+   "name": "Introdução, p. 54",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i51.webp",
+     "_id": "kAssN08ycT6ztokk",
+     "name": "Introdução, p. 54"
+    }
+   ]
+  },
+  {
+   "_id": "IIzOM554oNdlFV2c",
+   "name": "Introdução, p. 55",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i52.webp",
+     "_id": "1GP2blvjF0QNegqx",
+     "name": "Introdução, p. 55"
+    }
+   ]
+  },
+  {
+   "_id": "j2vcOi7gVZFxmH1c",
+   "name": "Syvarian armado",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i53.webp",
+     "_id": "frtmdCQdP5WwDcjo",
+     "name": "Syvarian armado"
+    }
+   ]
+  },
+  {
+   "_id": "QXzUX23CQxdwLj72",
+   "name": "Torgo",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i54.webp",
+     "_id": "JyEiVzQaVBfq3mQ5",
+     "name": "Torgo"
+    }
+   ]
+  },
+  {
+   "_id": "DWb2zxHdeN0zU9a1",
+   "name": "Introdução, p. 60",
+   "folder": "C34dVOPjhR103IdJ",
+   "flags": {},
+   "_stats": {
+    "systemId": "tormenta20",
+    "systemVersion": "1.6.7",
+    "coreVersion": "14.370"
+   },
+   "pages": [
+    {
+     "type": "image",
+     "src": "modules/fim_dos_tempos-t20/assets/personagens/handouts/i55.webp",
+     "_id": "QY7k3jaOQoMo4htM",
+     "name": "Introdução, p. 60"
+    }
+   ]
+  }
+ ],
+ "macros": [],
+ "scenes": [],
+ "tables": [],
+ "combats": [],
+ "playlists": [],
+ "cards": [],
+ "sort": 1000,
+ "flags": {},
+ "_stats": {
+  "systemId": "tormenta20",
+  "systemVersion": "1.6.7",
+  "coreVersion": "14.370"
+ }
+}

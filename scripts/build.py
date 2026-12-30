@@ -44,7 +44,8 @@ def efeitos_de(nome):
     if "metal arco-íris" in nome.lower() and not nome.startswith("Metal"): return material()
     return []
 GATAL={i["name"] for i in json.load(open("data/gatal.json",encoding="utf-8"))["itens"]}
-SUB={"Actor":lambda n:"Fichas da base" if n=="Base do Grupo" else "Criaturas",
+NPCS={a["name"] for a in json.load(open("data/personagens.json",encoding="utf-8"))["atores"] if not a["items"]}
+SUB={"Actor":lambda n:"Fichas da base" if n=="Base do Grupo" else "Personagens" if n in NPCS else "Criaturas",
      "Item":lambda n:"Presentes de Gatal" if n in GATAL else "Parceiros" if "Parceiro" in n else "Armas" if "metal" in n else "Consumíveis" if n.startswith(("Poção","Essência")) else "Poderes de grupo",
      "JournalEntry":lambda n:"Regras" if n.startswith("Regras") else "Handouts","Macro":lambda n:"Macros do grupo","Scene":lambda n:"Mapas"}
 MACRO='''const herois = game.actors.filter(a => a.type === "character" && a.hasPlayerOwner);
@@ -64,9 +65,10 @@ def pasta_pack(pack,nome,tipo):
     return FEITAS[pack,nome]
 LISTA=[
  ("introducao","00 - Introdução","As Colinas Centrais de Zakharov","O ponto de partida da campanha. Traz o mapa regional das Colinas Centrais, usado para acompanhar as viagens do grupo, e o mapa do Forte Cabeça-de-Martelo, com grade, para os encontros dentro e em volta das muralhas. A grade do forte é uma estimativa: ajuste na configuração da cena se for preciso."),
+ ("personagens","00 - Introdução","Personagens e vilões das Colinas","Os moradores e figuras das Colinas Centrais como fichas só com retrato, prontas para virar tokens, as fichas de Syvarian e Torgo e as ilustrações da introdução como handouts."),
  ("regras-de-grupo","00 - Introdução","Regras para Grupos","Três benefícios para o grupo de personagens: um nome, um líder e uma base. Inclui os poderes, um diário com o resumo, a ficha da Base do Grupo e a macro que calcula a reserva de PM. Use antes da primeira aventura."),
  ("aventura-01","Aventura 01","Tragam-me a cabeça de Bartram Zonnar","A primeira aventura do arco, que apresenta as Colinas Centrais e seus perigos. Traz as fichas das ameaças, dois parceiros que podem acompanhar o grupo, armas de um novo material especial e handouts. A narrativa e a condução das cenas estão no livro."),
- ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz cinco fichas, três parceiros e handouts. A narrativa e a condução das cenas estão no livro."),
+ ("aventura-02","Aventura 02","Eu fui um lefou adolescente","A segunda aventura do arco, ambientada em torno de um circo itinerante. Traz seis fichas, três parceiros e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-03","Aventura 03","Cultistas puristas devem morrer","A terceira aventura do arco, com um confronto contra os puristas. Traz as fichas dos moradores, dos soldados e de sua líder, com magias e efeitos, e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-04","Aventura 04","O terror que veio do céu","A quarta aventura do arco leva o grupo aos ares. Traz o mapa da nave Harpia em escala, as fichas do bandoleiro e do cão do inferno e handouts. A narrativa e a condução das cenas estão no livro."),
  ("aventura-045","Aventura 04.5","Plano das Colinas Centrais","Um interlúdio entre a quarta e a quinta aventura. Não tem fichas nem itens próprios: traz os handouts ilustrados do capítulo. A narrativa e a condução das cenas estão no livro."),
