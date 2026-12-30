@@ -104,7 +104,9 @@
     "name": "Irmão da Companhia",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -269,7 +271,31 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Completa. Área de 3 m de raio em alcance curto, 6d6 de impacto (Reflexos CD 16: metade). Só um em cada quatro irmãos tem uma.</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
-      }
+      },
+      "ativacao": {
+       "execucao": "full",
+       "custo": 0
+      },
+      "alcance": "short",
+      "area": "raio 3m",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "6d6",
+          "impacto",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "FAGveK7pjsTNbVkf",
@@ -310,7 +336,8 @@
       "walk": {
        "base": 9
       }
-     }
+     },
+     "cd": 16
     },
     "detalhes": {
      "tipo": "hum",
@@ -380,7 +407,9 @@
     "name": "Bando Desesperado",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 2,
+    "height": 2
    },
    "items": [
     {
@@ -558,7 +587,31 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Completa, uma vez por cena. Área de 4,5 m de raio, 12d6 de impacto (Reflexos CD 18: metade).</p><p><em>Fim dos Tempos, Aventura 5.</em></p>"
-      }
+      },
+      "ativacao": {
+       "execucao": "full",
+       "custo": 0
+      },
+      "alcance": "short",
+      "area": "raio 4,5m",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "12d6",
+          "impacto",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "RB1uY5WZFJDAzUBl",
@@ -612,7 +665,8 @@
       "walk": {
        "base": 9
       }
-     }
+     },
+     "cd": 18
     },
     "detalhes": {
      "tipo": "hum",
@@ -650,7 +704,7 @@
      "furt": {
       "atributo": "des",
       "treinado": false,
-      "outros": 0
+      "outros": 2
      },
      "inti": {
       "atributo": "car",

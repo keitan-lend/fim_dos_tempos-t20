@@ -96,7 +96,9 @@
     "name": "Bandoleiro",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -296,7 +298,13 @@
      "resistencias": "imunidade a ofuscado"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "ofuscado"
+      ]
+     },
+     "resistencias": {}
     },
     "pericias": {
      "inic": {
@@ -354,7 +362,9 @@
     "name": "Cão do Inferno",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 2,
+    "height": 2
    },
    "items": [
     {
@@ -424,8 +434,32 @@
      "system": {
       "tipo": "geral",
       "description": {
-       "value": "<p>Padrão. Cone de 6 m, 4d6+4 de fogo (Reflexos CD 17 reduz à metade). Recarga: movimento.</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
-      }
+       "value": "<p>Padrão. Cone de 6 m, 4d6+4 de fogo (Reflexos CD 17 reduz à metade). Recarga (movimento).</p><p><em>Fim dos Tempos, Aventura 4.</em></p>"
+      },
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0
+      },
+      "alcance": "none",
+      "area": "cone 6m",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "4d6+4",
+          "fogo",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "wCvRDC8kOBOgUM54",
@@ -472,7 +506,8 @@
        "faro",
        "escuro"
       ]
-     }
+     },
+     "cd": 17
     },
     "detalhes": {
      "tipo": "esp",
@@ -481,12 +516,21 @@
     "tracos": {
      "tamanho": "gra",
      "resistencias": {
+      "dano": {
+       "base": 10,
+       "excecao": "magico"
+      },
       "fogo": {
        "imunidade": true
       },
       "frio": {
        "vulnerabilidade": true
       }
+     },
+     "ic": {
+      "value": [
+       "ofuscado"
+      ]
      }
     },
     "pericias": {

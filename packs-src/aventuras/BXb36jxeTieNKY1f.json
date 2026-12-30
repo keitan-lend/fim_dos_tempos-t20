@@ -96,7 +96,9 @@
     "name": "X'illirienn",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -167,6 +169,10 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Quem sofre o dano de fogo fica em chamas (Reflexos CD 18 evita).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "resistencia": {
+       "txt": "Reflexos evita",
+       "bonus": 0
       }
      },
      "effects": [],
@@ -226,7 +232,8 @@
       "value": [
        "escuro"
       ]
-     }
+     },
+     "cd": 18
     },
     "detalhes": {
      "tipo": "esp",
@@ -235,12 +242,23 @@
     "tracos": {
      "tamanho": "med",
      "resistencias": {
+      "dano": {
+       "base": 5,
+       "excecao": "frio"
+      },
       "fogo": {
        "imunidade": true
       },
       "frio": {
        "vulnerabilidade": true
       }
+     },
+     "ic": {
+      "value": [
+       "atordoado",
+       "metabolismo",
+       "movimento"
+      ]
      }
     },
     "pericias": {
@@ -299,7 +317,9 @@
     "name": "Bhuluk",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -530,7 +550,9 @@
     "name": "Gronko",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/aventura-02/tokens/gronko.webp"
-    }
+    },
+    "width": 2,
+    "height": 2
    },
    "items": [
     {
@@ -635,7 +657,31 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Padrão. Cone de 9 m, 4d4 de ácido e enjoado por 1 rodada (Reflexos CD 20: metade, sem enjoo). Recarga: usar Engolir.</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
-      }
+      },
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0
+      },
+      "alcance": "none",
+      "area": "cone 9m",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "4d4",
+          "acido",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "Ey7f4y2teAoMfLHf",
@@ -679,7 +725,8 @@
      },
      "sentidos": {
       "value": []
-     }
+     },
+     "cd": 20
     },
     "detalhes": {
      "tipo": "hum",
@@ -740,7 +787,9 @@
     "name": "Gaspar",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -819,6 +868,14 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Livre. Ao acertar, arremessa o alvo 1d4 x 1,5 m, que fica caído; contra obstáculo, 1d6 de impacto por 1,5 m (Fortitude CD 18 evita).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
+      },
+      "ativacao": {
+       "execucao": "free",
+       "custo": 0
+      },
+      "resistencia": {
+       "txt": "Fortitude evita",
+       "bonus": 0
       }
      },
      "effects": [],
@@ -876,7 +933,8 @@
      },
      "sentidos": {
       "value": []
-     }
+     },
+     "cd": 18
     },
     "detalhes": {
      "tipo": "mon",
@@ -942,7 +1000,9 @@
     "name": "Zardu",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/aventura-02/tokens/zardu.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -1008,7 +1068,30 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Padrão. Alcance curto, 4d6 de impacto (Reflexos CD 20: metade).</p><p><em>Fim dos Tempos, Aventura 2.</em></p>"
-      }
+      },
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0
+      },
+      "alcance": "short",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "4d6",
+          "impacto",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "Ik9TXClvxDxfzJjV",
@@ -1091,7 +1174,8 @@
      },
      "sentidos": {
       "value": []
-     }
+     },
+     "cd": 20
     },
     "detalhes": {
      "tipo": "hum",
@@ -1162,7 +1246,9 @@
     "name": "Chupacabra da Tormenta",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -1351,7 +1437,8 @@
       "walk": {
        "base": 12
       }
-     }
+     },
+     "cd": 14
     },
     "detalhes": {
      "tipo": "mon",

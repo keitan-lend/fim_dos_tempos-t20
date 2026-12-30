@@ -72,7 +72,9 @@
     "name": "Guarda de Dornbach",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -231,7 +233,9 @@
     "name": "Aldeão de Dornbach",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -451,7 +455,9 @@
     "name": "Zagar, Cobaia “purificada”",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -565,7 +571,13 @@
      "resistencias": "imunidade a efeitos de metamorfose"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "metamorfose"
+      ]
+     },
+     "resistencias": {}
     },
     "pericias": {
      "inic": {
@@ -618,7 +630,9 @@
     "name": "Soldado de Lorelei",
     "texture": {
      "src": "systems/tormenta20/icons/svg/orc-head.svg"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -927,7 +941,9 @@
     "name": "Lorelei Wulff",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/aventura-03/tokens/lorelei.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -1728,14 +1744,22 @@
      "pm": {
       "value": 24,
       "max": 24
-     }
+     },
+     "cd": 18,
+     "conjuracao": "sab"
     },
     "detalhes": {
      "tipo": "mon",
      "resistencias": "imunidade a medo, resistência a magia divina +5, resistência a Tormenta +10"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "medo"
+      ]
+     },
+     "resistencias": {}
     },
     "pericias": {
      "inic": {

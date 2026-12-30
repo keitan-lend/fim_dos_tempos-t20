@@ -104,7 +104,9 @@
     "name": "Orc Canibal",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/orc-canibal.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -264,7 +266,9 @@
     "name": "Orc Canibal (Khalmyr, líder)",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/orc-canibal.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -523,7 +527,9 @@
     "name": "Aharadak",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/aventura-01/tokens/aharadak.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -686,7 +692,14 @@
      "resistencias": "imunidade a cansaço e medo"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "cansaco",
+       "medo"
+      ]
+     },
+     "resistencias": {}
     },
     "pericias": {
      "inic": {

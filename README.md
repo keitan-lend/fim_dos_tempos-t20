@@ -7,7 +7,7 @@
 >
 > **Caso solicitado pela editora esse módulo será tirado do ar imediatamente!**
 
-Material de apoio para mestrar com o livro em mãos. **Não contém a narrativa nem os perigos complexos.** Requer Tormenta20 1.6.7.
+Material de apoio para mestrar com o livro em mãos. **Não contém a narrativa nem os perigos complexos.** Requer Tormenta20 1.6.7. Recomendado: [tormenta20-correcoes](https://github.com/keitan-lend/tormenta20-correcoes).
 
 ## Instalação
 Em **Add-on Modules > Install Module**, cole:
@@ -17,7 +17,7 @@ Em **Add-on Modules > Install Module**, cole:
 ## Uso
 Ative o módulo, abra o compêndio **Fim dos Tempos: Aventuras**, escolha a parte e escolha o conteúdo e clique em **Importar**. Os poderes, parceiros e itens também ficam no compêndio próprio.
 
-## Conteúdo (0.15.0)
+## Conteúdo (1.0.0)
 - **Introdução:** mapas das Colinas Centrais e do Forte Cabeça-de-Martelo.
 - **Personagens e vilões:** 22 retratos, Syvarian (duas formas), Torgo e os handouts da introdução.
 - **00 - Regras para Grupos:** poderes Nome, Líder e Base, diário, ficha Base do Grupo e a macro **Atualizar Base do Grupo** (restaura os PM para a média dos personagens).

@@ -1,8 +1,8 @@
 {
   "id": "fim_dos_tempos-t20",
   "title": "Fim dos Tempos (T20)",
-  "description": "Projeto de fã. Material de apoio; não inclui a narrativa.",
-  "version": "0.15.0",
+  "description": "Projeto de fã. Material de apoio para Fim dos Tempos (Arco 1) no Foundry v14; não inclui a narrativa nem substitui o livro.",
+  "version": "1.0.0",
   "authors": [
     {
       "name": "keitan-lend"
@@ -21,11 +21,19 @@
           "minimum": "1.6.7"
         }
       }
+    ],
+    "recommends": [
+      {
+        "id": "tormenta20-correcoes",
+        "type": "module",
+        "reason": "Correções de regras e efeitos do sistema.",
+        "manifest": "https://github.com/keitan-lend/tormenta20-correcoes/releases/latest/download/module.json"
+      }
     ]
   },
   "url": "https://github.com/keitan-lend/fim_dos_tempos-t20",
   "manifest": "https://github.com/keitan-lend/fim_dos_tempos-t20/releases/latest/download/module.json",
-  "download": "https://github.com/keitan-lend/fim_dos_tempos-t20/releases/download/v0.15.0/module.zip",
+  "download": "https://github.com/keitan-lend/fim_dos_tempos-t20/releases/download/v1.0.0/module.zip",
   "packs": [
     {
       "name": "aventuras",

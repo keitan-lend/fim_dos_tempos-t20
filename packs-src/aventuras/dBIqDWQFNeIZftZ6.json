@@ -564,7 +564,9 @@
     "name": "Syvarian",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -742,7 +744,31 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Padrão, 3 granadas. Alcance médio, raio de 3 m, 4d6 de impacto e atordoado 1 rodada (Reflexos CD 20: metade, sem atordoar).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
-      }
+      },
+      "ativacao": {
+       "execucao": "action",
+       "custo": 0
+      },
+      "alcance": "medium",
+      "area": "raio 3m",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "4d6",
+          "impacto",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "ASFKjSQG2fs7hiLg",
@@ -835,14 +861,26 @@
       "walk": {
        "base": 6
       }
-     }
+     },
+     "cd": 20
     },
     "detalhes": {
      "tipo": "hum",
      "resistencias": "imunidade a atordoamento e a efeitos que dependam de respiração, RD 5"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "atordoado"
+      ]
+     },
+     "resistencias": {
+      "dano": {
+       "base": 5,
+       "excecao": ""
+      }
+     }
     },
     "pericias": {
      "inic": {
@@ -910,7 +948,9 @@
     "name": "Syvarian (Forma Final)",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe53.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -976,6 +1016,14 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Quem testemunhar a transformação fica alquebrado até o fim da cena (Vontade CD 20 evita).</p><p><em>Fim dos Tempos, Introdução.</em></p>"
+      },
+      "ativacao": {
+       "execucao": "free",
+       "custo": 0
+      },
+      "resistencia": {
+       "txt": "Vontade evita",
+       "bonus": 0
       }
      },
      "effects": [],
@@ -1056,14 +1104,26 @@
       "walk": {
        "base": 6
       }
-     }
+     },
+     "cd": 20
     },
     "detalhes": {
      "tipo": "mon",
      "resistencias": "imunidade a atordoamento e a efeitos que dependam de respiração, RD 5"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "atordoado"
+      ]
+     },
+     "resistencias": {
+      "dano": {
+       "base": 5,
+       "excecao": ""
+      }
+     }
     },
     "pericias": {
      "inic": {
@@ -1131,7 +1191,9 @@
     "name": "Torgo",
     "texture": {
      "src": "modules/fim_dos_tempos-t20/assets/personagens/tokens/chefe54.webp"
-    }
+    },
+    "width": 1,
+    "height": 1
    },
    "items": [
     {
@@ -1294,7 +1356,31 @@
       "tipo": "geral",
       "description": {
        "value": "<p>Movimento. Linha em alcance curto, 4d6 de eletricidade (Reflexos CD 20: metade). Recarrega ao acertar pancada em criatura viva.</p><p><em>Fim dos Tempos, Introdução.</em></p>"
-      }
+      },
+      "ativacao": {
+       "execucao": "move",
+       "custo": 0
+      },
+      "alcance": "short",
+      "area": "linha",
+      "resistencia": {
+       "txt": "Reflexos reduz à metade",
+       "bonus": 0
+      },
+      "rolls": [
+       {
+        "name": "Dano",
+        "key": "dano0",
+        "type": "dano",
+        "parts": [
+         [
+          "4d6",
+          "eletricidade",
+          ""
+         ]
+        ]
+       }
+      ]
      },
      "effects": [],
      "_id": "N2JzJ0v8MdEEDeV5",
@@ -1335,14 +1421,28 @@
       "walk": {
        "base": 9
       }
-     }
+     },
+     "cd": 20
     },
     "detalhes": {
      "tipo": "con",
      "resistencias": "imunidade a cansaço, metabolismo e veneno, RD 5"
     },
     "tracos": {
-     "tamanho": "med"
+     "tamanho": "med",
+     "ic": {
+      "value": [
+       "cansaco",
+       "metabolismo",
+       "veneno"
+      ]
+     },
+     "resistencias": {
+      "dano": {
+       "base": 5,
+       "excecao": ""
+      }
+     }
     },
     "pericias": {
      "inic": {

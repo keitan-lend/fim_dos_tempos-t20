@@ -3,3 +3,4 @@ packs/
 originais/
 *.pdf
 *.zip
+__pycache__/

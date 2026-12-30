@@ -1,4 +1,7 @@
 """data/*.json -> packs-src/ (ids fixos, para reimportar sem duplicar)."""
+import sys, os.path
+sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
+from revisao import revisar
 import json, hashlib, shutil, os
 M="fim_dos_tempos-t20"
 ABC="0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz"
@@ -90,7 +93,7 @@ for ordem,(arq,grupo,titulo,resumo) in enumerate(LISTA):
     for c in d.get("cenas",[]):
         cenas.append(cena(c,nid(k,"cena",c["name"]),destino("Scene",c["name"])))
     for a in d["atores"]:
-        atores.append(dict(base,**a,_id=nid(k,"ator",a["name"]),folder=destino("Actor",a["name"])) | {"items":[item(i,k,a["name"]) for i in a["items"]]})
+        atores.append(revisar(dict(base,**a,_id=nid(k,"ator",a["name"]),folder=destino("Actor",a["name"])) | {"items":[item(i,k,a["name"]) for i in a["items"]]}))
     for i in d["itens"]:
         doc=item(i,*IDS.setdefault(i["name"],(k,"item"))); doc["folder"]=destino("Item",i["name"]); itens.append(doc)
         solto=json.loads(json.dumps(doc)); solto.update(folder=pasta_pack('itens',SUB['Item'](i['name']),'Item'),_key=f"!items!{doc['_id']}",_stats=STATS)
